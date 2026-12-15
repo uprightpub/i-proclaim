@@ -133,6 +133,19 @@
   font-weight: 700;
 }
 .reader-pagination [rel="next"] { margin-inline-start: auto; }
+.reader-section {
+  margin-top: 1.5rem;
+  padding: clamp(1rem, 3vw, 1.8rem);
+  border: 1px solid #dbe2e9;
+  border-inline-start: 4px solid var(--reader-accent);
+  border-radius: .65rem;
+  background: var(--reader-tint);
+}
+.reader-section h2 { margin-top: 0; }
+.reader-section p:last-child { margin-bottom: 0; }
+.reader-section li + li { margin-top: .45rem; }
+.reader-references { columns: 16rem; }
+.reader-references li { break-inside: avoid; }
 
 .theme-apjee .reader-heading { background: var(--reader-tint); }
 .theme-apjee .reader-facts { padding-top: 1.2rem; }
