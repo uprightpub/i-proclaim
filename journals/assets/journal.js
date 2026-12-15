@@ -1,0 +1,4 @@
+const JOURNALS={gdeb:{name:'Global Disclosure of Economics and Business',abbr:'GDEB',issn:'2305-9168 / 2307-9592',submission:'https://www.manuscriptlink.com/journals/gdeb'},apjee:{name:'Asia Pacific Journal of Energy and Environment',abbr:'APJEE',issn:'2312-2005 / 2312-282X',submission:'https://www.manuscriptlink.com/journals/apjee'},ajhal:{name:'Asian Journal of Humanity, Art and Literature',abbr:'AJHAL',issn:'2311-8636 / 2312-2021',submission:'https://www.manuscriptlink.com/journals/jhal'},abcjar:{name:'ABC Journal of Advanced Research',abbr:'ABCJAR',issn:'2304-2621 / 2312-203X',submission:'https://www.manuscriptlink.com/journals/abcjar'}};
+const rootPath=location.pathname.includes('/journals/')?'../../':'';
+document.querySelectorAll('[data-year]').forEach(x=>x.textContent=new Date().getFullYear());
+function runSearch(form){const q=form.querySelector('input').value.trim();if(q)location.href=`${rootPath}journal-search.html?q=${encodeURIComponent(q)}`;return false}
