@@ -79,16 +79,11 @@
 .reader-doi a { display: inline-flex; align-items: center; gap: .6rem; max-width: 100%; }
 .doi-label { overflow-wrap: anywhere; }
 .doi-icon {
-  display: inline-grid;
+  display: block;
   flex: 0 0 2rem;
   width: 2rem;
   height: 2rem;
-  place-items: center;
   border-radius: 50%;
-  background: var(--reader-accent);
-  color: white;
-  font-size: .8rem;
-  font-weight: 800;
 }
 .reader-doi .visually-hidden {
   position: absolute;
