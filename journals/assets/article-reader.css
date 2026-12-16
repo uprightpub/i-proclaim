@@ -317,7 +317,6 @@
 .archive-contents-table th { background: var(--reader-tint); color: var(--reader-accent); }
 .archive-contents-table th:last-child { width: 35%; }
 .archive-contents-table td:last-child { font-size: .88rem; }
-.archive-contents-table tbody + tbody tr:first-child td { border-top: 2px solid var(--reader-accent); }
 .archive-contents-table tbody { scroll-margin-top: 6rem; }
 @media (max-width: 560px) {
   .archive-contents-table th, .archive-contents-table td { padding: .5rem .4rem; }
