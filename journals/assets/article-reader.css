@@ -285,3 +285,40 @@
 @media (min-width: 720px) {
   .archive-year-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
+
+.archive-volume-contents, .archive-volume-details {
+  margin-inline: clamp(1.2rem, 4vw, 3rem);
+}
+.archive-volume-contents { padding-bottom: 1.5rem; }
+.archive-volume-details {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  font-size: .9rem;
+}
+.archive-volume-details img { max-width: 6rem; height: auto; }
+.archive-contents-table { width: 100%; border-collapse: collapse; }
+.archive-contents-table caption {
+  padding-bottom: .65rem;
+  color: var(--reader-accent);
+  font-family: var(--reader-title);
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-align: start;
+}
+.archive-contents-table th, .archive-contents-table td {
+  padding: .65rem .75rem;
+  border-bottom: 1px solid var(--reader-tint);
+  text-align: start;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+.archive-contents-table th { background: var(--reader-tint); color: var(--reader-accent); }
+.archive-contents-table th:last-child { width: 35%; }
+.archive-contents-table td:last-child { font-size: .88rem; }
+.archive-contents-table tbody + tbody tr:first-child td { border-top: 2px solid var(--reader-accent); }
+.archive-contents-table tbody { scroll-margin-top: 6rem; }
+@media (max-width: 560px) {
+  .archive-contents-table th, .archive-contents-table td { padding: .5rem .4rem; }
+}
