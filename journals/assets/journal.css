@@ -70,8 +70,10 @@ body:is(.theme-gdeb, .theme-apjee, .theme-ajhal, .theme-abcjar) .nav .identity i
 .journal-cover-link .cover {
   display: block;
   width: 100%;
+  height: auto;
   max-width: none;
   aspect-ratio: 2 / 3;
+  object-fit: contain;
   padding: 0;
 }
 @media (max-width: 900px) {
