@@ -208,3 +208,14 @@
 }
 .download-history progress { width: 100%; accent-color: var(--reader-accent); }
 .download-history li span { text-align: end; font-variant-numeric: tabular-nums; }
+
+/* Keep the publication date together inside the metadata card. */
+.reader-facts .reader-published-date {
+  white-space: nowrap;
+  overflow-wrap: normal;
+  font-size: .875rem;
+}
+@media (min-width: 800px) and (max-width: 1000px) {
+  .reader-facts div:has(.reader-published-date) { padding-inline: .45rem; }
+  .reader-facts .reader-published-date { font-size: .8rem; }
+}
