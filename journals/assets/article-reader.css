@@ -217,6 +217,9 @@
   font-weight: 700;
   overflow-wrap: anywhere;
 }
+.article-reader.theme-ajhal .reader-body .keyword {
+  border: 1px solid #d591ab;
+}
 .article-reader.theme-ajhal .reader-facts > div {
   box-shadow: inset 0 0 0 1px #d591ab;
 }
