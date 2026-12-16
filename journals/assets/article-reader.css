@@ -209,12 +209,14 @@
 /* Monthly usage reported by the former OJS site. */
 .download-history {
   padding: 0;
-  max-height: 23rem;
+  max-height: 11.55rem;
   overflow: auto;
   list-style: none;
 }
 .download-history li {
   display: grid;
+  min-height: 1.55rem;
+  align-content: center;
   grid-template-columns: 5rem minmax(3rem, 1fr) 3rem;
   gap: .65rem;
   align-items: center;
