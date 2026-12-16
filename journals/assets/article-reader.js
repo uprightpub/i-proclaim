@@ -189,7 +189,15 @@ if (document.body.classList.contains("theme-ajhal")) {
         link.setAttribute("aria-label", "Browse " + articleVolume.textContent.trim());
         link.append(cover);
         sidebar.append(link);
-        paper.prepend(sidebar);
+        const articleLinks = journal === "abcjar" && paper.querySelector(".reader-doi");
+        if (articleLinks) {
+          const toolsRow = document.createElement("div");
+          toolsRow.className = "reader-article-tools";
+          articleLinks.before(toolsRow);
+          toolsRow.append(articleLinks, sidebar);
+        } else {
+          paper.prepend(sidebar);
+        }
       } else {
         cover.className = "reader-volume-cover";
         paper.querySelector(".reader-heading")?.after(cover);

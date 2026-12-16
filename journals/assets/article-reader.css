@@ -455,3 +455,36 @@ html:has(meta[name="citation_title"]) body.article-reader.theme-ajhal .site-head
   grid-row: span 2;
   margin-block-end: 0;
 }
+
+.theme-abcjar .reader-body:has(> .reader-article-tools) {
+  padding-block-start: 1rem;
+}
+
+.reader-article-tools {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1rem;
+  margin-block-end: 1.25rem;
+}
+
+.reader-article-tools .reader-doi {
+  margin-block-end: 0;
+  overflow-wrap: anywhere;
+}
+
+.reader-article-tools .reader-cover-sidebar {
+  float: none;
+  width: clamp(80px, 12vw, 130px);
+  margin: 0;
+}
+
+@media (min-width: 900px) {
+  .theme-abcjar .reader-paper:has(.reader-article-tools) > .reader-heading {
+    padding-block-end: .25rem;
+  }
+}
+
+@media (max-width: 580px) {
+  .reader-article-tools { grid-template-columns: minmax(0, 1fr); }
+}
