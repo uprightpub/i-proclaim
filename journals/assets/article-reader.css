@@ -253,3 +253,35 @@
   .reader-facts div:has(.reader-published-date) { padding-inline: .45rem; }
   .reader-facts .reader-published-date { font-size: .8rem; }
 }
+
+/* Compact GDEB archive navigation. */
+.reader-paper .archive-grid-heading {
+  padding-block: clamp(.8rem, 2vw, 1.5rem) .6rem;
+}
+.archive-grid-heading .article-title { margin-block: .35rem; }
+.archive-year-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .65rem;
+  margin: 0;
+  padding: 0 clamp(1.2rem, 4vw, 3rem) 1.5rem;
+  list-style: none;
+}
+.archive-year-grid a {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .25rem .65rem;
+  padding: .55rem .75rem;
+  border: 1px solid var(--reader-tint);
+  border-radius: .5rem;
+  background: var(--reader-tint);
+  text-decoration: none;
+}
+.archive-year-grid a:hover,
+.archive-year-grid a:focus-visible { border-color: currentColor; }
+.archive-year-grid span { font-size: .85rem; }
+@media (min-width: 720px) {
+  .archive-year-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
