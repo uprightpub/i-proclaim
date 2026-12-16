@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://uprightpub.github.io/i-proclaim/sitemap.xml
+Sitemap: https://i-proclaim.com/sitemap.xml
