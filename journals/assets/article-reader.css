@@ -335,3 +335,24 @@
 .theme-ajhal .archive-grid-heading .article-title { margin-inline: auto; }
 .theme-abcjar .archive-grid-heading { background: linear-gradient(90deg, var(--reader-tint), white); }
 :is(.theme-apjee, .theme-ajhal, .theme-abcjar) .archive-grid-heading + :is(.archive-year-grid, .archive-volume-contents) { padding-top: .75rem; }
+
+/* AJHAL article-only heritage watermark; keep existing section cards opaque. */
+html:has(meta[name="citation_title"]) body.article-reader.theme-ajhal,
+html:has(meta[name="citation_title"]) body.article-reader.theme-ajhal .reader-paper {
+  background-color: #fdfaf5;
+  background-image: url("ajhal-heritage-pattern.svg");
+  background-repeat: repeat;
+  background-size: 680px 820px;
+}
+html:has(meta[name="citation_title"]) body.article-reader.theme-ajhal .reader-paper {
+  background-image: linear-gradient(#ffffff80, #ffffff80), url("ajhal-heritage-pattern.svg");
+}
+html:has(meta[name="citation_title"]) body.article-reader.theme-ajhal .site-header {
+  background: #fdfaf5;
+}
+@media print {
+  html:has(meta[name="citation_title"]) body.article-reader.theme-ajhal,
+  html:has(meta[name="citation_title"]) body.article-reader.theme-ajhal .reader-paper {
+    background: #fff;
+  }
+}
