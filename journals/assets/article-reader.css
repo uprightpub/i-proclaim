@@ -340,12 +340,12 @@
 html:has(meta[name="citation_title"]) body.article-reader.theme-ajhal,
 html:has(meta[name="citation_title"]) body.article-reader.theme-ajhal .reader-paper {
   background-color: #fdfaf5;
-  background-image: url("ajhal-heritage-pattern.svg");
+  background-image: url("ajhal-heritage-watermark.webp");
   background-repeat: repeat;
-  background-size: 680px 820px;
+  background-size: clamp(30rem, 65vw, 45rem) auto;
 }
 html:has(meta[name="citation_title"]) body.article-reader.theme-ajhal .reader-paper {
-  background-image: linear-gradient(#ffffff80, #ffffff80), url("ajhal-heritage-pattern.svg");
+  background-image: linear-gradient(#ffffff66, #ffffff66), url("ajhal-heritage-watermark.webp");
 }
 html:has(meta[name="citation_title"]) body.article-reader.theme-ajhal .site-header {
   background: #fdfaf5;
