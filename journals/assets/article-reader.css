@@ -405,3 +405,53 @@ html:has(meta[name="citation_title"]) body.article-reader.theme-ajhal .site-head
     background: #fff;
   }
 }
+
+.archive-year-grid .archive-cover-thumbnail {
+  display: block;
+  width: clamp(42px, 6vw, 68px);
+  height: auto;
+  margin-block-end: .45rem;
+  border-radius: 3px;
+}
+
+.reader-volume-cover,
+.reader-cover-sidebar img {
+  display: block;
+  height: auto;
+  border-radius: 4px;
+  box-shadow: 0 6px 18px #18223526;
+}
+
+.reader-volume-cover {
+  width: min(100%, 260px);
+  margin: 0 auto 1.5rem;
+}
+
+.reader-cover-sidebar {
+  float: right;
+  width: clamp(90px, 15vw, 140px);
+  margin: 0 0 .75rem 1.25rem;
+}
+
+.reader-cover-sidebar img {
+  width: 100%;
+}
+
+@media (max-width: 580px) {
+  .reader-cover-sidebar {
+    float: none;
+    width: 90px;
+    margin: 0 0 .75rem;
+  }
+}
+
+.archive-year-grid a:has(.archive-cover-thumbnail) {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  justify-content: start;
+}
+.archive-year-grid .archive-cover-thumbnail {
+  grid-row: span 2;
+  margin-block-end: 0;
+}

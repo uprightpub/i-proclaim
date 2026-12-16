@@ -61,3 +61,19 @@ body:is(.theme-gdeb, .theme-apjee, .theme-ajhal, .theme-abcjar) .nav .identity i
     height: 72px;
   }
 }
+
+.journal-cover-link {
+  display: block;
+  width: min(290px, 80%);
+  margin: auto;
+}
+.journal-cover-link .cover {
+  display: block;
+  width: 100%;
+  max-width: none;
+  aspect-ratio: 2 / 3;
+  padding: 0;
+}
+@media (max-width: 900px) {
+  .journal-cover-link { max-width: 220px; }
+}

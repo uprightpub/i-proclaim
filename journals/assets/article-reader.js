@@ -151,3 +151,49 @@ if (document.body.classList.contains("theme-ajhal")) {
     icon.sizes = "48x48";
   }
 }
+
+{
+  const journals = ["gdeb", "apjee", "ajhal", "abcjar"];
+  const journal = journals.find((name) => document.body.classList.contains("theme-" + name));
+  const paper = document.querySelector(".reader-paper");
+
+  if (journal && paper) {
+    const imageUrl = new URL("../" + journal + "/journal-cover.webp", document.currentScript.src);
+    const image = () => {
+      const cover = document.createElement("img");
+      cover.src = imageUrl.href;
+      cover.alt = journal.toUpperCase() + " journal cover";
+      cover.width = 720;
+      cover.height = 1080;
+      cover.loading = "lazy";
+      return cover;
+    };
+
+    const volumeLinks = paper.querySelectorAll('.archive-year-grid a[href$=".html"]');
+    const articleVolume = document.querySelector('.breadcrumbs a[href*="/archives/"][href*=".html"], .breadcrumbs a[href*="/issues/"][href*=".html"]');
+
+    for (const link of volumeLinks) {
+      const thumbnail = image();
+      thumbnail.alt = "";
+      thumbnail.className = "archive-cover-thumbnail";
+      link.prepend(thumbnail);
+    }
+
+    if (!volumeLinks.length && (articleVolume || paper.querySelector(".archive-volume-contents, .archive-contents-table, .archive-grid-heading"))) {
+      const cover = image();
+      if (articleVolume) {
+        const sidebar = document.createElement("aside");
+        sidebar.className = "reader-cover-sidebar";
+        const link = document.createElement("a");
+        link.href = articleVolume.href;
+        link.setAttribute("aria-label", "Browse " + articleVolume.textContent.trim());
+        link.append(cover);
+        sidebar.append(link);
+        paper.prepend(sidebar);
+      } else {
+        cover.className = "reader-volume-cover";
+        paper.querySelector(".reader-heading")?.after(cover);
+      }
+    }
+  }
+}
