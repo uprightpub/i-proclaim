@@ -114,7 +114,13 @@
   border-inline-start: 3px solid var(--reader-accent);
 }
 
-.reader-body .citation { margin-block: 2rem 1.25rem; background: var(--reader-tint); overflow-wrap: anywhere; }
+.reader-body .citation {
+  margin-block: 2rem 1.25rem;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border-radius: 1rem;
+  background: var(--reader-tint);
+  overflow-wrap: anywhere;
+}
 .reader-body .citation h2 { margin-top: 0; }
 .reader-body .citation p { font-size: .9rem; }
 .reader-body .keywords { margin-top: .75rem; }
