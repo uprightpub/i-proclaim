@@ -205,3 +205,15 @@ if (document.body.classList.contains("theme-ajhal")) {
     }
   }
 }
+
+
+// Add the academy navigation above the journal's own reader navigation.
+if (!document.querySelector("[data-site-header]")) {
+  const academyHeader = document.createElement("header");
+  academyHeader.setAttribute("data-site-header", "");
+  document.body.prepend(academyHeader);
+
+  const siteScript = document.createElement("script");
+  siteScript.src = new URL("../../script.js", document.currentScript.src).href;
+  document.head.append(siteScript);
+}

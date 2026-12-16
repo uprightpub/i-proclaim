@@ -1,32 +1,43 @@
+(() => {
+const siteRoot = new URL("./", document.currentScript.src);
 const pages = [
   ["./", "Home"],
-  ["journals.html", "Journals"],
+  ["journals/", "Journals"],
+  ["for-authors.html", "For Authors"],
+  ["publishing-policies.html", "Research Policies"],
   ["awards.html", "Awards"],
   ["research-services.html", "Research Services"],
   ["research-visibility.html", "Research Visibility"]
 ];
 
 function currentPage() {
-  const file = location.pathname.split("/").pop();
-  return !file || file === "index.html" ? "./" : file;
+  const path = location.pathname.slice(siteRoot.pathname.length);
+  if (path.startsWith("journals/") || path === "journals.html" || path === "journal-search.html") return "journals/";
+  if (!path || path === "index.html") return "./";
+  const servicePages = ["journal-publishing-support.html", "digital-library-support.html", "conference-support.html", "society-partnerships.html"];
+  return servicePages.includes(path) ? "research-services.html" : path;
 }
 
 function renderHeader() {
   const target = document.querySelector("[data-site-header]");
   if (!target) return;
-  const current = currentPage();
-  const servicePages = ["journal-publishing-support.html", "digital-library-support.html", "conference-support.html", "society-partnerships.html"];
-  const active = servicePages.includes(current) ? "research-services.html" : current;
-  target.className = "site-header";
-  target.innerHTML = `<div class="header-inner">
-    <a href="./" class="brand" aria-label="i-Proclaim Research Academy home">
-      <img src="i-proclaim-logo.png" alt="i-Proclaim.com">
+
+  const stylesheet = document.createElement("link");
+  stylesheet.rel = "stylesheet";
+  stylesheet.href = new URL("site-navigation.css", siteRoot).href;
+  document.head.append(stylesheet);
+
+  const active = currentPage();
+  target.className = "academy-header";
+  target.innerHTML = `<div class="academy-header-inner">
+    <a href="${siteRoot.href}" class="academy-brand" aria-label="i-Proclaim Research Academy home">
+      <img src="${new URL("i-proclaim-logo.png", siteRoot).href}" alt="i-Proclaim.com">
     </a>
-    <button class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <nav class="nav" aria-label="Main navigation">${pages.map(([href,label]) => `<a href="${href}"${active === href ? ' class="active" aria-current="page"' : ""}>${label}</a>`).join("")}</nav>
+    <button class="academy-menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="academy-navigation">☰</button>
+    <nav id="academy-navigation" class="academy-navigation" aria-label="Main navigation">${pages.map(([href, label]) => `<a href="${new URL(href, siteRoot).href}"${active === href ? ' aria-current="page"' : ""}>${label}</a>`).join("")}</nav>
   </div>`;
-  const button = target.querySelector(".menu-button");
-  const nav = target.querySelector(".nav");
+  const button = target.querySelector(".academy-menu-button");
+  const nav = target.querySelector(".academy-navigation");
   button.addEventListener("click", () => {
     const open = nav.classList.toggle("open");
     button.textContent = open ? "×" : "☰";
@@ -82,8 +93,15 @@ function renderCarousels() {
   });
 }
 
-document.addEventListener("DOMContentLoaded", () => {
+function initializeSite() {
   renderHeader();
   renderFooter();
   renderCarousels();
-});
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", initializeSite, { once: true });
+} else {
+  initializeSite();
+}
+})();
