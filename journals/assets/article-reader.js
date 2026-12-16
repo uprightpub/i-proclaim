@@ -1,4 +1,31 @@
 {
+  const siteRoot = new URL("../../", document.currentScript.src);
+  const footer = document.createElement("footer");
+  footer.className = "journal-footer";
+  const inner = document.createElement("div");
+  inner.className = "wrap journal-footer-inner";
+  const copyright = document.createElement("span");
+  const publisher = document.createElement("a");
+  publisher.href = siteRoot.href;
+  publisher.textContent = "i-Proclaim Research Academy";
+  copyright.append(`© ${new Date().getFullYear()} `, publisher);
+
+  const policies = document.createElement("nav");
+  policies.setAttribute("aria-label", "Publisher policies");
+  for (const label of ["Privacy", "Legal", "Cookies"]) {
+    const link = document.createElement("a");
+    link.href = new URL(label.toLowerCase() + ".html", siteRoot).href;
+    link.textContent = label;
+    policies.append(link);
+  }
+  inner.append(copyright, policies);
+  footer.append(inner);
+  const existing = document.querySelector("body > footer");
+  if (existing) existing.replaceWith(footer);
+  else document.body.append(footer);
+}
+
+{
   const navigation = document.querySelector(".site-header .nav-links");
   if (navigation && document.currentScript?.src) {
     const journals = new URL("../", document.currentScript.src);
