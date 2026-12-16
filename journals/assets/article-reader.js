@@ -1,3 +1,21 @@
+{
+  const navigation = document.querySelector(".site-header .nav-links");
+  if (navigation && document.currentScript?.src) {
+    const journals = new URL("../", document.currentScript.src);
+    const destinations = [
+      ["All Journals", journals],
+      ["i-Proclaim Home", new URL("../", journals)],
+    ];
+    for (const [label, destination] of destinations) {
+      const link = document.createElement("a");
+      link.href = destination.href;
+      link.textContent = label;
+      link.dataset.journalPortal = "";
+      navigation.append(link);
+    }
+  }
+}
+
 const citationJournal = document.querySelector('meta[name="citation_journal_title"]')?.content.trim();
 const citationVolume = document.querySelector('meta[name="citation_volume"]')?.content.trim();
 

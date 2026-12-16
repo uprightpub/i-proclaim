@@ -33,7 +33,24 @@
 .reader-wrap {
   padding-bottom: 4rem;
 }
-.reader-wrap .breadcrumbs { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; }
+.reader-wrap .breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .4rem .55rem;
+  margin-block: .65rem clamp(1.15rem, 3vw, 1.8rem);
+  padding: .45rem .65rem;
+  border: 1px solid rgba(var(--brand-rgb), .25);
+  border-radius: .55rem;
+  background: var(--reader-tint);
+}
+.reader-wrap .breadcrumbs a {
+  padding: .15rem .45rem;
+  border: 1px solid rgba(var(--brand-rgb), .22);
+  border-radius: .3rem;
+  background: #fff;
+  overflow-wrap: anywhere;
+}
 .reader-paper {
   overflow: hidden;
   border: 1px solid #dbe2e9;
