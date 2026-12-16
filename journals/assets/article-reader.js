@@ -31,7 +31,6 @@
     const journals = new URL("../", document.currentScript.src);
     const destinations = [
       ["All Journals", journals],
-      ["i-Proclaim Home", new URL("../", journals)],
     ];
     for (const [label, destination] of destinations) {
       const link = document.createElement("a");
