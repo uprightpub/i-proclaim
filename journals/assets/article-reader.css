@@ -69,7 +69,10 @@
   border-inline-start: 3px solid var(--reader-accent);
 }
 
-.reader-heading .affiliations p { margin: .4rem 0; }
+.reader-heading .affiliations p {
+  margin: .4rem 0;
+  font-size: .8rem;
+}
 .reader-facts {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 145px), 1fr));
@@ -113,6 +116,7 @@
 
 .reader-body .citation { margin-block: 2rem 1.25rem; background: var(--reader-tint); overflow-wrap: anywhere; }
 .reader-body .citation h2 { margin-top: 0; }
+.reader-body .citation p { font-size: .9rem; }
 .reader-body .keywords { margin-top: .75rem; }
 .reader-body .keyword { background: var(--reader-tint); color: var(--reader-accent); }
 .copy-citation {
