@@ -47,3 +47,17 @@ body.theme-abcjar { background: #f6f5fc; --ink: #27234a; }
   color: inherit;
   text-underline-offset: .2em;
 }
+
+/* Give journal logos more room beside the publication title. */
+body:is(.theme-gdeb, .theme-apjee, .theme-ajhal, .theme-abcjar) .nav .identity img {
+  width: 88px;
+  height: 88px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 580px) {
+  body:is(.theme-gdeb, .theme-apjee, .theme-ajhal, .theme-abcjar) .nav .identity img {
+    width: 72px;
+    height: 72px;
+  }
+}
