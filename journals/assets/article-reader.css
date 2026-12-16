@@ -86,7 +86,25 @@
 .reader-facts dd { margin: .3rem 0 0; overflow-wrap: anywhere; font-weight: 600; }
 .reader-paper a:not(.reader-pdf) { color: var(--reader-accent); }
 .reader-body h2 { color: var(--reader-accent); font-family: var(--reader-title); font-size: 1.65rem; }
-.reader-doi { margin-bottom: 1.5rem; }
+.reader-doi {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .7rem 1rem;
+  margin-bottom: 1.5rem;
+}
+.reader-doi .scholar-search-link {
+  padding: .35rem .65rem;
+  border: 1px solid currentColor;
+  border-radius: .35rem;
+  font-size: .88rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.reader-doi .scholar-search-link:hover,
+.reader-doi .scholar-search-link:focus-visible {
+  text-decoration: underline;
+}
 .reader-doi a { display: inline-flex; align-items: center; gap: .6rem; max-width: 100%; }
 .doi-label { overflow-wrap: anywhere; }
 .doi-icon {

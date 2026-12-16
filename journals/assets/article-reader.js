@@ -55,3 +55,18 @@ for (const section of document.querySelectorAll("[data-similar-index]")) {
     section.querySelector("[data-similar-empty]").textContent = "Article suggestions are temporarily unavailable.";
   });
 }
+
+const doiRow = document.querySelector(".theme-gdeb .reader-doi");
+const articleTitle = document.querySelector('meta[name="citation_title"]')?.content.trim();
+const articleDoi = document.querySelector('meta[name="citation_doi"]')?.content.trim();
+
+if (doiRow && (articleTitle || articleDoi)) {
+  const query = articleTitle ? '"' + articleTitle.replaceAll('"', "") + '"' : articleDoi;
+  const scholarLink = document.createElement("a");
+  scholarLink.className = "scholar-search-link";
+  scholarLink.href = "https://scholar.google.com/scholar?q=" + encodeURIComponent(query);
+  scholarLink.target = "_blank";
+  scholarLink.rel = "noopener noreferrer";
+  scholarLink.textContent = "Search on Google Scholar";
+  doiRow.append(scholarLink);
+}
