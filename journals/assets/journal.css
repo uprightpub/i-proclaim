@@ -79,3 +79,9 @@ body:is(.theme-gdeb, .theme-apjee, .theme-ajhal, .theme-abcjar) .nav .identity i
 @media (max-width: 900px) {
   .journal-cover-link { max-width: 220px; }
 }
+
+@media (min-width: 901px) {
+  .journal-directory-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
