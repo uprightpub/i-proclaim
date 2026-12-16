@@ -1,8 +1,1688 @@
 [
- {"title":"Global Disclosure of Economics and Business","journal":"GDEB","type":"Journal","authors":"","doi":"","keywords":"economics business management finance accounting","url":"journals/gdeb/"},
- {"title":"Asia Pacific Journal of Energy and Environment","journal":"APJEE","type":"Journal","authors":"","doi":"","keywords":"energy environment sustainability climate renewable energy","url":"journals/apjee/"},
- {"title":"Asian Journal of Humanity, Art and Literature","journal":"AJHAL","type":"Journal","authors":"","doi":"","keywords":"humanity art literature language culture history","url":"journals/ajhal/"},
- {"title":"ABC Journal of Advanced Research","journal":"ABCJAR","type":"Journal","authors":"","doi":"","keywords":"multidisciplinary advanced research science technology","url":"journals/abcjar/"},
- {"title":"Community Engagement in Tourism Management: A Holistic Perspective from Bangladesh","journal":"GDEB","type":"Research article","authors":"Kazi Ahmed Farhan; Muhammad Mohiuddin","doi":"10.18034/gdeb.v15i1.799","keywords":"community engagement tourism management sustainable tourism inclusive tourism community-based tourism tourism governance local empowerment cultural preservation environmental sustainability Bangladesh","year":"2026","url":"journals/gdeb/2026/1/"},
- {"title":"Profitability Drivers at the Bank and Macroeconomic Levels: Evidence from Private Commercial Banks in Bangladesh","journal":"GDEB","type":"Research article","authors":"Md. Jahidul Islam; Md. Moniruzzaman; A.H.M. Ziaul Haq; Hasan Md Mahmood Ul Haque; Bonna Sarker; Iqbal Md Mazharul Islam; S. M. Faridul Islam","doi":"10.18034/gdeb.v15i1.807","keywords":"bank profitability non-performing loans NPL capital adequacy panel-corrected standard errors PCSE Bangladesh banking sector credit risk panel data analysis","year":"2026","url":"journals/gdeb/2026/2/"}
+  {
+    "title": "Global Disclosure of Economics and Business",
+    "journal": "GDEB",
+    "type": "Journal",
+    "authors": "",
+    "doi": "",
+    "keywords": "economics business management finance accounting",
+    "url": "journals/gdeb/"
+  },
+  {
+    "title": "Asia Pacific Journal of Energy and Environment",
+    "journal": "APJEE",
+    "type": "Journal",
+    "authors": "",
+    "doi": "",
+    "keywords": "energy environment sustainability climate renewable energy",
+    "url": "journals/apjee/"
+  },
+  {
+    "title": "Asian Journal of Humanity, Art and Literature",
+    "journal": "AJHAL",
+    "type": "Journal",
+    "authors": "",
+    "doi": "",
+    "keywords": "humanity art literature language culture history",
+    "url": "journals/ajhal/"
+  },
+  {
+    "title": "ABC Journal of Advanced Research",
+    "journal": "ABCJAR",
+    "type": "Journal",
+    "authors": "",
+    "doi": "",
+    "keywords": "multidisciplinary advanced research science technology",
+    "url": "journals/abcjar/"
+  },
+  {
+    "title": "Community Engagement in Tourism Management: A Holistic Perspective from Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Kazi Ahmed Farhan; Muhammad Mohiuddin",
+    "doi": "10.18034/gdeb.v15i1.799",
+    "keywords": "community engagement tourism management sustainable tourism inclusive tourism community-based tourism tourism governance local empowerment cultural preservation environmental sustainability Bangladesh",
+    "year": "2026",
+    "url": "journals/gdeb/2026/1/"
+  },
+  {
+    "title": "Profitability Drivers at the Bank and Macroeconomic Levels: Evidence from Private Commercial Banks in Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Jahidul Islam; Md. Moniruzzaman; A.H.M. Ziaul Haq; Hasan Md Mahmood Ul Haque; Bonna Sarker; Iqbal Md Mazharul Islam; S. M. Faridul Islam",
+    "doi": "10.18034/gdeb.v15i1.807",
+    "keywords": "bank profitability non-performing loans NPL capital adequacy panel-corrected standard errors PCSE Bangladesh banking sector credit risk panel data analysis",
+    "year": "2026",
+    "url": "journals/gdeb/2026/2/"
+  },
+  {
+    "title": "Human Capital: Driving Force of Economic Growth in Selected Emergine Economies",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Abdul Ghafoor Awan",
+    "doi": "10.18034/gdeb.v1i1.200",
+    "keywords": "BRIC countries Economic growth Human capital poverty alleviation educational attainment",
+    "year": "2012",
+    "url": "journals/gdeb/2012/1/"
+  },
+  {
+    "title": "Determinants of Cross-cultural Adjustment among Expatriate Employees: The Role of Personality",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Ekta Sharma",
+    "doi": "10.18034/gdeb.v1i1.201",
+    "keywords": "Expatriates cultural empathy open-mindedness social initiative emotional stability flexibility",
+    "year": "2012",
+    "url": "journals/gdeb/2012/2/"
+  },
+  {
+    "title": "Effects of Interpersonal Problems at Workplace on Job Involvement",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Mozumdar Arifa Ahmed",
+    "doi": "10.18034/gdeb.v1i1.202",
+    "keywords": "Interpersonal relationship interpersonal conflict interpersonal problems job stress job attitudes",
+    "year": "2012",
+    "url": "journals/gdeb/2012/3/"
+  },
+  {
+    "title": "Students’ Matriculation Factors for Higher Education in Private Universities of Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Mizanur Rahman",
+    "doi": "10.18034/gdeb.v1i1.203",
+    "keywords": "Higher education Matriculation factors Private University",
+    "year": "2012",
+    "url": "journals/gdeb/2012/4/"
+  },
+  {
+    "title": "Emergence of Corporate Philanthropy: Chapter Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Shahriar Parvez",
+    "doi": "10.18034/gdeb.v1i1.204",
+    "keywords": "Corporate Philanthropy Community Benefits Corporate Social Responsibility Company Image Community Support Market Creation",
+    "year": "2012",
+    "url": "journals/gdeb/2012/5/"
+  },
+  {
+    "title": "Measuring Underground Economy of Bangladesh: Transaction Approach",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "A. F. M. Ataur Rahman; Afsana Rahman Khan",
+    "doi": "10.18034/gdeb.v1i2.195",
+    "keywords": "Underground Economy Transaction Approach Bangladesh",
+    "year": "2012",
+    "url": "journals/gdeb/2012/6/"
+  },
+  {
+    "title": "Service Gap of Selected Public and Private Commercial Banks in Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Mst. Momena Akhter",
+    "doi": "10.18034/gdeb.v1i2.196",
+    "keywords": "Service Quality Service gap Expected Service Perceived service SERVQUAL",
+    "year": "2012",
+    "url": "journals/gdeb/2012/7/"
+  },
+  {
+    "title": "Green Marketing Practices for Sustainable Business Growth in Bangladesh: A Case Study of Dhaka City",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Ruhul Amin; Ishtiaque Arif; Mohammad Maksudur Rahman",
+    "doi": "10.18034/gdeb.v1i2.197",
+    "keywords": "Green Marketing Environment Pollution",
+    "year": "2012",
+    "url": "journals/gdeb/2012/8/"
+  },
+  {
+    "title": "Impacts of Monetary Policy on Inflation in Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Mohammad Nayeem Abdullah; Kamruddin Parvez; Rahat Bari Tooheen",
+    "doi": "10.18034/gdeb.v1i2.198",
+    "keywords": "Monetary Policy Inflation Bangladesh",
+    "year": "2012",
+    "url": "journals/gdeb/2012/9/"
+  },
+  {
+    "title": "Money Laundering: An Overview",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Deepa Joshi; Ashutosh Vyas; Ms. Megha Joshi",
+    "doi": "10.18034/gdeb.v1i2.199",
+    "keywords": "Money Laundering Anti- Money Laundering (AML) Know Your Customer(KYC) Financial Action Task Force ( FATF)",
+    "year": "2012",
+    "url": "journals/gdeb/2012/10/"
+  },
+  {
+    "title": "Quality Higher Education and Students’ Perception: A Study on Private Universities of Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Mizanur Rahman",
+    "doi": "10.18034/gdeb.v2i1.190",
+    "keywords": "Higher education Private University Students’ perception",
+    "year": "2013",
+    "url": "journals/gdeb/2013/1/"
+  },
+  {
+    "title": "Does Pakistani Society Accept Corruption as a Changed Value with Reference to Cultural Perspective?",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Asad Ullah; Mussawar Shah",
+    "doi": "10.18034/gdeb.v2i1.191",
+    "keywords": "Corruption Social values Social mechanisms of dynamics",
+    "year": "2013",
+    "url": "journals/gdeb/2013/2/"
+  },
+  {
+    "title": "Comparative study of Profitability and Liquidity analysis of Islamic Banks in Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Nazneen Fatema; Abdullah Mohammed Ibrahim",
+    "doi": "10.18034/gdeb.v2i1.192",
+    "keywords": "Islamic banking system Profitability analysis Liquidity analysis",
+    "year": "2013",
+    "url": "journals/gdeb/2013/3/"
+  },
+  {
+    "title": "Strategic Planning and Its Implications on SMEs in Bangladesh: An Empirical Study",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Hafij Ullah; Faruk Bhuiyan",
+    "doi": "10.18034/gdeb.v2i1.193",
+    "keywords": "Strategic Planning SME Implications Implementation Bangladesh",
+    "year": "2013",
+    "url": "journals/gdeb/2013/4/"
+  },
+  {
+    "title": "Disclosure Practices of Mobile Telecommunication Companies with Special Reference to Grameenphone Ltd.",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Taposh Kumar Neogy",
+    "doi": "10.18034/gdeb.v2i1.194",
+    "keywords": "Financial Disclosure Mobile Telecommunication Company Grameenphone Ltd Bangladesh",
+    "year": "2013",
+    "url": "journals/gdeb/2013/5/"
+  },
+  {
+    "title": "China’s Economic Growth - 21st Century Puzzle",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Abdul Ghafoor Awan",
+    "doi": "10.18034/gdeb.v2i2.177",
+    "keywords": "China labour productivity investment R&D Open door policy exports, Output",
+    "year": "2013",
+    "url": "journals/gdeb/2013/6/"
+  },
+  {
+    "title": "Agricultural Adaptation to Climate Change: Issues for Developing Countries",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Atiqul Islam",
+    "doi": "10.18034/gdeb.v2i2.178",
+    "keywords": "Climate Change Adaptation Vulnerability Agriculture, Developing Country",
+    "year": "2013",
+    "url": "journals/gdeb/2013/7/"
+  },
+  {
+    "title": "Role of Guava to National Economy of Bangladesh: An Empirical Study",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Sayed Mohibul Hossen",
+    "doi": "10.18034/gdeb.v2i2.179",
+    "keywords": "Guava National Economy Production Bangladesh",
+    "year": "2013",
+    "url": "journals/gdeb/2013/8/"
+  },
+  {
+    "title": "Current Account Dynamics, Adjustment and Capital Mobility in Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Mohammad Masud Alam; Rezai Karim Khondker; Mohammad Shahansha Molla",
+    "doi": "10.18034/gdeb.v2i2.180",
+    "keywords": "current account dynamics capital mobility Bangladesh",
+    "year": "2013",
+    "url": "journals/gdeb/2013/9/"
+  },
+  {
+    "title": "Organizing: An Islamic Perspective",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md Golam Mohiuddin; Gaffar Olanrewaju Yusof; Afroza Bulbul",
+    "doi": "10.18034/gdeb.v2i2.181",
+    "keywords": "Organizing Specialization Islamic consultation Delegated authority Accountability",
+    "year": "2013",
+    "url": "journals/gdeb/2013/10/"
+  },
+  {
+    "title": "Assessment of CSR Performances in Some Selected Commercial Banks in Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Abul Kalam Azad; Mohammad Zahir Raihan; Mohammad Zahid Hossain Bhuiyan",
+    "doi": "10.18034/gdeb.v2i2.182",
+    "keywords": "Corporate ethics Corporate Governance Sustainable Development CSR",
+    "year": "2013",
+    "url": "journals/gdeb/2013/11/"
+  },
+  {
+    "title": "Employees’ Motivation in Public and Private Commercial Banks in Bangladesh: A Study on Need-Based Approach",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Hasebur Rahman",
+    "doi": "10.18034/gdeb.v2i2.183",
+    "keywords": "Motivation Need Theories Commercial Bank Employees",
+    "year": "2013",
+    "url": "journals/gdeb/2013/12/"
+  },
+  {
+    "title": "Goodness of Cloud Computing: does Bangladesh ready for it",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Ahsan ul Hasan",
+    "doi": "10.18034/gdeb.v2i2.184",
+    "keywords": "Cloud Computing Clouds Internet Virtual desktop",
+    "year": "2013",
+    "url": "journals/gdeb/2013/13/"
+  },
+  {
+    "title": "Consumers’ Perception and Performance Appraisal of Mobile Phone Companies in Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Tajul Islam; Rajidul Hoque; Md.Ashraful Alam",
+    "doi": "10.18034/gdeb.v2i2.185",
+    "keywords": "Mobile Phone Consumers’ Perception Mobile Operators Telecommunication Industry Value Added Services",
+    "year": "2013",
+    "url": "journals/gdeb/2013/14/"
+  },
+  {
+    "title": "Employee-Organization Congruence and Job Performance: Development of a Conceptual Model",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "G.D.N. Perera; A. Khatibi; N.N.J. Navaratna",
+    "doi": "10.18034/gdeb.v2i2.186",
+    "keywords": "Employee-organization congruence Job performance Job satisfaction Organizational commitment Organizational climate",
+    "year": "2013",
+    "url": "journals/gdeb/2013/15/"
+  },
+  {
+    "title": "HRM Practices and its Impact on Employee Performance: A Study on the Cement Industry in Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Mst. Momena Akhter; Md. Nur-E-Alam Siddique; Md. Asraful Alam",
+    "doi": "10.18034/gdeb.v2i2.187",
+    "keywords": "Employees performance HRM Practices Performance Appraisal work life balance Training and Development leadership practices career development",
+    "year": "2013",
+    "url": "journals/gdeb/2013/16/"
+  },
+  {
+    "title": "A Study on SWOT Analysis of Pharmaceutical Industry: The Bangladesh Context",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Meem Rafiul Hoq; Md. Ali Ahsan; Tanim–A Tabassum",
+    "doi": "10.18034/gdeb.v2i2.188",
+    "keywords": "Pharmaceutical Industry SWOT Economic Factor",
+    "year": "2013",
+    "url": "journals/gdeb/2013/17/"
+  },
+  {
+    "title": "Micro Credit and Women Empowerment: A Study on Grameen Bank’s Strategy of Poverty Alleviation",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Mohammed Thanvir Ahmed Chowdhury; Musa. Halima Begum; Md. Ridwan Reza; Tahrima Chowdhury Jannath",
+    "doi": "10.18034/gdeb.v2i2.189",
+    "keywords": "Micro Credit Women Empowerment Poverty Alleviation",
+    "year": "2013",
+    "url": "journals/gdeb/2013/18/"
+  },
+  {
+    "title": "Dividend Policy and Its Impact on Stock Price – A Study on Commercial Banks Listed in Dhaka Stock Exchange",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Abdullah Al Masum",
+    "doi": "10.18034/gdeb.v3i1.166",
+    "keywords": "Dividend Policy Retention Ratio Return on Equity Stock Dividend Cash Dividend Market Price",
+    "year": "2014",
+    "url": "journals/gdeb/2014/1/"
+  },
+  {
+    "title": "Green Marketing for Creating Awareness for Green Consumerism",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Mohammad Yunus; Mohammad Toufiqur Rahman",
+    "doi": "10.18034/gdeb.v3i1.167",
+    "keywords": "Green Consumerism Green products volatile prices triple bottom line Green business",
+    "year": "2014",
+    "url": "journals/gdeb/2014/2/"
+  },
+  {
+    "title": "Enhancing Food Security Through Innovation Platforms: Experiences from Research into Use Project in Rwanda",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "L. Dusengemungu; P. Kibwika; FB Kiazze",
+    "doi": "10.18034/gdeb.v3i1.168",
+    "keywords": "Food security Innovation Innovation platform",
+    "year": "2014",
+    "url": "journals/gdeb/2014/3/"
+  },
+  {
+    "title": "Eservice Quality For Customer Satisfaction Measurement: A Case Study On Islami Bank Bangladesh Ltd.",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "A. M. Shahabuddin",
+    "doi": "10.18034/gdeb.v3i1.169",
+    "keywords": "E-service Quality Dimensions GAP model Customer satisfaction Banks",
+    "year": "2014",
+    "url": "journals/gdeb/2014/4/"
+  },
+  {
+    "title": "Evaluation of Efficiency of Accounting Information Systems: A Study on Mobile Telecommunication Companies in Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Taposh Kumar Neogy",
+    "doi": "10.18034/gdeb.v3i1.170",
+    "keywords": "AIS Mobile Telecommunication Companies Bangladesh",
+    "year": "2014",
+    "url": "journals/gdeb/2014/5/"
+  },
+  {
+    "title": "Does Micro Health Insurance Solve the Problem of Providing Accessible Healthcare to the Poor? Evidence from Niramoy Project, Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Mizanur Rahman; Sakufa Chowdhury",
+    "doi": "10.18034/gdeb.v3i1.171",
+    "keywords": "Micro Health Insurance Delivery and Distribution Channel Healthcare to Poor",
+    "year": "2014",
+    "url": "journals/gdeb/2014/6/"
+  },
+  {
+    "title": "Education and Health Status of Child Workers of Dhaka City",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Madiha Khan",
+    "doi": "10.18034/gdeb.v3i1.172",
+    "keywords": "Child worker Education Health",
+    "year": "2014",
+    "url": "journals/gdeb/2014/7/"
+  },
+  {
+    "title": "The EVA-based Performance Evaluation for Moutai in Nearly Three Years",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Wei Du; Yongxia Jin; Si Zhang",
+    "doi": "10.18034/gdeb.v3i1.173",
+    "keywords": "EVA performance measures Moutai",
+    "year": "2014",
+    "url": "journals/gdeb/2014/8/"
+  },
+  {
+    "title": "Analysis on Financing Difficulties for SMEs due to Asymmetric Information",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Cheng Huang; Ya When; Zhifei Liu",
+    "doi": "10.18034/gdeb.v3i1.174",
+    "keywords": "Small and medium enterprises information asymmetry adverse selection moral hazard financing strategies",
+    "year": "2014",
+    "url": "journals/gdeb/2014/9/"
+  },
+  {
+    "title": "On-line Shopping Trends, Patterns and Preferences of University Undergraduate Students: A Survey Study on Sylhet Region",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Mahbubur Rahaman",
+    "doi": "10.18034/gdeb.v3i1.175",
+    "keywords": "On-line shopping Trends Preferences Undergraduate students",
+    "year": "2014",
+    "url": "journals/gdeb/2014/10/"
+  },
+  {
+    "title": "Green Insights of Textile Industry in Bangladesh: A Case Study on Mozart Knitting Ltd.",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Mst. Afroja Aktar",
+    "doi": "10.18034/gdeb.v3i1.176",
+    "keywords": "Effluent Treatment Plant (ETP) monitoring treatment Bangladesh Bank Commercial Banks performance Ready-Made Garments (RMG)",
+    "year": "2014",
+    "url": "journals/gdeb/2014/11/"
+  },
+  {
+    "title": "Personal Branding in Online Platform",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Fahim Shaker; Reaz Hafiz",
+    "doi": "10.18034/gdeb.v3i2.154",
+    "keywords": "Online personal branding personal branding personal brand identity image positioning",
+    "year": "2014",
+    "url": "journals/gdeb/2014/12/"
+  },
+  {
+    "title": "The Potentiality of Women Entrepreneurs in Bangladesh with Special Reference to Sylhet Region",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Sakufa Chowdhury; Md. Mizanur Rahman",
+    "doi": "10.18034/gdeb.v3i2.155",
+    "keywords": "Entrepreneurship Women Empowerment SME Sylhet",
+    "year": "2014",
+    "url": "journals/gdeb/2014/13/"
+  },
+  {
+    "title": "Do the Slum Dwellers Enjoy the Basic Constitutional and Economic Rights as a Citizen in Bangladesh?",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Basharat Hossain",
+    "doi": "10.18034/gdeb.v3i2.157",
+    "keywords": "Slum Dwellers Standard of Living Basic Needs Constitutional and Economic rights Bangladesh",
+    "year": "2014",
+    "url": "journals/gdeb/2014/14/"
+  },
+  {
+    "title": "The Business Opportunities and Constraints within the Printing and Graphic Arts Industry: A Study on Sylhet City",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Moniruzzaman Muzib; Md. Mizanur Rahman",
+    "doi": "10.18034/gdeb.v3i2.158",
+    "keywords": "Printing Press Graphic Arts Opportunities Constraints Sylhet",
+    "year": "2014",
+    "url": "journals/gdeb/2014/15/"
+  },
+  {
+    "title": "Constitutional Voice for Good Governance in Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Ashraful Alam; Nusrat Hasina",
+    "doi": "10.18034/gdeb.v3i2.159",
+    "keywords": "Human Rights Good Governance social equality Democracy Rule of Law Transparency",
+    "year": "2014",
+    "url": "journals/gdeb/2014/16/"
+  },
+  {
+    "title": "Influence of Employer Brand Image on Employee Identity",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Fahim Shaker; A.S. Nooruddin Ahmed",
+    "doi": "10.18034/gdeb.v3i2.160",
+    "keywords": "Employer branding Identity work Employer brand image Identity construction",
+    "year": "2014",
+    "url": "journals/gdeb/2014/17/"
+  },
+  {
+    "title": "The Problems of Managing Tourism Business in Bangladesh: Causes and Remedial Measures",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Ferdouse Ara Tuli",
+    "doi": "10.18034/gdeb.v3i2.161",
+    "keywords": "Tourism Business Employment Management Bangladesh",
+    "year": "2014",
+    "url": "journals/gdeb/2014/18/"
+  },
+  {
+    "title": "The Target and Achievements of Private Sector Credit in Bangladesh: A Monetary Policy Analysis",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Moniruzzaman Muzib; Muhammad Rabiul Islam Liton; Md. Nazmus Sadekin; Md. Abdul Latif Mahmud",
+    "doi": "10.18034/gdeb.v3i2.162",
+    "keywords": "Monetary policy statement Private sector credit Agricultural Credit Growth Investment gap",
+    "year": "2014",
+    "url": "journals/gdeb/2014/19/"
+  },
+  {
+    "title": "The Role of Social Business in Environmental Protection through Poverty Alleviation",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Wahidul Alam; Mohammad Hassan Shakil; Md. Kazi Golam Azam; Mashiyat Tasnia",
+    "doi": "10.18034/gdeb.v3i2.163",
+    "keywords": "Poverty Social Business Environmental Protection Poverty Alleviation",
+    "year": "2014",
+    "url": "journals/gdeb/2014/20/"
+  },
+  {
+    "title": "Factors Influencing the Adoption of Mobile Banking: Perspective Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Farhana Yasmin Liza",
+    "doi": "10.18034/gdeb.v3i2.164",
+    "keywords": "Performance Risk Social Risk Technology Acceptance Model (TAM) Perceived usefulness",
+    "year": "2014",
+    "url": "journals/gdeb/2014/21/"
+  },
+  {
+    "title": "The Necessities of HR practices in RMG Sector of Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Sabbir Hassan Chowdhury",
+    "doi": "10.18034/gdeb.v4i1.148",
+    "keywords": "Training and development Compensation Forgery Fraudulence",
+    "year": "2015",
+    "url": "journals/gdeb/2015/1/"
+  },
+  {
+    "title": "You Are What You Consume",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Jubayer Ahmed",
+    "doi": "10.18034/gdeb.v4i1.149",
+    "keywords": "Consumer Brand Product Self-concept image",
+    "year": "2015",
+    "url": "journals/gdeb/2015/2/"
+  },
+  {
+    "title": "E-Recruitment in Practice: A Study on Jobseekers’ Perception in Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Mohammad Rezaul Karim; Md. Shelim Miah; Asma Khatun",
+    "doi": "10.18034/gdeb.v4i1.150",
+    "keywords": "e-recruiting evaluation Internet job market Internet job boards Internet job sites online recruiting",
+    "year": "2015",
+    "url": "journals/gdeb/2015/3/"
+  },
+  {
+    "title": "Economic Advancement of Tourism Industry in Uzbekistan",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Firdavs Saliev; Mukhammadkhon Soliev",
+    "doi": "10.18034/gdeb.v4i1.151",
+    "keywords": "Silk Road Uzbekistan Tourism Management Central Asia Travel facilitation investment destinations",
+    "year": "2015",
+    "url": "journals/gdeb/2015/4/"
+  },
+  {
+    "title": "A Statistical Analysis on Production of Chili and Its' Prospect in Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Sayed Mohibul Hossen",
+    "doi": "10.18034/gdeb.v4i1.152",
+    "keywords": "Chili Production Prospect Bangladesh",
+    "year": "2015",
+    "url": "journals/gdeb/2015/5/"
+  },
+  {
+    "title": "The Relationship of the Macroeconomic Variables with the Growth of Garment Industry in Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Sk. Alamgir Hossain; K. M. Anwarul Islam",
+    "doi": "10.18034/gdeb.v4i1.153",
+    "keywords": "Demutualization Garment Industry Macroeconomic Variables",
+    "year": "2015",
+    "url": "journals/gdeb/2015/6/"
+  },
+  {
+    "title": "Testing Weak-Form Market Efficiency of Dhaka Stock Exchange",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md.‬ Abu Hasan‬‬‬‬‬‬‬‬",
+    "doi": "10.18034/gdeb.v4i2.137",
+    "keywords": "Stock Market Random Walk Hypothesis Efficient Market Hypothesis Runs test Unit Root Tests Variance Ratio test",
+    "year": "2015",
+    "url": "journals/gdeb/2015/7/"
+  },
+  {
+    "title": "Reconsideration of Local Government at Village Level: A Legal Study",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Nusrat Hasina; Gazi Saiful Hasan",
+    "doi": "10.18034/gdeb.v4i2.138",
+    "keywords": "Local Government Constitution Rural Development People’s participation Village Bangladesh",
+    "year": "2015",
+    "url": "journals/gdeb/2015/8/"
+  },
+  {
+    "title": "The Extent of Disclosure of Different Components of Disclosure Index: A Study on Commercial Banks in Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Taposh Kumar Neogy; Alim Al Ayub Ahmed",
+    "doi": "10.18034/gdeb.v4i2.139",
+    "keywords": "Financial Statements Bangladesh Commercial Banks Disclosure Index Items of Disclosure",
+    "year": "2015",
+    "url": "journals/gdeb/2015/9/"
+  },
+  {
+    "title": "Entrepreneurial Motivation and Challenges: A Study on Women Entrepreneurs in Sylhet City",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Fathema Farjana Hani",
+    "doi": "10.18034/gdeb.v4i2.140",
+    "keywords": "Women entrepreneurs Motivation Challenges Self-dependent Gender discrimination",
+    "year": "2015",
+    "url": "journals/gdeb/2015/10/"
+  },
+  {
+    "title": "Industrial Discipline and Disciplinary Proceedings Mechanism in Industry in Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Nusrat Hasina; A. S. M. Zahidul Islam",
+    "doi": "10.18034/gdeb.v4i2.141",
+    "keywords": "misconduct conduct disciplinary authority preliminary enquiry charge-sheet Suspension defenses disciplinary action punishment",
+    "year": "2015",
+    "url": "journals/gdeb/2015/11/"
+  },
+  {
+    "title": "The Money Supply Process in Bangladesh: An Econometric Analysis",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Monir Uddin Ahmed; Md. Moniruzzaman Muzib; Subrata Saha",
+    "doi": "10.18034/gdeb.v4i2.142",
+    "keywords": "Board money Interest Rate Bank rate Remittance and Inflation",
+    "year": "2015",
+    "url": "journals/gdeb/2015/12/"
+  },
+  {
+    "title": "Statistical Analysis of the Leadership Perceptions in a Public Administration Office",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Áurea Sandra Toledo de Sousa; Maria da Graça Batista; Ana Carolina Arruda",
+    "doi": "10.18034/gdeb.v4i2.143",
+    "keywords": "Leadership Positive Organizations Public Administration Office Zoom Star Representation Paired-Sample Wilcoxon Signed Rank Test Ascendant Hierarchical Cluster Analysis",
+    "year": "2015",
+    "url": "journals/gdeb/2015/13/"
+  },
+  {
+    "title": "Ensuring Job Satisfaction for Managing People at Work",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Istiaque Hossain Molla",
+    "doi": "10.18034/gdeb.v4i2.144",
+    "keywords": "Job satisfaction Motivation Human Resource Management",
+    "year": "2015",
+    "url": "journals/gdeb/2015/14/"
+  },
+  {
+    "title": "Organizational Culture and Job Satisfaction in Bank: Perceptions and Reactions of Employees",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Abdul Hakim",
+    "doi": "10.18034/gdeb.v4i2.145",
+    "keywords": "Organizational Culture Job Satisfaction Bank Organization NPL NPSB",
+    "year": "2015",
+    "url": "journals/gdeb/2015/15/"
+  },
+  {
+    "title": "Factors affecting the Consumer Brand Choice Preference towards New Package of Cellular Phone: A Study on Comilla Region",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Sarmin Sultana",
+    "doi": "10.18034/gdeb.v4i2.146",
+    "keywords": "Cellular phone Consumer Brand preference",
+    "year": "2015",
+    "url": "journals/gdeb/2015/16/"
+  },
+  {
+    "title": "Use of Social Networking Sites at Workplace in Bangladesh: Employees’ Perspective",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Tabassum Siddique",
+    "doi": "10.18034/gdeb.v4i2.147",
+    "keywords": "Social networking social media Employees",
+    "year": "2015",
+    "url": "journals/gdeb/2015/17/"
+  },
+  {
+    "title": "Job Satisfaction of the Employees of the General Insurance Companies in Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Mohammad Jashim Uddin; Md. Masud Chowdhury; Masuma Yasmin; Aklima Akter",
+    "doi": "10.18034/gdeb.v5i1.124",
+    "keywords": "Job Satisfaction Public sector Private sector Employees Influencing factor General Insurance Companies",
+    "year": "2016",
+    "url": "journals/gdeb/2016/1/"
+  },
+  {
+    "title": "Identifying the Factors of a Happy Worker: Case of Private Banks of Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Zerin Tasnim; Afreen Ahmad Hasnain",
+    "doi": "10.18034/gdeb.v5i1.125",
+    "keywords": "Happiness Bangladesh Psychological wellbeing work-family conciliation peer behavior",
+    "year": "2016",
+    "url": "journals/gdeb/2016/2/"
+  },
+  {
+    "title": "Correlates of Women’s Labor Force Supply in Pakistan",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Abdul Ghafoor Awan; Zahir Faridi; Shazia Bibi",
+    "doi": "10.18034/gdeb.v5i1.126",
+    "keywords": "Labour Market working hours women participation family size",
+    "year": "2016",
+    "url": "journals/gdeb/2016/3/"
+  },
+  {
+    "title": "Corporate Social Responsibility: Dimensions and Challenges in Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Mohammad Awal Hossen",
+    "doi": "10.18034/gdeb.v5i1.127",
+    "keywords": "Corporate social responsibility CSR dimensions CSR challenges developing countries Bangladesh",
+    "year": "2016",
+    "url": "journals/gdeb/2016/4/"
+  },
+  {
+    "title": "Consumer Perception of Selecting Brand: A Comparative Study between Pepsi Cola and Mojo Cola",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Kamal Hossain; Subrata Kumar; Mohammad Ataur Rahman",
+    "doi": "10.18034/gdeb.v5i1.128",
+    "keywords": "Brand Quality Price Influenced by Others Advertising Packaging Customer Based Brand Equity Model",
+    "year": "2016",
+    "url": "journals/gdeb/2016/5/"
+  },
+  {
+    "title": "Development Issues and Potential Safeguards: A Study on Bangladesh Stock Market",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Toufique Hossain",
+    "doi": "10.18034/gdeb.v5i1.129",
+    "keywords": "Financial Safeguards Corporate Governance Financial Reporting Act Special Tribunal",
+    "year": "2016",
+    "url": "journals/gdeb/2016/6/"
+  },
+  {
+    "title": "Impact of Compensation Factors on Teachers’ Job Satisfaction: An Econometric Focus",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Dhanonjoy Kumar",
+    "doi": "10.18034/gdeb.v5i2.130",
+    "keywords": "Job Satisfaction Allowance Basic Pay Compensation Retirement Benefits",
+    "year": "2016",
+    "url": "journals/gdeb/2016/7/"
+  },
+  {
+    "title": "Key Ratios Analysis between Conventional and Islamic Banking in Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Ayesha Siddiqua; A. N. M. Minhajul Haque Chowdhury; Md. Jahangir Alam Siddikee; Abu Sayed Md. Mahmudul Haque Chowdhury; Shahnaz Parvin",
+    "doi": "10.18034/gdeb.v5i2.131",
+    "keywords": "Bank Conventional banking Islamic banking ratio analysis",
+    "year": "2016",
+    "url": "journals/gdeb/2016/8/"
+  },
+  {
+    "title": "A Theoretical Evaluation of the Socio Economic Influence on the Employees of Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Mosaddeak Khan Chowdhury",
+    "doi": "10.18034/gdeb.v5i2.132",
+    "keywords": "Topography patron-client relationship population and poverty syndrome of affluence historical influence weather influence fish justice",
+    "year": "2016",
+    "url": "journals/gdeb/2016/9/"
+  },
+  {
+    "title": "Impact of Packaging on Consumer Buying Behavior at Dhaka City",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Wahida Shahan Tinne",
+    "doi": "10.18034/gdeb.v5i2.133",
+    "keywords": "Consumer Buying Behavior Packaging Color Background Image Packaging Material Font Style Design of Wrapper Printed Information and Innovation",
+    "year": "2016",
+    "url": "journals/gdeb/2016/10/"
+  },
+  {
+    "title": "Strategies for Organizational Intervention to Develop a World-Class Company",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "José G. Vargas-Hernández; M. I. Julián Adolfo Adame Miranda",
+    "doi": "10.18034/gdeb.v5i2.134",
+    "keywords": "World Class Company strategy organizational intervention",
+    "year": "2016",
+    "url": "journals/gdeb/2016/11/"
+  },
+  {
+    "title": "Customer Perception on Bank Service Quality: A Comparative Study between Conventional Commercial Banks and Islamic Commercial Banks in Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Sonia Rezina; Nur Ahmad; Farhana Mitu; Mohitul Ameen Ahmed Mustafi",
+    "doi": "10.18034/gdeb.v5i2.135",
+    "keywords": "Conventional Commercial Banks Islamic Commercial Banks Customer Perception Service Quality",
+    "year": "2016",
+    "url": "journals/gdeb/2016/12/"
+  },
+  {
+    "title": "Data Scientist Careers: Applied Orientation for the Beginners",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Mahesh Babu Pasupuleti",
+    "doi": "10.18034/gdeb.v5i2.617",
+    "keywords": "Data Scientist Data Scientist Career Big Data Data Scientist Skills",
+    "year": "2016",
+    "url": "journals/gdeb/2016/13/"
+  },
+  {
+    "title": "Business Value of Digitization: Curse or Blessing?",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Sreekanth Dekkati; Upendar Rao Thaduri; Karu Lal",
+    "doi": "10.18034/gdeb.v5i2.702",
+    "keywords": "Digitization Digital Transformation Business Value",
+    "year": "2016",
+    "url": "journals/gdeb/2016/14/"
+  },
+  {
+    "title": "Prediction of Potential Future IT Personnel in Bangladesh using Machine Learning Classifier",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Hasnat Parvez; Most. Moriom Khatun; Sayed Mohsin Reza; Md. Mahfujur Rahman; Md. Fazlul Karim Patwary",
+    "doi": "10.18034/gdeb.v6i1.112",
+    "keywords": "Future IT Personnel Developing Country Machine Learning Classifier",
+    "year": "2017",
+    "url": "journals/gdeb/2017/1/"
+  },
+  {
+    "title": "Financial Inclusion through Mobile Micro Banking: Building a Prototype for Transaction Cost Efficiency in Microfinance Practice",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "A H M Belayeth Hussain",
+    "doi": "10.18034/gdeb.v6i1.113",
+    "keywords": "Mobile banking microfinance prototype financial inclusion transaction costs",
+    "year": "2017",
+    "url": "journals/gdeb/2017/2/"
+  },
+  {
+    "title": "Capital Budgeting Practices in Financial Institutions (FIs): An Empirical Study in the Case of Ethiopia",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Dakito Alemu Kesto; Jaladi Ravi",
+    "doi": "10.18034/gdeb.v6i1.114",
+    "keywords": "Cost of capital capital budgeting technique PBP net present value IRR",
+    "year": "2017",
+    "url": "journals/gdeb/2017/3/"
+  },
+  {
+    "title": "Influence of Service Quality on Muslim Customers’ Satisfaction towards Islamic Banking: A Study on Malaysian Islamic Banks",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Bashir Uddin; Sayma Sadia Shawon; A B M Asadullah",
+    "doi": "10.18034/gdeb.v6i1.115",
+    "keywords": "Trust assurance tangibility responsiveness empathy customer satisfaction customer loyalty Islamic banking Malaysia",
+    "year": "2017",
+    "url": "journals/gdeb/2017/4/"
+  },
+  {
+    "title": "Analysis of the Financial Soundness of Footwear Industry in Bangladesh: An Empirical Study using Z-score",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Ishrat Jahan; Fareen Zaman",
+    "doi": "10.18034/gdeb.v6i1.116",
+    "keywords": "Footwear industry financial health Altman’s Z-Score bankruptcy",
+    "year": "2017",
+    "url": "journals/gdeb/2017/5/"
+  },
+  {
+    "title": "An Appraisal of Economic Dimension in Nigeria’s Multilateral Diplomacy",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Oladimeji Talibu",
+    "doi": "10.18034/gdeb.v6i2.117",
+    "keywords": "Economy Multilateral Diplomacy Foreign Policy Nigeria",
+    "year": "2017",
+    "url": "journals/gdeb/2017/6/"
+  },
+  {
+    "title": "A Comparative Analysis of Customers’ Satisfaction of Telecommunications Industries: A Reference from Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Mohammad Kamrul Ahsan",
+    "doi": "10.18034/gdeb.v6i2.118",
+    "keywords": "Comparative analysis Telecommunication Companies Customers’ satisfaction",
+    "year": "2017",
+    "url": "journals/gdeb/2017/7/"
+  },
+  {
+    "title": "Examining the Performance of Islamic Banks in the Context of Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Ayesha Siddiqua",
+    "doi": "10.18034/gdeb.v6i2.119",
+    "keywords": "Islamic banking performance growth trend analysis",
+    "year": "2017",
+    "url": "journals/gdeb/2017/8/"
+  },
+  {
+    "title": "Factors Affecting Purchase Intention towards Smartphone Brand: A Study on Bangladeshi Private University Students",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Azmol Hossain; Zahidul Islam; Sardar Mohammad Tauhidul Islam; Mohitul Ameen Ahmed Mustafi",
+    "doi": "10.18034/gdeb.v6i2.120",
+    "keywords": "Smartphone Brand Image Purchase Intention Structural Equation Modeling (SEM) Private University",
+    "year": "2017",
+    "url": "journals/gdeb/2017/9/"
+  },
+  {
+    "title": "Relationships between Inflation Rate and Market Value per Share of Commercial Banks: Evidence from Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Abu Nomaan Mohammad Minhajul Haque Chowdhury",
+    "doi": "10.18034/gdeb.v6i2.121",
+    "keywords": "Commercial banks inflation market value per share coefficient of determination coefficient of correlation",
+    "year": "2017",
+    "url": "journals/gdeb/2017/10/"
+  },
+  {
+    "title": "Artificial Intelligence Price Emulator: A Study on Cryptocurrency",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Apoorva Ganapathy; Taposh Kumar Neogy",
+    "doi": "10.18034/gdeb.v6i2.558",
+    "keywords": "Cryptocurrency Artificial Intelligence Emulator Machine Learning Blockchain Volatility Coin Algorithms",
+    "year": "2017",
+    "url": "journals/gdeb/2017/11/"
+  },
+  {
+    "title": "Business Security Threat Overview Using IT and Business Intelligence",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Upendar Rao Thaduri",
+    "doi": "10.18034/gdeb.v6i2.703",
+    "keywords": "Information Systems Management Strategy Business Intelligence Database Infrastructure Security Threats",
+    "year": "2017",
+    "url": "journals/gdeb/2017/12/"
+  },
+  {
+    "title": "Thermoplastic Elastomers: Emerging Trends and Applications in Rubber Manufacturing",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Jayadip GhanshyamBhai Tejani",
+    "doi": "10.18034/gdeb.v6i2.737",
+    "keywords": "Thermoplastic Elastomers Rubber Manufacturing Polymer Blends Material Science Additive Manufacturing Sustainable Materials Mechanical Properties",
+    "year": "2017",
+    "url": "journals/gdeb/2017/13/"
+  },
+  {
+    "title": "Training for Cost-Effectiveness vs. Training as Tax Evasion Tool – A Study on Selected Private Companies in Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Tanjela Hossain; Md. Asad Noor",
+    "doi": "10.18034/gdeb.v7i1.103",
+    "keywords": "Training tax evasion cost-effectiveness budgeting",
+    "year": "2018",
+    "url": "journals/gdeb/2018/1/"
+  },
+  {
+    "title": "Effects of Land Ownership Disputes on Social Structure in Tehsil Dargai District Malakand",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Muhammad Nisar",
+    "doi": "10.18034/gdeb.v7i1.104",
+    "keywords": "Land Land Commercialization Social Structure Disputes",
+    "year": "2018",
+    "url": "journals/gdeb/2018/2/"
+  },
+  {
+    "title": "Quality of Work Life among Women Employees Working in RMG Sector of Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Tanjela Hossain; Hasan Shirazi",
+    "doi": "10.18034/gdeb.v7i1.106",
+    "keywords": "Quality of work life (QWL) Job satisfaction Work environment Work flexibility & Performance RMG",
+    "year": "2018",
+    "url": "journals/gdeb/2018/3/"
+  },
+  {
+    "title": "Corporate Social Responsibility (CSR) of MNCs in Bangladesh: A Study on Nestlé Bangladesh Limited",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Monsur Ali",
+    "doi": "10.18034/gdeb.v7i2.108",
+    "keywords": "Corporation CSR MNC Nestlé Bangladesh stakeholders Bangladesh",
+    "year": "2018",
+    "url": "journals/gdeb/2018/4/"
+  },
+  {
+    "title": "Impact of Globalization on Human Resource Management",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Manna Akter Lina",
+    "doi": "10.18034/gdeb.v7i2.109",
+    "keywords": "Human Resource Management Globalization Multinational Company Cultural Diversity Global Competitiveness, Global Workforce",
+    "year": "2018",
+    "url": "journals/gdeb/2018/5/"
+  },
+  {
+    "title": "Comparative Analysis of Islamic and Conventional Mutual Funds’ Performance during Financial Crisis and Non-crisis Periods in Pakistan",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Imran Ahmed; Danish Ahmed Siddiqui",
+    "doi": "10.18034/gdeb.v7i2.111",
+    "keywords": "Mutual funds financial crisis risk equity income asset return net asset value t-test",
+    "year": "2018",
+    "url": "journals/gdeb/2018/6/"
+  },
+  {
+    "title": "The Impact of Artificial Intelligence on Innovation",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Takudzwa Fadziso",
+    "doi": "10.18034/gdeb.v7i2.515",
+    "keywords": "Artificial intelligence innovation competition policy economic cost",
+    "year": "2018",
+    "url": "journals/gdeb/2018/7/"
+  },
+  {
+    "title": "The Object-Oriented Database Management System versus the Relational Database Management System: A Comparison",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Mounika Mandapuram; Md. Faruk Hosen",
+    "doi": "10.18034/gdeb.v7i2.657",
+    "keywords": "OODBMS RDBMS Contrast Involvedness Legacy",
+    "year": "2018",
+    "url": "journals/gdeb/2018/8/"
+  },
+  {
+    "title": "Unraveling Java's Prowess and Adaptable Architecture in Modern Software Development",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Parikshith Reddy Baddam; Vishal Reddy Vadiyala; Upendar Rao Thaduri",
+    "doi": "10.18034/gdeb.v7i2.710",
+    "keywords": "Java Programming Language Java Virtual Machine (JVM) Object-Oriented Programming (OOP) Security Cross-Platform Development Application Development Java Features",
+    "year": "2018",
+    "url": "journals/gdeb/2018/9/"
+  },
+  {
+    "title": "Data-Driven Decision Making: A Framework for Integrating Workforce Analytics and Predictive HR Metrics in Digitalized Environments",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Ferdouse Ara Tuli; Aleena Varghese; Janaki Rama Phanendra Kumar Ande",
+    "doi": "10.18034/gdeb.v7i2.724",
+    "keywords": "Workforce Analytics Predictive HR Metrics Human Resource Management Data Analytics Decision Support Systems Organizational Efficiency Strategic Planning",
+    "year": "2018",
+    "url": "journals/gdeb/2018/10/"
+  },
+  {
+    "title": "Stochastic Optimization Models for Supply Chain Management: Integrating Uncertainty into Decision-Making Processes",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Dileep Reddy Goda; Sridhar Reddy Yerram; Suman Reddy Mallipeddi",
+    "doi": "10.18034/gdeb.v7i2.725",
+    "keywords": "Stochastic Optimization Supply Chain Management Uncertainty Integration Modeling Uncertainty Decision Processes Probabilistic Models Logistics Optimization",
+    "year": "2018",
+    "url": "journals/gdeb/2018/11/"
+  },
+  {
+    "title": "An Evaluation on CSR Expenditures and Its Relationship with Financial Performance Variables of the Nationalized Commercial Banks (NCBs) in Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Mst. Hasna Banu; Aditi Sonia Aishi; Taposh Kumar Neogy",
+    "doi": "10.18034/gdeb.v8i1.94",
+    "keywords": "CSR Financial Performance Nationalized Commercial Banks Bangladesh",
+    "year": "2019",
+    "url": "journals/gdeb/2019/1/"
+  },
+  {
+    "title": "Impact of Customer, Environment and Company Side Uncertainty and Risk on Logistical Performance: An Analysis on Pakistan Courier Industry",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Sehran Akram; Danish Ahmed Siddiqui",
+    "doi": "10.18034/gdeb.v8i1.95",
+    "keywords": "Customer environment risk uncertainty logistics SEM",
+    "year": "2019",
+    "url": "journals/gdeb/2019/2/"
+  },
+  {
+    "title": "Factors Affecting Islamic and Conventional Mutual Funds’ Returns. A Comparative Analysis of Different Classes of Funds in Pakistan",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Imran Ahmed; Danish Ahmed Siddiqui",
+    "doi": "10.18034/gdeb.v8i1.96",
+    "keywords": "Mutual funds equity income asset allocation regression analysis macro-economic variables",
+    "year": "2019",
+    "url": "journals/gdeb/2019/3/"
+  },
+  {
+    "title": "Challenges and Opportunities of Grocery Business: A Study on Rangpur City Corporation in Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Omar Faruque; Ayasha Siddiqua",
+    "doi": "10.18034/gdeb.v8i1.97",
+    "keywords": "Grocery Business Rangpur City Corporation (RCC) Capital Employed Income Generation",
+    "year": "2019",
+    "url": "journals/gdeb/2019/4/"
+  },
+  {
+    "title": "Human Resource Information System (HRIS): An Important Element of Modern Organization",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Manna Akter Lina",
+    "doi": "10.18034/gdeb.v8i2.98",
+    "keywords": "Human Resource Human Resource Information system Payroll Talent Management Recruitment Training",
+    "year": "2019",
+    "url": "journals/gdeb/2019/5/"
+  },
+  {
+    "title": "Customers’ Driven Green Supply Management and Organization Performance",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Asad Ullah Shah; Danish Ahmed Siddiqui",
+    "doi": "10.18034/gdeb.v8i2.99",
+    "keywords": "green supply chain management suppliers sustainability Pakistan",
+    "year": "2019",
+    "url": "journals/gdeb/2019/6/"
+  },
+  {
+    "title": "Impact of Management Information Systems (MIS) on Decision Making",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Monsur Ali",
+    "doi": "10.18034/gdeb.v8i2.100",
+    "keywords": "MIS Database Information access Decision support system Decision quality Decision-making process",
+    "year": "2019",
+    "url": "journals/gdeb/2019/7/"
+  },
+  {
+    "title": "The Influence of Blue Ocean Strategy on Organizational Performance",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Habibur Rahman; Sabbrina Choudhury",
+    "doi": "10.18034/gdeb.v8i2.101",
+    "keywords": "blue ocean strategy red ocean strategy organizational performance creative competition",
+    "year": "2019",
+    "url": "journals/gdeb/2019/8/"
+  },
+  {
+    "title": "Artificial Intelligence: Implication on Management",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Venkata Koteswara Rao Ballamudi",
+    "doi": "10.18034/gdeb.v8i2.540",
+    "keywords": "Artificial Intelligence Management Organization Organizational Management",
+    "year": "2019",
+    "url": "journals/gdeb/2019/9/"
+  },
+  {
+    "title": "Lexical Analysis in Content Management System Details",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Takudzwa Fadziso",
+    "doi": "10.18034/gdeb.v8i2.559",
+    "keywords": "Lexer lexical tokenization token analysis parser cascading",
+    "year": "2019",
+    "url": "journals/gdeb/2019/10/"
+  },
+  {
+    "title": "Application Portfolio Profiling and Appraisal as Part of Enterprise Adoption of Cloud Computing",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Venkata Naga Satya Surendra Chimakurthi",
+    "doi": "10.18034/gdeb.v8i2.610",
+    "keywords": "Cloud Migration Enterprise Cloud Computing Adoption Application Portfolio Assessment Application Portfolio Profiling",
+    "year": "2019",
+    "url": "journals/gdeb/2019/11/"
+  },
+  {
+    "title": "Behavioral and Perceptual Models for Secure Data Analysis and Management",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Sandesh Achar",
+    "doi": "10.18034/gdeb.v8i2.653",
+    "keywords": "Collective Behavior Analysis Artificial intelligence Data Model",
+    "year": "2019",
+    "url": "journals/gdeb/2019/12/"
+  },
+  {
+    "title": "React Native for Android: Cross-Platform Mobile Application Development",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Sreekanth Dekkati; Karu Lal; Harshith Desamsetti",
+    "doi": "10.18034/gdeb.v8i2.696",
+    "keywords": "React Native ReactJS Android Apps iOS NativeDriver",
+    "year": "2019",
+    "url": "journals/gdeb/2019/13/"
+  },
+  {
+    "title": "Evolution of Smart Farming: Integrating IoT and AI in Agricultural Engineering",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Mounika Mandapuram; Ravikiran Mahadasa; Pavani Surarapu",
+    "doi": "10.18034/gdeb.v8i2.714",
+    "keywords": "Smart Farming, Internet of Things (IoT) Artificial Intelligence (AI) Agricultural Engineering Crop Monitoring Data Analytics Machine Learning",
+    "year": "2019",
+    "url": "journals/gdeb/2019/14/"
+  },
+  {
+    "title": "Adverse Effects of Climate Change in Bangladesh: its Physiological and Economic Impacts",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Nusrat Jahan",
+    "doi": "10.18034/gdeb.v9i1.102",
+    "keywords": "Greenhouse effect Salinity Sea level Riverbank erosions Mangrove forest",
+    "year": "2020",
+    "url": "journals/gdeb/2020/1/"
+  },
+  {
+    "title": "Prospects of Green Marketing in Bangladesh: An Empirical Study on Green Marketing",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Amimul Ehasan",
+    "doi": "10.18034/gdeb.v9i1.276",
+    "keywords": "Green Marketing environment consumer green technology green food",
+    "year": "2020",
+    "url": "journals/gdeb/2020/2/"
+  },
+  {
+    "title": "Comparison of the Financial Performance between Square Pharmaceuticals Limited and Beximco Pharmaceuticals Limited: DuPont Analysis",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Mohammad Jafaur Ahamed",
+    "doi": "10.18034/gdeb.v9i1.506",
+    "keywords": "Pharmaceuticals company DuPont analysis Operating efficiency Bangladesh",
+    "year": "2020",
+    "url": "journals/gdeb/2020/3/"
+  },
+  {
+    "title": "O2O Business Model of Meituan in China",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md Saikat Hosen",
+    "doi": "10.18034/gdeb.v9i1.508",
+    "keywords": "Business Model E-Commerce Meituan China Financial Ratio",
+    "year": "2020",
+    "url": "journals/gdeb/2020/4/"
+  },
+  {
+    "title": "Assessing the Nature of Job Satisfaction Level: A Study on Private Bank Employees in Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Najmul Hasan; Shazia Afrin; Mostafijur Rahman; Alim Al Ayub Ahmed",
+    "doi": "10.18034/gdeb.v9i2.511",
+    "keywords": "Job satisfaction Chi-square test demographic characteristics Bank employees Bangladesh",
+    "year": "2020",
+    "url": "journals/gdeb/2020/5/"
+  },
+  {
+    "title": "Gender Diversity in the Boardroom and the Firm Financial Performance of DSE Listed Companies in Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Shobnom Munira",
+    "doi": "10.18034/gdeb.v9i2.513",
+    "keywords": "Gender Diversity Boardroom Firm Performance DSE Listed Companies Bangladesh",
+    "year": "2020",
+    "url": "journals/gdeb/2020/6/"
+  },
+  {
+    "title": "Robots in Retail Marketing: A Timely Opportunity",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Praveen Kumar Donepudi",
+    "doi": "10.18034/gdeb.v9i2.527",
+    "keywords": "Automation artificial intelligence robots retail marketing",
+    "year": "2020",
+    "url": "journals/gdeb/2020/7/"
+  },
+  {
+    "title": "Artificial Intelligence Driven Crypto Currencies",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Apoorva Ganapathy; Md. Redwanuzzaman; Md. Mahbubur Rahaman; Wahiduzzaman Khan",
+    "doi": "10.18034/gdeb.v9i2.557",
+    "keywords": "Cryptocurrency Cryptography Artificial Intelligence Data Encryption Deep Learning Blockchain Bitcoin",
+    "year": "2020",
+    "url": "journals/gdeb/2020/8/"
+  },
+  {
+    "title": "Intersection of Artificial Intelligence, Machine Learning, and Internet of Things – An Economic Overview",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Mani Manavalan",
+    "doi": "10.18034/gdeb.v9i2.584",
+    "keywords": "Internet of Things Artificial Intelligence Machine Learning Internet of Everything",
+    "year": "2020",
+    "url": "journals/gdeb/2020/9/"
+  },
+  {
+    "title": "Digital Asset Management: A Lowdown on Intricacies of Digital Rights and Permissions",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Venkata Naga Satya Surendra Chimakurthi",
+    "doi": "10.18034/gdeb.v9i2.605",
+    "keywords": "Asset Management Media Content Financial Strategy",
+    "year": "2020",
+    "url": "journals/gdeb/2020/10/"
+  },
+  {
+    "title": "Application of Artificial Intelligence (AI) Technologies to Accelerate Market Segmentation",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Mounika Mandapuram; Sai Srujan Gutlapalli; Manjunath Reddy; Anusha Bodepudi",
+    "doi": "10.18034/gdeb.v9i2.662",
+    "keywords": "Artificial Intelligence Sales and Marketing Market Segmentation Machine Learning Digitalization Trends",
+    "year": "2020",
+    "url": "journals/gdeb/2020/11/"
+  },
+  {
+    "title": "Relational Database Management Systems in Business and Organization Strategies",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Harshith Desamsetti",
+    "doi": "10.18034/gdeb.v9i2.700",
+    "keywords": "Variation Relational Database Database Management Systems Organization Strategies",
+    "year": "2020",
+    "url": "journals/gdeb/2020/12/"
+  },
+  {
+    "title": "Beyond Human Judgment: Exploring the Impact of Artificial Intelligence on HR Decision-Making Efficiency and Fairness",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md Abul Khair; Ravikiran Mahadasa; Ferdouse Ara Tuli; Janaki Rama Phanendra Kumar Ande",
+    "doi": "10.18034/gdeb.v9i2.730",
+    "keywords": "Artificial Intelligence Human Resources HR Decision Making Human Judgment AI in HR Ethical AI",
+    "year": "2020",
+    "url": "journals/gdeb/2020/13/"
+  },
+  {
+    "title": "The Impact of Labor Mobility on Living Standard: an Empirical Study on the Northern Region of Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Omar Faruque",
+    "doi": "10.18034/gdeb.v10i1.586",
+    "keywords": "Labor Mobilization Remittance Living Standard Productivity",
+    "year": "2021",
+    "url": "journals/gdeb/2021/1/"
+  },
+  {
+    "title": "Increasing the Adoption of Canadian Retail Businesses’ Websites: Canadian Young Generation Consumers' Enticement",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Allen Lim Chong Guan; Goi Chai Lee; Peter Dell",
+    "doi": "10.18034/gdeb.v10i1.596",
+    "keywords": "Retail Business Adoption of Retail Websites Young Generation Consumers' Enticement",
+    "year": "2021",
+    "url": "journals/gdeb/2021/2/"
+  },
+  {
+    "title": "The Nexus between the Machine Learning Techniques and Software Project Estimation",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Shelim Miah; Mahesh Babu Pasupuleti; Harshini Priya Adusumalli",
+    "doi": "10.18034/gdeb.v10i1.627",
+    "keywords": "Software Project Software Estimation Software Project Management Machine Learning Technique",
+    "year": "2021",
+    "url": "journals/gdeb/2021/3/"
+  },
+  {
+    "title": "The Implications of Artificial Intelligence for the Future of the Workforce Markets",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Mahesh Babu Pasupuleti; Md. Nur-E-Alam Siddique",
+    "doi": "10.18034/gdeb.v10i2.628",
+    "keywords": "Artificial Intelligence Technology Labor Market Economic Growth Unemployment",
+    "year": "2021",
+    "url": "journals/gdeb/2021/4/"
+  },
+  {
+    "title": "Enterprise SaaS Workloads on New-Generation Infrastructure-as-Code (IaC) on Multi-Cloud Platforms",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Sandesh Achar",
+    "doi": "10.18034/gdeb.v10i2.652",
+    "keywords": "Infrastructure Provisioning SaaS Infrastructure as Code Cloud Computing Multi-Cloud",
+    "year": "2021",
+    "url": "journals/gdeb/2021/5/"
+  },
+  {
+    "title": "Community Engagement in Southeast Asia's Tourism Industry: Empowering Local Economies",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Shati Sarmin Rahman; Parikshith Reddy Baddam",
+    "doi": "10.18034/gdeb.v10i2.715",
+    "keywords": "Community Engagement South East Asia Tourism Industry Local Economies Empowerment Sustainable Tourism Stakeholder Participation Cultural Preservation Economic Development",
+    "year": "2021",
+    "url": "journals/gdeb/2021/6/"
+  },
+  {
+    "title": "AI-Powered Decentralized Recruitment System on the Blockchain",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Janaki Rama Phanendra Kumar Ande",
+    "doi": "10.18034/gdeb.v10i2.734",
+    "keywords": "AI Recruitment Decentralized Hiring Blockchain Technology Recruitment Automation Decentralized HR Smart Contracts in Recruitment",
+    "year": "2021",
+    "url": "journals/gdeb/2021/7/"
+  },
+  {
+    "title": "Enhancing Food Service Sales through AI and Automation in Convenience Store Kitchens",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Dipakkumar Kanubhai Sachani; Niravkumar Dhameliya; Kishore Mullangi; Sunil Kumar Reddy Anumandla; Sai Charan Reddy Vennapusa",
+    "doi": "10.18034/gdeb.v10i2.754",
+    "keywords": "AI Integration Food Service Sales Convenience Stores Kitchen Efficiency Smart Technologies Food Service Automation",
+    "year": "2021",
+    "url": "journals/gdeb/2021/8/"
+  },
+  {
+    "title": "Natural Language Processing for Automated Customer Service in Banking",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Manzoor Anwar Mohammed",
+    "doi": "10.18034/gdeb.v10i2.759",
+    "keywords": "Natural Language Processing Automated Customer Service Banking Chatbots Machine Learning Sentiment Analysis NLP Applications AI in Banking",
+    "year": "2021",
+    "url": "journals/gdeb/2021/9/"
+  },
+  {
+    "title": "Robotics and Algorithmic Trading: A New Era in Stock Market Trend Analysis",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Jaya Chandra Srikanth Gummadi; Narasimha Rao Boinapalli; Rajasekhar Reddy Talla; Deekshith Narsina",
+    "doi": "10.18034/gdeb.v10i2.769",
+    "keywords": "Robotics Algorithmic Trading Stock Market Trend Analysis Financial Technology Quantitative Finance Data Analytics Investment Strategies",
+    "year": "2021",
+    "url": "journals/gdeb/2021/10/"
+  },
+  {
+    "title": "Strategies to Reduce Occupational Fraud in Small Restaurants",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Angel Ortiz-García",
+    "doi": "10.18034/gdeb.v11i1.620",
+    "keywords": "Occupational Fraud Restaurants Small Businesses Business Risk",
+    "year": "2022",
+    "url": "journals/gdeb/2022/1/"
+  },
+  {
+    "title": "Business Prospect of Recycling Household Wastage: A Study on Gopalganj District of Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Solaiman Hossain; Md. Saiful Islam; Atia Ibnat Prova; Monisha Saha; Taposh Kumar Neogy",
+    "doi": "10.18034/gdeb.v11i1.624",
+    "keywords": "Business Prospect Recycling Household Wastage Gopalganj District Bangladesh",
+    "year": "2022",
+    "url": "journals/gdeb/2022/2/"
+  },
+  {
+    "title": "Usage Characteristics of Mobile Telecommunication Services: Individual Service Recipient Perspective in Rajshahi District of Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Zahid Hossain",
+    "doi": "10.18034/gdeb.v11i1.630",
+    "keywords": "Usage Characteristics Consumer Demographics Mobile Telecommunication Service Non-voice Service Bangladesh",
+    "year": "2022",
+    "url": "journals/gdeb/2022/3/"
+  },
+  {
+    "title": "Impact of Management Systems and Motivational Factors on Employee Satisfaction in the Health Sector: A Study on Rangpur City Corporation Area",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Afifa Isrot",
+    "doi": "10.18034/gdeb.v11i1.636",
+    "keywords": "Employee management Employee motivation Job satisfaction",
+    "year": "2022",
+    "url": "journals/gdeb/2022/4/"
+  },
+  {
+    "title": "Relationship between the Corporate Disclosure and Profitability: An Empirical Analysis of the Commercial Banks in Bangladesh",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Ranjit Kumar Das",
+    "doi": "10.18034/gdeb.v11i2.656",
+    "keywords": "Disclosure Checklist Level of Corporate Disclosure Private Commercial Banks Profitability Attributes",
+    "year": "2022",
+    "url": "journals/gdeb/2022/5/"
+  },
+  {
+    "title": "Revolutionizing Customer Experience through Innovative Digital Marketing Approaches",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Parikshith Reddy Baddam",
+    "doi": "10.18034/gdeb.v11i2.716",
+    "keywords": "Digital Marketing Revolutionizing Innovative Approaches Customer Engagement Digital Transformation Marketing Strategies Technological Advancements User-Centric Platforms",
+    "year": "2022",
+    "url": "journals/gdeb/2022/6/"
+  },
+  {
+    "title": "Crisis Management in South East Asia's Tourism Industry: Resilience and Adaptation Strategies",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Ferdouse Ara Tuli; Vishal Reddy Vadiyala",
+    "doi": "10.18034/gdeb.v11i2.717",
+    "keywords": "Crisis Management South East Asia Tourism Industry Resilience Adaptation Strategies Risk Mitigation Destination Recovery Stakeholder Engagement Economic Impact Sustainable Tourism",
+    "year": "2022",
+    "url": "journals/gdeb/2022/7/"
+  },
+  {
+    "title": "Exploring the Impact of Digital Transformation on Business Operations and Customer Experience",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Kanaka Rakesh Varma Kothapalli",
+    "doi": "10.18034/gdeb.v11i2.760",
+    "keywords": "Digital Transformation Business Operations Customer Experience Technology Integration Innovation Strategies Digital Tools Change Management",
+    "year": "2022",
+    "url": "journals/gdeb/2022/8/"
+  },
+  {
+    "title": "Blockchain’s Influence on Asset Management and Investment Strategies",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Pavan Kumar Gade; Narayana Reddy Bommu Sridharlakshmi; Abhishekar Reddy Allam; Christopher Ryan Thompson; Satya Surya MKLG Gudimetla Naga Venkata",
+    "doi": "10.18034/gdeb.v11i2.772",
+    "keywords": "Blockchain Technology Asset Management Tokenization Portfolio Diversification Smart Contracts Financial Transparency Digital Assets",
+    "year": "2022",
+    "url": "journals/gdeb/2022/9/"
+  },
+  {
+    "title": "Interdisciplinary Nature of Computational Science Cases in Business Studies",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Amir Husen; Syed Mustafizur Rahman Chowdhury",
+    "doi": "10.18034/gdeb.v12i1.692",
+    "keywords": "Computational Science Business Analytics Interdisciplinary Integration Financial Modeling Ethical Considerations",
+    "year": "2023",
+    "url": "journals/gdeb/2023/1/"
+  },
+  {
+    "title": "Digitization History and its Impact on the Economy, Employment, and Society",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Raihana Sadia; Ferdouse Ara Tuli; Karu Lal",
+    "doi": "10.18034/gdeb.v12i1.707",
+    "keywords": "Digitization History Economic Impact Society Employment",
+    "year": "2023",
+    "url": "journals/gdeb/2023/2/"
+  },
+  {
+    "title": "Navigating the Landscape of Mobile Banking in Bangladesh: A Critical Examination of Challenges and Opportunities",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "B. M. Sajedul Karim; Md. Rashed Billah; Most. Tania Khatun; Nurunnahar; Md. Afsarul Islam; Md. Mostafijur Rahman",
+    "doi": "10.18034/gdeb.v12i1.708",
+    "keywords": "Mobile Banking Likert Scale Frequency Test Bangladesh",
+    "year": "2023",
+    "url": "journals/gdeb/2023/3/"
+  },
+  {
+    "title": "Machine Learning-Driven Gamification: Boosting User Engagement in Business",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Kazi Ahmed Farhan; A B M Asadullah; Hari Priya Kommineni; Pavan Kumar Gade; Satya Surya MKLG Gudimetla Naga Venkata",
+    "doi": "10.18034/gdeb.v12i1.774",
+    "keywords": "Machine Learning Gamification User Engagement Behavior Prediction Data Privacy Reward Optimization Algorithmic Bias Adaptive Systems Business Strategy",
+    "year": "2023",
+    "url": "journals/gdeb/2023/4/"
+  },
+  {
+    "title": "Cybersecurity Risks in Financial Transactions: Implications for Global Trade and Economic Development",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "RamMohan Reddy Kundavaram; Abhishake Reddy Onteddu; Md. Nizamuddin; Krishna Devarapu",
+    "doi": "10.18034/gdeb.v12i2.787",
+    "keywords": "Cybersecurity Risks Financial Transactions Global Trade Economic Development Digital Finance Cyber Threats Supply Chain Finance Cyberattack Mitigation",
+    "year": "2023",
+    "url": "journals/gdeb/2023/5/"
+  },
+  {
+    "title": "Evaluating the Impact of Liquidity and Solvency on Profitability: An Empirical Study",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Taposh Kumar Neogy; Md. Solaiman Hossain; Md. Obaidur Rahman",
+    "doi": "10.18034/gdeb.v12i2.729",
+    "keywords": "Liquidity Solvency Profitability DSE Conventional PCBs",
+    "year": "2023",
+    "url": "journals/gdeb/2023/6/"
+  },
+  {
+    "title": "Supply Chain Optimization: Machine Learning Applications in Inventory Management for E-Commerce",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Ferdouse Ara Tuli; Manzoor Anwar Mohammed; Dipakkumar Kanubhai Sachani",
+    "doi": "10.18034/gdeb.v13i1.758",
+    "keywords": "Supply Chain Optimization Machine Learning Inventory Management E-Commerce Artificial Intelligence Demand Prediction Inventory Optimization",
+    "year": "2024",
+    "url": "journals/gdeb/2024/1/"
+  },
+  {
+    "title": "Harnessing Blue Economy Potential for Sustainable Development: Navigating Opportunities and Challenges",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Farhanaz Luna",
+    "doi": "10.18034/gdeb.v13i1.768",
+    "keywords": "Blue Economy Sustainable Development Ocean Resources Marine Ecosystems Sustainable Investment Coastal Tourism",
+    "year": "2024",
+    "url": "journals/gdeb/2024/2/"
+  },
+  {
+    "title": "Financial Performance and Cost Efficiency in the Textile Industry: A CVP Analysis of Square Textile PLC and Paramount Textile PLC",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Mohammad Jafaur Ahamed",
+    "doi": "10.18034/gdeb.v13i1.775",
+    "keywords": "Cost Structure Cost-Volume-Profit Contribution Margin Break-Even-Point Margin of Safety",
+    "year": "2024",
+    "url": "journals/gdeb/2024/3/"
+  },
+  {
+    "title": "Impact of Institutional Distance and Cultural Distance on China’s OFDI in BRI Countries",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md Saikat Hosen; Md. Habibur Rahman",
+    "doi": "10.18034/gdeb.v13i1.777",
+    "keywords": "Outward Foreign Direct Investment Institutional Distance Cultural Distance China Belt and Road Countries",
+    "year": "2024",
+    "url": "journals/gdeb/2024/4/"
+  },
+  {
+    "title": "Data-Driven Business Intelligence in Energy Distribution: Analytics and Environment-Focused Approaches",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Hari Priya Kommineni; Pavan Kumar Gade; Satya Surya MKLG Gudimetla Naga Venkata; Aditya Manikyala",
+    "doi": "10.18034/gdeb.v13i1.779",
+    "keywords": "Data-Driven Business Intelligence Energy Distribution Environmental Sustainability Greenhouse Gas Emissions Renewable Energy Integration Smart Grid Technologies Artificial Intelligence",
+    "year": "2024",
+    "url": "journals/gdeb/2024/5/"
+  },
+  {
+    "title": "The Textile Industry in Bangladesh: Growth Trends, Challenges, and Future Prospects",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Md. Saheb Ali Mondal; Mohammad Main Uddin; Nazma Akter",
+    "doi": "10.18034/gdeb.v13i2.789",
+    "keywords": "Textile Sector GDP Contribution Export Growth Foreign Direct Investment (FDI) Readymade Garments (RMG) Green Factories Trade Policy Reforms",
+    "year": "2024",
+    "url": "journals/gdeb/2024/6/"
+  },
+  {
+    "title": "The Economic Cost of Heat Stress in Bangladesh's Ready-Made Garment Industry: Evidence on Productivity Loss, Medical Expenditure, and Absenteeism",
+    "journal": "GDEB",
+    "type": "Research article",
+    "authors": "Shah Md. Al-Emran Sarker",
+    "doi": "10.18034/gdeb.v14i1.801",
+    "keywords": "Heat stress Wet-bulb globe temperature Ready-made garments Productivity loss Out-of-pocket expenditure Absenteeism Climate change Occupational health economics",
+    "year": "2025",
+    "url": "journals/gdeb/2025/1/"
+  }
 ]

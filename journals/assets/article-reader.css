@@ -185,3 +185,20 @@
     padding: 2rem 1.25rem 1rem 0;
   }
 }
+
+/* Monthly usage reported by the former OJS site. */
+.download-history {
+  padding: 0;
+  max-height: 23rem;
+  overflow: auto;
+  list-style: none;
+}
+.download-history li {
+  display: grid;
+  grid-template-columns: 5rem minmax(3rem, 1fr) 3rem;
+  gap: .65rem;
+  align-items: center;
+  font-size: .9rem;
+}
+.download-history progress { width: 100%; accent-color: var(--reader-accent); }
+.download-history li span { text-align: end; font-variant-numeric: tabular-nums; }
