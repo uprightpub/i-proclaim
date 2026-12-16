@@ -96,3 +96,14 @@ if (doiRow && (articleTitle || articleDoi)) {
   scholarLink.textContent = "Search on Google Scholar";
   doiRow.append(scholarLink);
 }
+
+// Refresh AJHAL favicon across archive, issue and article readers.
+if (document.body.classList.contains("theme-ajhal")) {
+  const icon = document.querySelector('link[rel="icon"]');
+  const script = document.querySelector('script[src$="article-reader.js"]');
+  if (icon && script) {
+    icon.href = new URL("../ajhal/favicon.png?v=20261216", script.src).href;
+    icon.type = "image/png";
+    icon.sizes = "48x48";
+  }
+}
