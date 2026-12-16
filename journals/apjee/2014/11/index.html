@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fast Model-based Protein Homology Discovery without Alignment | APJEE</title>
+  <link rel="canonical" href="https://uprightpub.github.io/i-proclaim/journals/apjee/2014/11/">
+  <link rel="icon" href="../../favicon.png">
+  <link rel="stylesheet" href="../../../assets/journal.css">
+  <link rel="stylesheet" href="../../../assets/article-reader.css">
+  <script defer src="../../../assets/article-reader.js"></script>
+  <meta name="citation_journal_title" content="Asia Pacific Journal of Energy and Environment">
+<meta name="citation_journal_abbrev" content="Asia Pac. j. energy environ.">
+<meta name="citation_issn" content="2312-282X">
+<meta name="citation_author" content="Mani Manavalan">
+<meta name="citation_author_institution" content="LTI">
+<meta name="citation_title" content="Fast Model-based Protein Homology Discovery without Alignment">
+<meta name="citation_language" content="en">
+<meta name="citation_date" content="2014/12/31">
+<meta name="citation_volume" content="1">
+<meta name="citation_issue" content="2">
+<meta name="citation_firstpage" content="169">
+<meta name="citation_lastpage" content="184">
+<meta name="citation_doi" content="10.18034/apjee.v1i2.580">
+<meta name="citation_keywords" content="Protein homology discovery">
+<meta name="citation_keywords" content="Support vector machines (SVMs)">
+<meta name="citation_keywords" content="Homology detection">
+<meta name="citation_keywords" content="LSTM Network">
+<meta name="citation_abstract_html_url" content="https://uprightpub.github.io/i-proclaim/journals/apjee/2014/11/">
+<meta name="citation_pdf_url" content="https://uprightpub.github.io/i-proclaim/journals/apjee/2014/11/article.pdf">
+</head>
+<body class="theme-apjee article-reader">
+  <header class="site-header">
+    <nav class="wrap nav">
+      <a class="identity" href="../../"><img src="../../../../apjee-logo.png" alt=""><span>Asia Pacific Journal of Energy and Environment</span></a>
+      <div class="nav-links"><a href="../../archives/">Archives</a> <a href="../../../../journal-search.html?journal=APJEE">Search</a> <a href="https://www.manuscriptlink.com/journals/apjee">Submit</a></div>
+    </nav>
+  </header>
+  <main class="wrap reader-wrap">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../">Home</a> <span aria-hidden="true">›</span> <a href="../../archives/">Archives</a> › <a href="../../archives/2014.html">Vol. 1 · 2014</a></nav>
+<article class="reader-paper">
+  <header class="reader-heading">
+    <h1 class="article-title">Fast Model-based Protein Homology Discovery without Alignment</h1>
+    <div class="authors"><span>Mani Manavalan<sup>1</sup></span></div>
+    <div class="affiliations" aria-label="Author affiliations"><p><sup>1</sup> LTI</p></div>
+  </header>
+  <dl class="reader-facts"><div><dt>Volume</dt><dd>Vol. 1 · No. 2</dd></div>
+<div><dt>Year</dt><dd>2014</dd></div>
+<div><dt>Pages</dt><dd>169–184</dd></div>
+<div><dt>Published</dt><dd class="reader-published-date">31 December 2014</dd></div></dl>
+  <div class="reader-body">
+    <div class="reader-doi"><a href="https://doi.org/10.18034/apjee.v1i2.580"><img class="doi-icon" src="../../../assets/doi-icon.webp" alt="" width="32" height="32">10.18034/apjee.v1i2.580</a></div>
+    
+    <section class="abstract"><h2>Abstract</h2><p>The need for quick gene categorization tools is growing as more genomes are sequenced. To evaluate a newly sequenced genome, the genes must first be identified and translated into amino acid sequences, which are then categorized into structural or functional classes. Protein homology detection using sequence alignment algorithms is the most effective way for protein categorization. Discriminative approaches such as support vector machines (SVMs) and position-specific scoring matrices (PSSM) derived from PSI-BLAST have recently been used to improve alignment algorithms. However, if a fresh sequence is being aligned, alignment algorithms take time. must be compared to a large number of previously published sequences — the same is true for SVMs. Building a PSSM for the PSSM is even more time-consuming than a fresh order It would take roughly 25 hours to implement the best-performing approaches to classify the sequences on today&#39;s computers. Describing a novel genome (20, 000 genes) as belonging to one single organism. There are hundreds of classes to choose from, though. Another flaw with alignment algorithms is that they do not construct a model of the positive class, instead of measuring the mutual distance between sequences or profiles. Only multiple alignments and hidden Markov models are common classification approaches for creating a positive class model, but they have poor classification performance. A model&#39;s advantage is that it may be evaluated for chemical features that are shared by all members of the class to get fresh insights into protein function and structure. We used LSTM to solve a well-known remote protein homology detection benchmark, in which a protein must be categorized as a member of the SCOP superfamily. LSTM achieves state-of-the-art classification performance while being significantly faster than other algorithms with similar classification performance. LSTM is five orders of magnitude quicker than the quickest SVM-based approaches and two orders of magnitude faster than methods that perform somewhat better in classification (which, however, have lower classification performance than LSTM). We applied LSTM to PROSITE classes and analyzed the derived patterns to test the modeling capabilities of the algorithm. Because it does not require established similarity metrics like BLOSUM or PAM matrices, LSTM is complementary to alignment-based techniques. The PROSITE motif was retrieved by LSTM in 8 out of 15 classes. In the remaining seven examples, alternative motifs are developed that, on average, outperform the PROSITE motifs in categorization.</p></section>
+    <section><h2>Keywords</h2><div class="keywords"><span class="keyword">Protein homology discovery</span><span class="keyword">Support vector machines (SVMs)</span><span class="keyword">Homology detection</span><span class="keyword">LSTM Network</span></div></section>
+    <section class="citation"><h2>How to cite</h2><p>Manavalan, M. (2014). Fast Model-based Protein Homology Discovery without Alignment. Asia Pacific Journal of Energy and Environment , 1 (2), 169-184. <a href="https://doi.org/10.18034/apjee.v1i2.580">https://doi.org/10.18034/apjee.v1i2.580</a></p><button class="copy-citation" type="button" hidden>Copy citation</button><span class="copy-status" role="status"></span></section>
+    <p><a href="article.pdf" class="reader-pdf" target="_blank" rel="noopener noreferrer">Read/Download PDF ↗</a></p>
+    <section class="reader-section"><h2>Downloads</h2>
+<p>Historical monthly downloads.</p><ul class="download-history" tabindex="0" aria-label="Monthly downloads">
+<li><time datetime="2014-12">2014-12</time><progress value="0" max="46" aria-label="Downloads in 2014-12"></progress><span>0</span></li>
+<li><time datetime="2015-01">2015-01</time><progress value="0" max="46" aria-label="Downloads in 2015-01"></progress><span>0</span></li>
+<li><time datetime="2015-02">2015-02</time><progress value="0" max="46" aria-label="Downloads in 2015-02"></progress><span>0</span></li>
+<li><time datetime="2015-03">2015-03</time><progress value="0" max="46" aria-label="Downloads in 2015-03"></progress><span>0</span></li>
+<li><time datetime="2015-04">2015-04</time><progress value="0" max="46" aria-label="Downloads in 2015-04"></progress><span>0</span></li>
+<li><time datetime="2015-05">2015-05</time><progress value="0" max="46" aria-label="Downloads in 2015-05"></progress><span>0</span></li>
+<li><time datetime="2015-06">2015-06</time><progress value="0" max="46" aria-label="Downloads in 2015-06"></progress><span>0</span></li>
+<li><time datetime="2015-07">2015-07</time><progress value="0" max="46" aria-label="Downloads in 2015-07"></progress><span>0</span></li>
+<li><time datetime="2015-08">2015-08</time><progress value="0" max="46" aria-label="Downloads in 2015-08"></progress><span>0</span></li>
+<li><time datetime="2015-09">2015-09</time><progress value="0" max="46" aria-label="Downloads in 2015-09"></progress><span>0</span></li>
+<li><time datetime="2015-10">2015-10</time><progress value="0" max="46" aria-label="Downloads in 2015-10"></progress><span>0</span></li>
+<li><time datetime="2015-11">2015-11</time><progress value="0" max="46" aria-label="Downloads in 2015-11"></progress><span>0</span></li>
+<li><time datetime="2015-12">2015-12</time><progress value="0" max="46" aria-label="Downloads in 2015-12"></progress><span>0</span></li>
+<li><time datetime="2016-01">2016-01</time><progress value="0" max="46" aria-label="Downloads in 2016-01"></progress><span>0</span></li>
+<li><time datetime="2016-02">2016-02</time><progress value="0" max="46" aria-label="Downloads in 2016-02"></progress><span>0</span></li>
+<li><time datetime="2016-03">2016-03</time><progress value="0" max="46" aria-label="Downloads in 2016-03"></progress><span>0</span></li>
+<li><time datetime="2016-04">2016-04</time><progress value="0" max="46" aria-label="Downloads in 2016-04"></progress><span>0</span></li>
+<li><time datetime="2016-05">2016-05</time><progress value="0" max="46" aria-label="Downloads in 2016-05"></progress><span>0</span></li>
+<li><time datetime="2016-06">2016-06</time><progress value="0" max="46" aria-label="Downloads in 2016-06"></progress><span>0</span></li>
+<li><time datetime="2016-07">2016-07</time><progress value="0" max="46" aria-label="Downloads in 2016-07"></progress><span>0</span></li>
+<li><time datetime="2016-08">2016-08</time><progress value="0" max="46" aria-label="Downloads in 2016-08"></progress><span>0</span></li>
+<li><time datetime="2016-09">2016-09</time><progress value="0" max="46" aria-label="Downloads in 2016-09"></progress><span>0</span></li>
+<li><time datetime="2016-10">2016-10</time><progress value="0" max="46" aria-label="Downloads in 2016-10"></progress><span>0</span></li>
+<li><time datetime="2016-11">2016-11</time><progress value="0" max="46" aria-label="Downloads in 2016-11"></progress><span>0</span></li>
+<li><time datetime="2016-12">2016-12</time><progress value="0" max="46" aria-label="Downloads in 2016-12"></progress><span>0</span></li>
+<li><time datetime="2017-01">2017-01</time><progress value="0" max="46" aria-label="Downloads in 2017-01"></progress><span>0</span></li>
+<li><time datetime="2017-02">2017-02</time><progress value="0" max="46" aria-label="Downloads in 2017-02"></progress><span>0</span></li>
+<li><time datetime="2017-03">2017-03</time><progress value="0" max="46" aria-label="Downloads in 2017-03"></progress><span>0</span></li>
+<li><time datetime="2017-04">2017-04</time><progress value="0" max="46" aria-label="Downloads in 2017-04"></progress><span>0</span></li>
+<li><time datetime="2017-05">2017-05</time><progress value="0" max="46" aria-label="Downloads in 2017-05"></progress><span>0</span></li>
+<li><time datetime="2017-06">2017-06</time><progress value="0" max="46" aria-label="Downloads in 2017-06"></progress><span>0</span></li>
+<li><time datetime="2017-07">2017-07</time><progress value="0" max="46" aria-label="Downloads in 2017-07"></progress><span>0</span></li>
+<li><time datetime="2017-08">2017-08</time><progress value="0" max="46" aria-label="Downloads in 2017-08"></progress><span>0</span></li>
+<li><time datetime="2017-09">2017-09</time><progress value="0" max="46" aria-label="Downloads in 2017-09"></progress><span>0</span></li>
+<li><time datetime="2017-10">2017-10</time><progress value="0" max="46" aria-label="Downloads in 2017-10"></progress><span>0</span></li>
+<li><time datetime="2017-11">2017-11</time><progress value="0" max="46" aria-label="Downloads in 2017-11"></progress><span>0</span></li>
+<li><time datetime="2017-12">2017-12</time><progress value="0" max="46" aria-label="Downloads in 2017-12"></progress><span>0</span></li>
+<li><time datetime="2018-01">2018-01</time><progress value="0" max="46" aria-label="Downloads in 2018-01"></progress><span>0</span></li>
+<li><time datetime="2018-02">2018-02</time><progress value="0" max="46" aria-label="Downloads in 2018-02"></progress><span>0</span></li>
+<li><time datetime="2018-03">2018-03</time><progress value="0" max="46" aria-label="Downloads in 2018-03"></progress><span>0</span></li>
+<li><time datetime="2018-04">2018-04</time><progress value="0" max="46" aria-label="Downloads in 2018-04"></progress><span>0</span></li>
+<li><time datetime="2018-05">2018-05</time><progress value="0" max="46" aria-label="Downloads in 2018-05"></progress><span>0</span></li>
+<li><time datetime="2018-06">2018-06</time><progress value="0" max="46" aria-label="Downloads in 2018-06"></progress><span>0</span></li>
+<li><time datetime="2018-07">2018-07</time><progress value="0" max="46" aria-label="Downloads in 2018-07"></progress><span>0</span></li>
+<li><time datetime="2018-08">2018-08</time><progress value="0" max="46" aria-label="Downloads in 2018-08"></progress><span>0</span></li>
+<li><time datetime="2018-09">2018-09</time><progress value="0" max="46" aria-label="Downloads in 2018-09"></progress><span>0</span></li>
+<li><time datetime="2018-10">2018-10</time><progress value="0" max="46" aria-label="Downloads in 2018-10"></progress><span>0</span></li>
+<li><time datetime="2018-11">2018-11</time><progress value="0" max="46" aria-label="Downloads in 2018-11"></progress><span>0</span></li>
+<li><time datetime="2018-12">2018-12</time><progress value="0" max="46" aria-label="Downloads in 2018-12"></progress><span>0</span></li>
+<li><time datetime="2019-01">2019-01</time><progress value="0" max="46" aria-label="Downloads in 2019-01"></progress><span>0</span></li>
+<li><time datetime="2019-02">2019-02</time><progress value="0" max="46" aria-label="Downloads in 2019-02"></progress><span>0</span></li>
+<li><time datetime="2019-03">2019-03</time><progress value="0" max="46" aria-label="Downloads in 2019-03"></progress><span>0</span></li>
+<li><time datetime="2019-04">2019-04</time><progress value="0" max="46" aria-label="Downloads in 2019-04"></progress><span>0</span></li>
+<li><time datetime="2019-05">2019-05</time><progress value="0" max="46" aria-label="Downloads in 2019-05"></progress><span>0</span></li>
+<li><time datetime="2019-06">2019-06</time><progress value="0" max="46" aria-label="Downloads in 2019-06"></progress><span>0</span></li>
+<li><time datetime="2019-07">2019-07</time><progress value="0" max="46" aria-label="Downloads in 2019-07"></progress><span>0</span></li>
+<li><time datetime="2019-08">2019-08</time><progress value="0" max="46" aria-label="Downloads in 2019-08"></progress><span>0</span></li>
+<li><time datetime="2019-09">2019-09</time><progress value="0" max="46" aria-label="Downloads in 2019-09"></progress><span>0</span></li>
+<li><time datetime="2019-10">2019-10</time><progress value="0" max="46" aria-label="Downloads in 2019-10"></progress><span>0</span></li>
+<li><time datetime="2019-11">2019-11</time><progress value="0" max="46" aria-label="Downloads in 2019-11"></progress><span>0</span></li>
+<li><time datetime="2019-12">2019-12</time><progress value="0" max="46" aria-label="Downloads in 2019-12"></progress><span>0</span></li>
+<li><time datetime="2020-01">2020-01</time><progress value="0" max="46" aria-label="Downloads in 2020-01"></progress><span>0</span></li>
+<li><time datetime="2020-02">2020-02</time><progress value="0" max="46" aria-label="Downloads in 2020-02"></progress><span>0</span></li>
+<li><time datetime="2020-03">2020-03</time><progress value="0" max="46" aria-label="Downloads in 2020-03"></progress><span>0</span></li>
+<li><time datetime="2020-04">2020-04</time><progress value="0" max="46" aria-label="Downloads in 2020-04"></progress><span>0</span></li>
+<li><time datetime="2020-05">2020-05</time><progress value="0" max="46" aria-label="Downloads in 2020-05"></progress><span>0</span></li>
+<li><time datetime="2020-06">2020-06</time><progress value="0" max="46" aria-label="Downloads in 2020-06"></progress><span>0</span></li>
+<li><time datetime="2020-07">2020-07</time><progress value="0" max="46" aria-label="Downloads in 2020-07"></progress><span>0</span></li>
+<li><time datetime="2020-08">2020-08</time><progress value="0" max="46" aria-label="Downloads in 2020-08"></progress><span>0</span></li>
+<li><time datetime="2020-09">2020-09</time><progress value="0" max="46" aria-label="Downloads in 2020-09"></progress><span>0</span></li>
+<li><time datetime="2020-10">2020-10</time><progress value="0" max="46" aria-label="Downloads in 2020-10"></progress><span>0</span></li>
+<li><time datetime="2020-11">2020-11</time><progress value="0" max="46" aria-label="Downloads in 2020-11"></progress><span>0</span></li>
+<li><time datetime="2020-12">2020-12</time><progress value="0" max="46" aria-label="Downloads in 2020-12"></progress><span>0</span></li>
+<li><time datetime="2021-01">2021-01</time><progress value="0" max="46" aria-label="Downloads in 2021-01"></progress><span>0</span></li>
+<li><time datetime="2021-02">2021-02</time><progress value="0" max="46" aria-label="Downloads in 2021-02"></progress><span>0</span></li>
+<li><time datetime="2021-03">2021-03</time><progress value="0" max="46" aria-label="Downloads in 2021-03"></progress><span>0</span></li>
+<li><time datetime="2021-04">2021-04</time><progress value="0" max="46" aria-label="Downloads in 2021-04"></progress><span>0</span></li>
+<li><time datetime="2021-05">2021-05</time><progress value="0" max="46" aria-label="Downloads in 2021-05"></progress><span>0</span></li>
+<li><time datetime="2021-06">2021-06</time><progress value="0" max="46" aria-label="Downloads in 2021-06"></progress><span>0</span></li>
+<li><time datetime="2021-07">2021-07</time><progress value="0" max="46" aria-label="Downloads in 2021-07"></progress><span>0</span></li>
+<li><time datetime="2021-08">2021-08</time><progress value="0" max="46" aria-label="Downloads in 2021-08"></progress><span>0</span></li>
+<li><time datetime="2021-09">2021-09</time><progress value="1" max="46" aria-label="Downloads in 2021-09"></progress><span>1</span></li>
+<li><time datetime="2021-10">2021-10</time><progress value="4" max="46" aria-label="Downloads in 2021-10"></progress><span>4</span></li>
+<li><time datetime="2021-11">2021-11</time><progress value="6" max="46" aria-label="Downloads in 2021-11"></progress><span>6</span></li>
+<li><time datetime="2021-12">2021-12</time><progress value="4" max="46" aria-label="Downloads in 2021-12"></progress><span>4</span></li>
+<li><time datetime="2022-01">2022-01</time><progress value="4" max="46" aria-label="Downloads in 2022-01"></progress><span>4</span></li>
+<li><time datetime="2022-02">2022-02</time><progress value="3" max="46" aria-label="Downloads in 2022-02"></progress><span>3</span></li>
+<li><time datetime="2022-03">2022-03</time><progress value="5" max="46" aria-label="Downloads in 2022-03"></progress><span>5</span></li>
+<li><time datetime="2022-04">2022-04</time><progress value="1" max="46" aria-label="Downloads in 2022-04"></progress><span>1</span></li>
+<li><time datetime="2022-05">2022-05</time><progress value="5" max="46" aria-label="Downloads in 2022-05"></progress><span>5</span></li>
+<li><time datetime="2022-06">2022-06</time><progress value="5" max="46" aria-label="Downloads in 2022-06"></progress><span>5</span></li>
+<li><time datetime="2022-07">2022-07</time><progress value="1" max="46" aria-label="Downloads in 2022-07"></progress><span>1</span></li>
+<li><time datetime="2022-08">2022-08</time><progress value="1" max="46" aria-label="Downloads in 2022-08"></progress><span>1</span></li>
+<li><time datetime="2022-09">2022-09</time><progress value="3" max="46" aria-label="Downloads in 2022-09"></progress><span>3</span></li>
+<li><time datetime="2022-10">2022-10</time><progress value="2" max="46" aria-label="Downloads in 2022-10"></progress><span>2</span></li>
+<li><time datetime="2022-11">2022-11</time><progress value="2" max="46" aria-label="Downloads in 2022-11"></progress><span>2</span></li>
+<li><time datetime="2022-12">2022-12</time><progress value="2" max="46" aria-label="Downloads in 2022-12"></progress><span>2</span></li>
+<li><time datetime="2023-01">2023-01</time><progress value="3" max="46" aria-label="Downloads in 2023-01"></progress><span>3</span></li>
+<li><time datetime="2023-02">2023-02</time><progress value="0" max="46" aria-label="Downloads in 2023-02"></progress><span>0</span></li>
+<li><time datetime="2023-03">2023-03</time><progress value="0" max="46" aria-label="Downloads in 2023-03"></progress><span>0</span></li>
+<li><time datetime="2023-04">2023-04</time><progress value="1" max="46" aria-label="Downloads in 2023-04"></progress><span>1</span></li>
+<li><time datetime="2023-05">2023-05</time><progress value="3" max="46" aria-label="Downloads in 2023-05"></progress><span>3</span></li>
+<li><time datetime="2023-06">2023-06</time><progress value="3" max="46" aria-label="Downloads in 2023-06"></progress><span>3</span></li>
+<li><time datetime="2023-07">2023-07</time><progress value="2" max="46" aria-label="Downloads in 2023-07"></progress><span>2</span></li>
+<li><time datetime="2023-08">2023-08</time><progress value="1" max="46" aria-label="Downloads in 2023-08"></progress><span>1</span></li>
+<li><time datetime="2023-09">2023-09</time><progress value="1" max="46" aria-label="Downloads in 2023-09"></progress><span>1</span></li>
+<li><time datetime="2023-10">2023-10</time><progress value="6" max="46" aria-label="Downloads in 2023-10"></progress><span>6</span></li>
+<li><time datetime="2023-11">2023-11</time><progress value="0" max="46" aria-label="Downloads in 2023-11"></progress><span>0</span></li>
+<li><time datetime="2023-12">2023-12</time><progress value="5" max="46" aria-label="Downloads in 2023-12"></progress><span>5</span></li>
+<li><time datetime="2024-01">2024-01</time><progress value="1" max="46" aria-label="Downloads in 2024-01"></progress><span>1</span></li>
+<li><time datetime="2024-02">2024-02</time><progress value="1" max="46" aria-label="Downloads in 2024-02"></progress><span>1</span></li>
+<li><time datetime="2024-03">2024-03</time><progress value="2" max="46" aria-label="Downloads in 2024-03"></progress><span>2</span></li>
+<li><time datetime="2024-04">2024-04</time><progress value="2" max="46" aria-label="Downloads in 2024-04"></progress><span>2</span></li>
+<li><time datetime="2024-05">2024-05</time><progress value="1" max="46" aria-label="Downloads in 2024-05"></progress><span>1</span></li>
+<li><time datetime="2024-06">2024-06</time><progress value="2" max="46" aria-label="Downloads in 2024-06"></progress><span>2</span></li>
+<li><time datetime="2024-07">2024-07</time><progress value="5" max="46" aria-label="Downloads in 2024-07"></progress><span>5</span></li>
+<li><time datetime="2024-08">2024-08</time><progress value="1" max="46" aria-label="Downloads in 2024-08"></progress><span>1</span></li>
+<li><time datetime="2024-09">2024-09</time><progress value="2" max="46" aria-label="Downloads in 2024-09"></progress><span>2</span></li>
+<li><time datetime="2024-10">2024-10</time><progress value="3" max="46" aria-label="Downloads in 2024-10"></progress><span>3</span></li>
+<li><time datetime="2024-11">2024-11</time><progress value="2" max="46" aria-label="Downloads in 2024-11"></progress><span>2</span></li>
+<li><time datetime="2024-12">2024-12</time><progress value="1" max="46" aria-label="Downloads in 2024-12"></progress><span>1</span></li>
+<li><time datetime="2025-01">2025-01</time><progress value="4" max="46" aria-label="Downloads in 2025-01"></progress><span>4</span></li>
+<li><time datetime="2025-02">2025-02</time><progress value="8" max="46" aria-label="Downloads in 2025-02"></progress><span>8</span></li>
+<li><time datetime="2025-03">2025-03</time><progress value="5" max="46" aria-label="Downloads in 2025-03"></progress><span>5</span></li>
+<li><time datetime="2025-04">2025-04</time><progress value="3" max="46" aria-label="Downloads in 2025-04"></progress><span>3</span></li>
+<li><time datetime="2025-05">2025-05</time><progress value="6" max="46" aria-label="Downloads in 2025-05"></progress><span>6</span></li>
+<li><time datetime="2025-06">2025-06</time><progress value="5" max="46" aria-label="Downloads in 2025-06"></progress><span>5</span></li>
+<li><time datetime="2025-07">2025-07</time><progress value="3" max="46" aria-label="Downloads in 2025-07"></progress><span>3</span></li>
+<li><time datetime="2025-08">2025-08</time><progress value="5" max="46" aria-label="Downloads in 2025-08"></progress><span>5</span></li>
+<li><time datetime="2025-09">2025-09</time><progress value="10" max="46" aria-label="Downloads in 2025-09"></progress><span>10</span></li>
+<li><time datetime="2025-10">2025-10</time><progress value="17" max="46" aria-label="Downloads in 2025-10"></progress><span>17</span></li>
+<li><time datetime="2025-11">2025-11</time><progress value="6" max="46" aria-label="Downloads in 2025-11"></progress><span>6</span></li>
+<li><time datetime="2025-12">2025-12</time><progress value="10" max="46" aria-label="Downloads in 2025-12"></progress><span>10</span></li>
+<li><time datetime="2026-01">2026-01</time><progress value="6" max="46" aria-label="Downloads in 2026-01"></progress><span>6</span></li>
+<li><time datetime="2026-02">2026-02</time><progress value="2" max="46" aria-label="Downloads in 2026-02"></progress><span>2</span></li>
+<li><time datetime="2026-03">2026-03</time><progress value="2" max="46" aria-label="Downloads in 2026-03"></progress><span>2</span></li>
+<li><time datetime="2026-04">2026-04</time><progress value="3" max="46" aria-label="Downloads in 2026-04"></progress><span>3</span></li>
+<li><time datetime="2026-05">2026-05</time><progress value="25" max="46" aria-label="Downloads in 2026-05"></progress><span>25</span></li>
+<li><time datetime="2026-06">2026-06</time><progress value="26" max="46" aria-label="Downloads in 2026-06"></progress><span>26</span></li>
+<li><time datetime="2026-07">2026-07</time><progress value="46" max="46" aria-label="Downloads in 2026-07"></progress><span>46</span></li>
+<li><time datetime="2026-08">2026-08</time><progress value="22" max="46" aria-label="Downloads in 2026-08"></progress><span>22</span></li>
+<li><time datetime="2026-09">2026-09</time><progress value="8" max="46" aria-label="Downloads in 2026-09"></progress><span>8</span></li>
+<li><time datetime="2026-10">2026-10</time><progress value="0" max="46" aria-label="Downloads in 2026-10"></progress><span>0</span></li>
+<li><time datetime="2026-11">2026-11</time><progress value="15" max="46" aria-label="Downloads in 2026-11"></progress><span>15</span></li>
+<li><time datetime="2026-12">2026-12</time><progress value="9" max="46" aria-label="Downloads in 2026-12"></progress><span>9</span></li>
+</ul>
+</section>
+    <section class="reader-section"><h2>References</h2>
+<ul class="reader-bibliography" role="list"><li>Altschul, S.F. et al. (1990) Basic local alignment search tool. J. Mol. Biol., 215, 403–410.</li>
+<li>Altschul, S.F. et al. (1997) Gapped BLAST and PSI-BLAST: a new generation of protein database search programs. Nucleic Acids Res., 25, 3389–3402.</li>
+<li>Bairoch, A (1999) The PROSITE database, its status in 1995. Nucleic Acids Res., 24, 189–196.</li>
+<li>Baldi, P. et al. (1999) Exploiting the past and the future in protein secondary structure prediction. Bioinformatics, 15, 937–946.</li>
+<li>Bynagari, N. B. (2014). Integrated Reasoning Engine for Code Clone Detection. ABC Journal of Advanced Research, 3(2), 143-152. <a href="https://doi.org/10.18034/abcjar.v3i2.575">https://doi.org/10.18034/abcjar.v3i2.575</a></li>
+<li>Cheng, J. and Baldi, P. (2005) Three-stage prediction of protein beta-sheets by neural networks, alignments, and graph algorithms. Bioinformatics, 21, i75–i84.</li>
+<li>Ding, C. and Dubchak, I. (2001) Multi-class protein fold recognition using support vector machines and neural networks. Bioinformatics, 17, 349–358.</li>
+<li>Donepudi, P. K. (2014). Voice Search Technology: An Overview. Engineering International, 2(2), 91-102. <a href="https://doi.org/10.18034/ei.v2i2.502">https://doi.org/10.18034/ei.v2i2.502</a></li>
+<li>Dong, Q.W et al. (2006) Application of latent semantic analysis to protein remote homology detection. Bioinformatics, 22, 285–290.</li>
+<li>Gille, C. et al. (2003) A comprehensive view on proteasomal sequences: implications for the evolution of the proteasome. J. Mol. Biol., 326, 1437–1448.</li>
+<li>Gribskov, M. et al. (1987) Profile analysis: detection of distantly related proteins. Proc. Natl Acad. Sci., 84, 4355–4358 .</li>
+<li>Grundy, W.N. (1998) Family-based homology detection via pairwise sequence comparison. In Proceedings of 2nd Annual International Conference on Computational Molecular Biology, pp. 94–100. ACM Press, New York, USA.</li>
+<li>Henikoff, S. and Henikoff, J.G. (1994) Position-based sequence weights. J. Mol. Biol., 243, 574–578.</li>
+<li>Hochreiter, S. (1991) Untersuchungen zu dynamischen neuronalen Netzen. Diploma thesis, Institut fu¨r Informatik, Lehrstuhl Prof. Brauer, Tech. Univ. Mu¨nchen.</li>
+<li>Hochreiter, S. and Schmidhuber. J. (1997) Long short-term memory. Neural Comput., 9, 1735–1780.</li>
+<li>Hochreiter, S. et al. (2001) Gradient flow in recurrent nets: the difficulty of learning long-term dependencies. In Kolen, J. and Kremer, S. (eds), A Field Guide to Dynamical Recurrent Networks. Wiley-IEEE Press, Piscataway, NJ.</li>
+<li>Hou, Y. et al. (2004) Remote homolog detection using local sequence-structure correlations. Proteins Struct., Funct. and Bioinformatics, 57, 518–530.</li>
+<li>Jaakkola, T. et al. (1999) Using the fisher kernel method to detect remote protein homologies. In Proc. the Seventh International Conference on Intelligent Systems for Molecular Biology, 16, 149–158. AAAI Press, Menlo Park, CA.</li>
+<li>Karplus, K. et al. (1998) Hidden markov models for detecting remote protein homologies. Bioinformatics, 14, 846–856.</li>
+<li>Kent, W. J. (2002) BLAT - the BLAST like alignment tool. Genome Research, 12, 656–664.</li>
+<li>Kuang, R. et al. (2005) Profile-based string kernels for remote homology detection and motif extraction. Journal of Bioinformatics and Computational Biology, 3, 527–550.</li>
+<li>Leslie, C. et al. (2004a) Mismatch string kernels for discriminative protein classification. Bioinformatics, 20, 467–476.</li>
+<li>Leslie, C. et al. (2004b) Inexact matching string kernels for protein classification. In Scho¨ lkopf, B. Tsuda, K. and Vert, J.P. (eds), Kernel Methods in Computational Biology, pp. 95–111. The MIT Press, Cambridge, Massachusetts, London, England.</li>
+<li>Liao, L. and Noble, W.S. (2002) Combining pairwise squence similarity support vector machines for remote protein homology detection. In Proceedings of the Sixth International Conference on Computational Molecular Biology, pp. 225–232. ACM Press, New York, USA.</li>
+<li>Lingner, T. and Meinicke, P. (2006) Remote homology detection based on oligomer distances. Bioinformatics, 22, 2224–2236.</li>
+<li>Madera, M. and Gough. J. (2002) A comparision of profile hidden Markov model procedures for remote homology detection. Nucleic Acids Res., 30, 4321–4328.</li>
+<li>Murzin, A.G. et al. (1995) SCOP: a structural classification of proteins database for the investigation of sequences and structures. J. Mol.Biol., 247, 536–540.</li>
+<li>Park, J. et al. (1998) Sequence comparisons using multiple sequences detect three times as many remote homologues as pairwise methods. J. Mol. Biol., 284, 1201–1210.</li>
+<li>Pearson, W. and Lipman, D. et al. (1988) Improved tools for biological sequence comparison. Proc. Natl Acad. Sci., 85, 2444–2448, .</li>
+<li>Rangwala, H. and Karypis, G. (2005) Profile based direct kernels for remote homology detection and fold recognition. Bioinformatics, 21, 4239–4247 .</li>
+<li>Sigrist, C.J.A. et al. (2002) PROSITE: A documented database using patterns and profiles as motif descriptors. Brief. Bioinform., 3, 265–274.</li>
+<li>Smith, T. and Waterman, M. et al. (1981) Identification of common molecular subsequences. J. Mol. Biol., 147, 195–197.</li>
+<li>Tarnas, C. and Hughey, R. (1998) Reduced space hidden Markov model training. Bioinformatics, 14, 401–406.</li>
+<li>Thompson, J.D. et al. (1994) CLUSTAL W: improving the sensivity of progressive multiple sequence alignment through sequence weighting, position-specific gap penalties and weight matrix choice. Nucleic Acids Res., 22, 4673–4680.</li>
+<li>Vapnik V.N. (2000) The Nature of Statistical Learning Theory. Statistics for Engineering and Information Science. 2nd edition, Springer Verlag. New York.</li>
+<li>Vert, J.P. et al. (2004) Local alignment kernels for biological sequences. In Scho¨ lkopf, B. Tsuda, K. and Vert, J.-P. (eds.), Kernel Methods in Computational Biology, pp. 131–154. The MIT Press, Cambridge, Massachusetts, London, England.</li>
+<li>Vinga, S. and Almeida, J. (2003) Alignment-free sequence comparision–a review. Bioinformatics, 19. 513–523.</li></ul>
+</section>
+    <section class="reader-section" data-similar-index="../../../../journal-search-data.json"><h2>Similar Articles</h2>
+<p data-similar-empty>Browse i-Proclaim for related research.</p><ul data-similar-results hidden></ul><p><a href="../../../../journal-search.html">Search i-Proclaim articles</a></p>
+</section>
+  </div>
+</article>
+  </main>
+</body>
+</html>

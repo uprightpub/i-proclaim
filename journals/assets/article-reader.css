@@ -213,7 +213,7 @@
 .theme-abcjar .reader-paper { border-top-width: 1px; border-inline-start: 6px solid var(--reader-accent); }
 .theme-abcjar .reader-facts div { background: #fff; border: 1px solid #dcd9ef; }
 @media (min-width: 900px) {
-  .theme-abcjar .reader-paper { display: grid; grid-template-columns: minmax(0, 1fr) 14rem; }
+  .theme-abcjar .reader-paper:has(.reader-facts) { display: grid; grid-template-columns: minmax(0, 1fr) 14rem; }
   .theme-abcjar .reader-heading, .theme-abcjar .reader-body { grid-column: 1; }
   .theme-abcjar .reader-facts {
     grid-column: 2;
@@ -328,3 +328,10 @@
   font-variant-numeric: tabular-nums;
 }
 .archive-contents-table td.archive-page-range { font-size: .88rem; }
+
+/* Journal-specific archive headings. */
+.theme-apjee .archive-grid-heading { background: var(--reader-tint); }
+.theme-ajhal .archive-grid-heading { text-align: center; border-bottom: 1px solid var(--reader-tint); }
+.theme-ajhal .archive-grid-heading .article-title { margin-inline: auto; }
+.theme-abcjar .archive-grid-heading { background: linear-gradient(90deg, var(--reader-tint), white); }
+:is(.theme-apjee, .theme-ajhal, .theme-abcjar) .archive-grid-heading + :is(.archive-year-grid, .archive-volume-contents) { padding-top: .75rem; }

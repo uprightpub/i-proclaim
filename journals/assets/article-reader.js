@@ -56,7 +56,7 @@ for (const section of document.querySelectorAll("[data-similar-index]")) {
   });
 }
 
-const doiRow = document.querySelector(".theme-gdeb .reader-doi");
+const doiRow = document.querySelector(".article-reader .reader-doi");
 const articleTitle = document.querySelector('meta[name="citation_title"]')?.content.trim();
 const articleDoi = document.querySelector('meta[name="citation_doi"]')?.content.trim();
 
