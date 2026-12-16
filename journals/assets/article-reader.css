@@ -25,8 +25,12 @@
   background: #f6f5fc;
 }
 
+.article-reader .site-header .nav,
 .reader-wrap {
   width: min(92%, 64rem);
+}
+
+.reader-wrap {
   padding-bottom: 4rem;
 }
 .reader-wrap .breadcrumbs { display: flex; flex-wrap: wrap; align-items: center; gap: .55rem; }
