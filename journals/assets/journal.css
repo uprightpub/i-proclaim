@@ -92,3 +92,46 @@ body:is(.theme-gdeb, .theme-apjee, .theme-ajhal, .theme-abcjar) .nav .identity i
   object-fit: contain;
   margin-inline: auto;
 }
+
+.journal-metadata-links,
+.journal-editor-list {
+  display: grid;
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+.journal-metadata-links {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+}
+.journal-metadata-links a {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .75rem;
+  padding: 1rem;
+  border: 1px solid #dce4ed;
+  border-radius: .75rem;
+  background: #fff;
+  text-align: center;
+}
+.journal-metadata-links img {
+  width: 10rem;
+  height: 3.5rem;
+  object-fit: contain;
+}
+.journal-editorial-board h1 { line-height: 1.15; }
+.journal-editorial-board section { margin-block: 2rem; }
+.journal-editor-list {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+}
+.journal-editor-list li {
+  padding: .75rem 1rem;
+  border-inline-start: 3px solid var(--brand);
+  background: var(--wash);
+}
+.journal-editor-list span {
+  display: block;
+  color: var(--muted);
+}
