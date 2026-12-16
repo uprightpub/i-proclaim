@@ -1,3 +1,29 @@
+const citationJournal = document.querySelector('meta[name="citation_journal_title"]')?.content.trim();
+const citationVolume = document.querySelector('meta[name="citation_volume"]')?.content.trim();
+
+if (citationJournal && citationVolume) {
+  const escapePattern = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const publication = new RegExp(
+    "(^|[.\\s])" + escapePattern(citationJournal) + "\\s*,\\s*" +
+    escapePattern(citationVolume) + "(?:\\s*(?=[(,.;])|\\s*$)", "i"
+  );
+  for (const citation of document.querySelectorAll(".citation p")) {
+    if (citation.querySelector("em, i")) continue;
+    for (const node of citation.childNodes) {
+      if (node.nodeType !== Node.TEXT_NODE) continue;
+      const match = publication.exec(node.data);
+      if (!match) continue;
+      const start = match.index + match[1].length;
+      const end = match.index + match[0].length;
+      const italic = document.createElement("em");
+      italic.textContent = citationJournal + ", " + citationVolume;
+      const suffix = node.data.slice(end);
+      node.replaceWith(node.data.slice(0, start), italic, suffix ? suffix : "");
+      break;
+    }
+  }
+}
+
 document.querySelectorAll(".copy-citation").forEach((button) => {
   if (!navigator.clipboard?.writeText) return;
   const section = button.closest(".citation");
