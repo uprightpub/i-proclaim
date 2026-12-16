@@ -123,8 +123,22 @@
 }
 .reader-body .citation h2 { margin-top: 0; }
 .reader-body .citation p { font-size: .9rem; }
-.reader-body .keywords { margin-top: .75rem; }
-.reader-body .keyword { background: var(--reader-tint); color: var(--reader-accent); }
+.reader-body .keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: .75rem;
+}
+
+.reader-body .keyword {
+  max-width: 100%;
+  padding: 7px 11px;
+  border-radius: 999px;
+  background: var(--reader-tint);
+  color: var(--reader-accent);
+  font-size: .82rem;
+  overflow-wrap: anywhere;
+}
 .copy-citation {
   margin-top: 1rem;
   border: 1px solid var(--reader-accent);
