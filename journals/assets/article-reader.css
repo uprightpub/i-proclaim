@@ -322,3 +322,10 @@
 @media (max-width: 560px) {
   .archive-contents-table th, .archive-contents-table td { padding: .5rem .4rem; }
 }
+
+.archive-contents-table .archive-page-range {
+  width: 1%;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.archive-contents-table td.archive-page-range { font-size: .88rem; }
