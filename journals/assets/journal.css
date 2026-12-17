@@ -145,6 +145,18 @@ body:is(.theme-gdeb, .theme-apjee, .theme-ajhal, .theme-abcjar) .nav .identity i
 }
 
 .journal-policy-links a {
+  display: inline-block;
+  padding-block: .2rem;
   color: var(--brand);
   font-weight: 650;
+  text-underline-offset: .2em;
+}
+.journal-policy-links a:hover,
+.journal-policy-links a:focus-visible {
+  color: var(--ink);
+  background: rgba(var(--brand-rgb), .09);
+  text-decoration-thickness: 2px;
+}
+#journal-policies {
+  scroll-margin-block-start: 6rem;
 }

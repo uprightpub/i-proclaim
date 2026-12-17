@@ -93,8 +93,32 @@ function renderCarousels() {
   });
 }
 
+function renderJournalPolicyReturnLinks() {
+  const path = location.pathname.slice(siteRoot.pathname.length);
+  const sections = {
+    "for-authors.html": ["requirements", "charges"],
+    "publishing-policies.html": ["peer-review", "ethics", "corrections", "copyright-licensing"]
+  }[path];
+  if (!Array.isArray(sections)) return;
+
+  const journal = new URLSearchParams(location.search).get("journal");
+  if (!["gdeb", "apjee", "ajhal", "abcjar"].includes(journal)) return;
+
+  const destination = new URL(`journals/${journal}/#journal-policies`, siteRoot).href;
+  for (const id of sections) {
+    const heading = document.getElementById(id)?.querySelector("h2");
+    if (!heading) continue;
+    const link = document.createElement("a");
+    link.className = "journal-policy-return";
+    link.href = destination;
+    link.textContent = `← Back to ${journal.toUpperCase()} policies`;
+    heading.after(link);
+  }
+}
+
 function initializeSite() {
   renderHeader();
+  renderJournalPolicyReturnLinks();
   renderFooter();
   renderCarousels();
 }
