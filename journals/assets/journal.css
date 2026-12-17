@@ -178,3 +178,13 @@ body:is(.theme-gdeb, .theme-apjee, .theme-ajhal, .theme-abcjar) .nav .identity i
 #journal-policies {
   scroll-margin-block-start: 6rem;
 }
+
+.hero-actions .submit-article {
+  background: #f6a9c0;
+  color: #2d1420;
+}
+
+.hero-actions .submit-article:hover,
+.hero-actions .submit-article:focus-visible {
+  background: #ffd0de;
+}
