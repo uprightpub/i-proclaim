@@ -1,0 +1,36 @@
+name: Update journal article lists
+on:
+  schedule:
+    - cron: '23 3 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'journal-search-data.json'
+      - 'journals/**/index.html'
+      - '.github/scripts/build-article-lists.py'
+      - '.github/workflows/update-article-lists.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: journal-article-lists
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/scripts/build-article-lists.py
+      - name: Publish refreshed rankings
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add journals/assets/article-lists.json
+          git diff --cached --quiet && exit 0
+          git commit -m 'Refresh journal article lists'
+          git pull --rebase
+          git push

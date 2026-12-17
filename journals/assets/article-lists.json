@@ -1,0 +1,775 @@
+{
+  "abcjar": {
+    "recent": [
+      {
+        "title": "Next-Generation AI for Breast and Prostate Cancer Diagnosis in Bangladesh: An Implementation Framework and Validation Roadmap",
+        "authors": "Kawsher Rahman",
+        "url": "/journals/abcjar/2026/2/",
+        "doi": "10.18034/abcjar.v15i1.805",
+        "date": "2026-07-03",
+        "pdf": "https://i-proclaim.com/journals/abcjar/2026/2/article.pdf",
+        "abstract": "Breast cancer is the most frequently diagnosed cancer among women in Bangladesh, while prostate cancer is an increasing health concern among older men, contributing to a growing national cancer burden. Although artificial intelligence (AI) has demonstrated promising performance in breast imaging and prostate magnetic resonance imaging, most existing models have been developed and validated in high-income settings, limiting their direct applicability to Bangladesh because of differences in disease patterns, imaging quality, clinical workflows, infrastructure, and resource availability. This article proposes a context-specific three-tier AI implementation framework designed to support safe and effective breast and prostate cancer diagnosis in Bangladesh. The framework was developed through a synthesis of AI implementation literature, Bangladesh-specific healthcare challenges, internationally recognized reporting and evaluation standards (STARD-AI, CLAIM, CONSORT-AI, DECIDE-AI, and FUTURE-AI), and WHO guidance on ethical AI. It consists of edge-based AI triage for district hospitals, multimodal clinical decision support for tertiary care centers, and a federated learning infrastructure that enables continuous model improvement while preserving institutional data privacy. A staged validation roadmap, including retrospective validation, prospective silent evaluation, clinical implementation, pragmatic trials, and post-deployment monitoring, is proposed to ensure safety, transparency, and clinical reliability. Rather than replacing clinicians, the framework positions AI as an assistive technology that could strengthen early cancer detection, optimize specialist resources, and support scalable implementation across Bangladesh and similar low- and middle-income countries following rigorous local validation.",
+        "references": true,
+        "downloads": 144,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "Cybercrime and Criminal Justice in Bangladesh: An Examination of Emerging Threats and Legal Responses",
+        "authors": "Nafiul Haque Kingshuk; Sultana Samiya Rahman",
+        "url": "/journals/abcjar/2026/1/",
+        "doi": "10.18034/abcjar.v15i1.804",
+        "date": "2026-06-30",
+        "pdf": "https://i-proclaim.com/journals/abcjar/2026/1/article.pdf",
+        "abstract": "Cybercrime has emerged as a significant challenge for contemporary criminal justice systems, particularly in developing countries undergoing rapid digital transformation. This study critically examines the relationship between emerging cybercrime threats and criminal justice responses in Bangladesh through a socio-legal review approach. Drawing upon legislative documents, official reports, and relevant scholarly literature, the study explores the evolving cyber threat landscape, assesses Bangladesh's legal and regulatory responses, and evaluates the institutional capacities of criminal justice actors responsible for preventing, investigating, prosecuting, and adjudicating cyber offenses. The findings indicate that Bangladesh has made substantial progress through successive legislative reforms, evolving from the Information and Communication Technology Act 2006 and the Digital Security Act 2018 to the Cyber Security Act 2023 and, most recently, the Cyber Security Act 2026. Nevertheless, significant challenges remain in areas such as digital forensic capabilities, electronic evidence management, institutional coordination, specialized human resource development, cross-border cooperation, and operational preparedness. The study further highlights the growing implications of emerging cyber threats, including ransomware, AI-assisted fraud, deepfakes, synthetic identity crimes, and other technology-enabled offenses. It argues that effective cyber justice requires more than legislative reform, emphasizing the need for stronger institutional capacity, rights-sensitive cyber governance, continuous professional training, effective implementation of the Cyber Security Act 2026, and enhanced international collaboration. The study contributes to the growing body of socio-legal scholarship on cybercrime and offers evidence-informed policy recommendations for strengthening Bangladesh's cyber resilience and criminal justice system.",
+        "references": true,
+        "downloads": 249,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "The Impact of Globalization on Intercultural Communication and Education: A Qualitative Study",
+        "authors": "Farjana Soriya Enny; Motia Mannan; Tarekol Islam Maruf",
+        "url": "/journals/abcjar/2025/1/",
+        "doi": "10.18034/abcjar.v14i1.793",
+        "date": "2025-06-30",
+        "pdf": "https://i-proclaim.com/journals/abcjar/2025/1/article.pdf",
+        "abstract": "Globalization has profoundly transformed the dynamics of intercultural communication and education, creating both opportunities and challenges in our increasingly interconnected world. This qualitative study examines the impact of Globalization on cultural interaction, technological advancements, and educational reform. Drawing on document analysis, semi-structured interviews, and focus group discussions with educators, communicators, and policymakers from diverse backgrounds, the study reveals that Globalization promotes cross-cultural understanding and collaboration but also raises concerns about cultural homogenization, inequality, and miscommunication. The findings are organized into three principal themes: the effects of Globalization on intercultural communication, its implications for global educational systems, and the opportunities and challenges it poses for inclusiveness and cultural preservation. The transformative role of technology—particularly social media and video conferencing—is highlighted for its capacity to enhance global connectivity, while also exposing communication barriers and marginalizing non-English speakers. In education, Globalization has led to curriculum internationalization and the expansion of online learning, democratizing access but also widening the digital divide and reinforcing Western-centric models. The study concludes with recommendations to balance the benefits of Globalization with the preservation of cultural diversity and equity. These include promoting multilingualism, integrating local knowledge into global curricula, and addressing technological gaps. This research provides actionable insights for educators, policymakers, and communicators to navigate the complexities of Globalization and foster a more inclusive and culturally sensitive global society.",
+        "references": true,
+        "downloads": 519,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "Rethinking Online Marketing in Bangladesh: A Comprehensive Study on Platform Interactivity and the Need for Integrated Promotion Strategies",
+        "authors": "Ahmad Bin Yamin",
+        "url": "/journals/abcjar/2025/2/",
+        "doi": "10.18034/abcjar.v14i1.794",
+        "date": "2025-06-30",
+        "pdf": "https://i-proclaim.com/journals/abcjar/2025/2/article.pdf",
+        "abstract": "Online platforms have rapidly gained prominence worldwide among both individuals and businesses. In Bangladesh, internet connectivity has expanded significantly over the past decade, creating a dynamic environment for online marketing and digital interaction. This study investigates the interactivity of various online platforms and examines how different types of content engage, attract, and retain customers. By analysing connectivity, content management, and platform usage, this research highlights the critical factors that shape effective digital communication and promotional strategies. The findings underscore the urgent need for businesses in Bangladesh to adopt integrated, consumer-driven online marketing approaches to enhance reach, frequency, and competitive advantage in an increasingly digital marketplace.",
+        "references": true,
+        "downloads": 276,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "Feminist Literary Inquiry: Analyzing Gender Dynamics in the Works of Begum Rokeya and Anita Desai",
+        "authors": "Md. Nawsher Oan",
+        "url": "/journals/abcjar/2024/5/",
+        "doi": "10.18034/abcjar.v13i2.798",
+        "date": "2024-12-31",
+        "pdf": "https://i-proclaim.com/journals/abcjar/2024/5/article.pdf",
+        "abstract": "This research explores gender dynamics and feminist perspectives through a comparative analysis of the works of two prominent South Asian authors: Begum Rokeya Sakhawat Hossain and Anita Desai. While Rokeya, a pioneering Bengali feminist, critiques the patriarchal structures of early 20th-century colonial India in Sultana's Dream and Abarodhbashini, Desai, a postcolonial Indian English writer, delves into the psychological complexities of contemporary Indian women in novels such as Cry, the Peacock and The Domestic Maid. Both authors challenge gender norms and address the subjugation of women within patriarchal societies, though they do so in distinct ways. Rokeya presents an idealized feminist utopia where women hold power and lead society, using satire and progressive narratives to advocate for women’s education and liberation. In contrast, Desai’s works reveal the inner emotional and psychological struggles of women, emphasizing the impact of societal and familial expectations on their lives. This study applies feminist literary theory, with a focus on intersectionality, patriarchy, female agency, and resistance, to examine how these two authors portray gender relations and the impact of social, cultural, and historical contexts on women’s experiences. By comparing their approaches, this research underscores the importance of feminist literary inquiry in understanding the complexities of gender and power in South Asian literature.",
+        "references": true,
+        "downloads": 284,
+        "downloadThrough": "2026-12"
+      }
+    ],
+    "cited": [
+      {
+        "title": "Credit Card Fraud Detection using Machine Learning: A Systematic Literature Review",
+        "authors": "Harish Paruchuri",
+        "url": "/journals/abcjar/2017/10/",
+        "doi": "10.18034/abcjar.v6i2.547",
+        "date": "2017-09-15",
+        "pdf": "https://i-proclaim.com/journals/abcjar/2017/10/article.pdf",
+        "abstract": "Companies want to give more and more facilities to their customers. One of these facilities is the online mode of buying goods. The customers now can buy the required goods online but this is also an opportunity for criminals to do frauds. The criminals can theft the information of any cardholder and use it for online purchases until the cardholder contacts the bank to block the card. This paper shows the different algorithms of machine learning that are used for detecting this kind of transaction.",
+        "references": true,
+        "downloads": 2311,
+        "downloadThrough": "2026-12",
+        "citations": 28
+      },
+      {
+        "title": "Application of Artificial Neural Network to ANPR: An Overview",
+        "authors": "Harish Paruchuri",
+        "url": "/journals/abcjar/2015/13/",
+        "doi": "10.18034/abcjar.v4i2.549",
+        "date": "2015-12-31",
+        "pdf": "https://i-proclaim.com/journals/abcjar/2015/13/article.pdf",
+        "abstract": "Vehicle owner documentation and traffic flow mechanism have contributed to a major issue in each country. From time to time it turns out to be challenging to detect car owners who fault traffic regulations. Hence, it of interest to us to investigate designs for automatic number plate detection structure as a clarification and proffer solution to this issue. There are several automatic number plate detection or recognition structure existing today. The structure is according to diverse methods nonetheless automatic number plate recognition is still a difficult job as many of the parameters such as a fast-moving vehicle, non-uniform car number plate, the language used in writing the vehicle number and various lighting situations may hinder 100% detection rate. Many of the structure-function underneath these boundaries. This paper review diverse methods of automatic number plate recognition considering success rate, picture size, and processing time as factors. However, automatic number plate detection is recommended for traffic regulating agencies.",
+        "references": true,
+        "downloads": 701,
+        "downloadThrough": "2026-12",
+        "citations": 25
+      },
+      {
+        "title": "Face Detection and Recognition Techniques through the Cloud Network: An Exploratory Study",
+        "authors": "Manjunath Reddy; Anusha Bodepudi; Mounika Mandapuram; Sai Srujan Gutlapalli",
+        "url": "/journals/abcjar/2020/11/",
+        "doi": "10.18034/abcjar.v9i2.660",
+        "date": "2020-12-31",
+        "pdf": "https://i-proclaim.com/journals/abcjar/2020/11/article.pdf",
+        "abstract": "Face recognition is one of the fundamental functions performed by biometrics, and it is becoming increasingly influential as new technologies like the internet and digital cameras require improved security critical features. Other applications also make use of face recognition. Face recognition software can work with static photos or visual sequences to accomplish tasks. In addition, it can handle either one of the following tasks: face identification (also known as face recognition) or face verification (also known as face authentication). People can quickly and reliably recognize known faces and identities, even when presented with challenging viewing conditions such as changing illuminations, occlusion, scale, or rotation. This ability is a hallmark of the human species. Motivated by its significance in human-to-human communication and leading to various applications, ranging from biometrics to human-computer interaction, the face recognition challenge is an essential issue in the field of computer vision as well as other related areas. Finally, this article provides a summary of the most recent and cutting-edge strategies that have been developed to deal with challenging tasks like the one being discussed.",
+        "references": true,
+        "downloads": 686,
+        "downloadThrough": "2026-12",
+        "citations": 24
+      },
+      {
+        "title": "Exploiting the Potential of Artificial Intelligence in Decision Support Systems",
+        "authors": "Karu Lal; Venkata Koteswara Rao Ballamudi; Upendar Rao Thaduri",
+        "url": "/journals/abcjar/2018/13/",
+        "doi": "10.18034/abcjar.v7i2.695",
+        "date": "2018-12-31",
+        "pdf": "https://i-proclaim.com/journals/abcjar/2018/13/article.pdf",
+        "abstract": "For several years now, the concept of AI being able to quickly and extensively replace expert workers at massive scales has been on the cusp of becoming a reality. Although AI has shown to be an effective tool for many activities, humans still have a significant advantage in many other areas. Companies are becoming more conscious of this fact. As a result, they are restructuring their business processes to provide their experts and customers with AI support in a more targeted manner. This study aims to present a high-quality review that covers unique, cutting-edge technologies and methodologies connected with the scientific design, development, and implementation of AI-DSS employing the most recent developments in AI and multi-criteria decision-making. The review will be presented in the form of a report. This article examines whether or not the growth of so-called artificial intelligence-driven decision support systems, also known as AI-DSS, threatens decision-making processes and, if so, how that threat manifests itself.",
+        "references": true,
+        "downloads": 573,
+        "downloadThrough": "2026-12",
+        "citations": 23
+      },
+      {
+        "title": "AI and Machine Learning in Retail Pharmacy: Systematic Review of Related Literature",
+        "authors": "Praveen Kumar Donepudi",
+        "url": "/journals/abcjar/2018/10/",
+        "doi": "10.18034/abcjar.v7i2.514",
+        "date": "2018-11-15",
+        "pdf": "https://i-proclaim.com/journals/abcjar/2018/10/article.pdf",
+        "abstract": "Artificial intelligence and machine learning are the future of every field. These can be applied in any field for better or efficient performance. Both these can be used in retail pharmacy as a solution to different problems. The machine learning prediction model can help in predicting the disease of patients and it can also be used to predict the medicine for the patient. AI systems can be used to automate the tasks that will help in saving time and also the tasks will be performed by using fewer resources.",
+        "references": true,
+        "downloads": 2399,
+        "downloadThrough": "2026-12",
+        "citations": 21
+      }
+    ],
+    "read": [
+      {
+        "title": "Henry Fayol and Frederick Winslow Taylor’s Contribution to Management Thought: An Overview",
+        "authors": "Md. Hasebur Rahman",
+        "url": "/journals/abcjar/2012/10/",
+        "doi": "10.18034/abcjar.v1i2.10",
+        "date": "2012-12-31",
+        "pdf": "https://i-proclaim.com/journals/abcjar/2012/10/article.pdf",
+        "abstract": "Henry Fayol and Frederick Winslow Taylor made outstanding contribution to development of management thought. Fayol wrote as a practical man of business reflecting on his long managerial career and setting drown the principles he had observed. He clearly specified the functions of management by a systematic analysis of management process. This isolation and analysis of management as a separate discipline was his original contribution to the body of management theory. He was father of management principles many of which have stood the test of time. Frederick W. Taylor was a pioneer who propounded principles of Scientific Management. Taylor worked in different capacities in steel industry saw the urgent necessity for elimination of wastages rampant in industrial organization. He observed that the only way to attract wastages and achieve efficiency to apply method of science to the field of management. They both applied scientific methods to the problems of management. Their work was essentially complementary; different in their approach was merely reflection of their different careers. If we call Taylor the “Father of Scientific Management”, it would be fair to describe Fayol as the “Father of Management”.",
+        "references": true,
+        "downloads": 9321,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "The Effect of Reinforcement and Punishment on Employee Performance",
+        "authors": "ABM Asadullah; Nurita Binti Juhdi; Md Nazrul Islam; Alim Al Ayub Ahmed; ABM Abdullah",
+        "url": "/journals/abcjar/2019/5/",
+        "doi": "10.18034/abcjar.v8i2.87",
+        "date": "2019-12-31",
+        "pdf": "https://i-proclaim.com/journals/abcjar/2019/5/article.pdf",
+        "abstract": "There is a direct reciprocal relationship between the employee and the organization. The employee behavior is very important for any organization whose culture greatly influences the former. This study examines the behavioral theories and modern theories that aim at motivating the employee to increase his performance by reinforcements and punishments. Based on the study, an attempt has been made to deeply explore the internal and external factors influencing employee’s behavior. Firstly a case study of external factors on employee behavior has been studied considering the behavioral theory. Secondly, a case study of internal factors on employee behavior have been studied considering modern theory and rejecting the behavioral theory. The results of this investigation from both the cases portray that reinforcement and punishment significantly influence motivation, values, decision making, tackling conflicts and overall performance of the employee.",
+        "references": true,
+        "downloads": 5082,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "AI and Machine Learning in Retail Pharmacy: Systematic Review of Related Literature",
+        "authors": "Praveen Kumar Donepudi",
+        "url": "/journals/abcjar/2018/10/",
+        "doi": "10.18034/abcjar.v7i2.514",
+        "date": "2018-11-15",
+        "pdf": "https://i-proclaim.com/journals/abcjar/2018/10/article.pdf",
+        "abstract": "Artificial intelligence and machine learning are the future of every field. These can be applied in any field for better or efficient performance. Both these can be used in retail pharmacy as a solution to different problems. The machine learning prediction model can help in predicting the disease of patients and it can also be used to predict the medicine for the patient. AI systems can be used to automate the tasks that will help in saving time and also the tasks will be performed by using fewer resources.",
+        "references": true,
+        "downloads": 2399,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "Credit Card Fraud Detection using Machine Learning: A Systematic Literature Review",
+        "authors": "Harish Paruchuri",
+        "url": "/journals/abcjar/2017/10/",
+        "doi": "10.18034/abcjar.v6i2.547",
+        "date": "2017-09-15",
+        "pdf": "https://i-proclaim.com/journals/abcjar/2017/10/article.pdf",
+        "abstract": "Companies want to give more and more facilities to their customers. One of these facilities is the online mode of buying goods. The customers now can buy the required goods online but this is also an opportunity for criminals to do frauds. The criminals can theft the information of any cardholder and use it for online purchases until the cardholder contacts the bank to block the card. This paper shows the different algorithms of machine learning that are used for detecting this kind of transaction.",
+        "references": true,
+        "downloads": 2311,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "Ethics in Teaching Profession",
+        "authors": "Mahbuba Sultana",
+        "url": "/journals/abcjar/2014/6/",
+        "doi": "10.18034/abcjar.v3i1.31",
+        "date": "2014-06-30",
+        "pdf": "https://i-proclaim.com/journals/abcjar/2014/6/article.pdf",
+        "abstract": "Ethics is the most concerning issues now a day. The society is becoming corrupted and youth generations are doing unethical activities randomly. Family plays an important role to make the children ethical, but teacher has a great role too regarding this issue. A teacher can raise the morality of a student by encouraging the ethical practices. This paper tried to focus on what is ethics and what is the relation of ethics with the teaching profession and finally tried to recommend a code of ethics for teachers.",
+        "references": true,
+        "downloads": 2202,
+        "downloadThrough": "2026-12"
+      }
+    ]
+  },
+  "ajhal": {
+    "recent": [
+      {
+        "title": "Trauma and Displacement: Exploring the Diasporic Experience in Amitav Ghosh’s The Shadow Lines",
+        "authors": "Liton Baron Sikder; Md. Jobaar Talukder",
+        "url": "/journals/ajhal/2025/1/",
+        "doi": "10.18034/ajhal.v12i1.792",
+        "date": "2025-02-20",
+        "pdf": "https://i-proclaim.com/journals/ajhal/2025/1/article.pdf",
+        "abstract": "This qualitative research examines the themes of trauma and displacement in Amitav Ghosh’s The Shadow Lines, focusing on the diasporic experiences of key characters, including Tridib, the unnamed narrator, Thamma, Mayadebi, Ila, and May. The study employs close textual analysis to examine how the characters’ lives are disrupted by migration, war, and the partition of India, leading to a fractured sense of identity and belonging. By analyzing Ghosh’s narrative techniques and the shifting geographical settings, the research highlights the psychological impact of dislocation and the struggle of migrants to integrate into new, unfamiliar lands. The paper reveals that the characters’ fragmented experiences and the trauma of displacement reflect a broader diasporic condition marked by cultural alienation and a perpetual search for home. Ghosh’s portrayal of these individuals’ emotional, cultural, and physical displacements highlights the profound impact of historical and political upheavals on personal identities and interpersonal relationships, underscoring the enduring legacy of dislocation in the collective memory of the diaspora. Through this approach, the study sheds light on the complex interplay between memory, history, and identity in shaping the diasporic consciousness.",
+        "references": true,
+        "downloads": 305,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "The Echoes of Partition: Representations of the 1947 Bangla Division in Bengali Short Stories",
+        "authors": "Farjana Soriya; Tarekol Islam Maruf; Motia Mannan",
+        "url": "/journals/ajhal/2024/1/",
+        "doi": "10.18034/ajhal.v11i1.785",
+        "date": "2024-06-30",
+        "pdf": "https://i-proclaim.com/journals/ajhal/2024/1/article.pdf",
+        "abstract": "The devastating 1947 Partition of Bengal caused significant harm to the social, cultural, and psychological fabric of Bengali society. This study examines how the Partition is portrayed in a few preselected Bangla short stories, focusing on themes of violence, displacement, identity, and loss. The research intends to examine how these stories portray the psychological and emotional suffering of the Partition through realism, symbolism, and stream of consciousness through a qualitative examination of linguistic strategies, including Rabindranath Tagore's The Home and the World, Tahmima Anam's The Bones of Grace, and Sunil Ganguly's The Refugee. The results imply that these stories contribute to a broader cultural understanding of the lingering consequences of the Partition in addition to capturing the psychological suffering of the individual and the community. This study concludes a significant difference by considering the value of Bangla short stories as a tool for understanding and attempting to preserve the memories of the Partition.",
+        "references": true,
+        "downloads": 321,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "Post-COVID Physical and Mental Health Outcomes among Adults in Dhaka North City Corporation, Bangladesh",
+        "authors": "Kawsher Rahman",
+        "url": "/journals/ajhal/2023/1/",
+        "doi": "10.18034/ajhal.v10i1.791",
+        "date": "2023-06-30",
+        "pdf": "https://i-proclaim.com/journals/ajhal/2023/1/article.pdf",
+        "abstract": "The recent COVID-19 pandemic has imposed threats on both physical and mental health since its outbreak. This study aimed to explore the impact of the COVID-19 pandemic on mental health among a representative sample of home-quarantined Bangladeshi adults. A cross-sectional design was used with an online survey completed by a convenience sample recruited via social media. A total of 1,427 respondents were recruited, and their mental health was assessed by the DASS-21 measure. The prevalence of anxiety symptoms and depressive symptoms was 33.7% and 57.9%, respectively, and 59.7% reported mild to extremely severe levels of stress. Perceptions that the pandemic disrupted life events, affected mental health, jobs, the economy and education, predictions of a worsening situation, and uncertainty of the health care system capacities were significantly associated with poor mental health outcomes. Multivariate logistic regressions showed that socio-demographic factors and perceptions of COVID-19 significantly predict mental health outcomes. These findings warrant the consideration of easily accessible low-intensity mental health interventions during and beyond this pandemic.",
+        "references": true,
+        "downloads": 301,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "Visual Effects in Movies: Bridging the Imagination-Reality Divide",
+        "authors": "Mounika Mandapuram",
+        "url": "/journals/ajhal/2022/4/",
+        "doi": "10.18034/ajhal.v9i1.709",
+        "date": "2022-12-31",
+        "pdf": "https://i-proclaim.com/journals/ajhal/2022/4/article.pdf",
+        "abstract": "Visual effects, or VFX, have become essential to contemporary filmmaking. With the use of VFX, directors can take viewers to magical realms, recreate historical epochs, and give life to the wildest of their audiences' imaginations. VFX has revolutionized filmmaking, enabling directors to push the boundaries of storytelling. From otherworldly creatures to breathtaking landscapes, VFX artists bridge the gap between what the mind conceives and what the camera captures. This bridge connects the limitless realm of human imagination with the physical reality of cinematic storytelling. In this article, we highlight the significance of visual effects in modern filmmaking and underline their potential to blur the line between the fantastical and the virtual worlds they portray. In addition, the study digs into the seamless integration of visual effects into live-action sequences, which serves as an example of the artistry required to produce plausible illusions.",
+        "references": true,
+        "downloads": 1048,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "Breaking Barriers: A Study of Women's Motorcycling Culture and Practices in Bangladesh",
+        "authors": "Md Shelim Miah; Sraboni Rahman",
+        "url": "/journals/ajhal/2022/5/",
+        "doi": "10.18034/ajhal.v9i2.766",
+        "date": "2022-12-31",
+        "pdf": "https://i-proclaim.com/journals/ajhal/2022/5/article.pdf",
+        "abstract": "This study explores the motivations, challenges, and policy implications for female motorcycle riders in Bangladesh. As more women take up motorcycle riding for independence, passion, and economic reasons, understanding their experiences is vital for effective policy-making. The research examines demographics, education, and occupations of female riders, highlighting benefits such as increased flexibility, empowerment, and access to opportunities. It addresses challenges like safety concerns, social stigma, limited maintenance services, and harassment, along with perceptions of safety in traffic-heavy areas and the availability of repair services. The study evaluates awareness and effectiveness of current government policies, recommending targeted measures to enhance the safety and welfare of female riders. Findings indicate that supportive infrastructure and inclusive policies can positively impact society, providing essential insights into the experiences of female motorcycle riders in Bangladesh.",
+        "references": true,
+        "downloads": 329,
+        "downloadThrough": "2026-12"
+      }
+    ],
+    "cited": [
+      {
+        "title": "Investigating the Prospects of Generative Artificial Intelligence",
+        "authors": "Mounika Mandapuram; Sai Srujan Gutlapalli; Anusha Bodepudi; Manjunath Reddy",
+        "url": "/journals/ajhal/2018/18/",
+        "doi": "10.18034/ajhal.v5i2.659",
+        "date": "2018-12-31",
+        "pdf": "https://i-proclaim.com/journals/ajhal/2018/18/article.pdf",
+        "abstract": "In this exploratory work, we investigate cutting-edge techniques in machine learning known as Generative Artificial Intelligence (GenAI). The costs of trial and error during product development can be significantly reduced if faster, more affordable, and more accurate multi-scale materials simulations powered by fully generative artificial intelligence are available. Engineers have spent decades attempting to develop humanoid robots that are both practical and resemble people in appearance and behavior. Because it enables us to circumvent the inherent dimensionality of this obstacle, generative artificial intelligence has the potential to be a beneficial instrument for the current creation process. Moreover, the research underlines that generative artificial intelligence, capable of producing media such as text, images, and audio in response to prompts, appears to improve daily. In addition, numerous technological companies are currently building and releasing their competing systems.",
+        "references": true,
+        "downloads": 3551,
+        "downloadThrough": "2026-12",
+        "citations": 55
+      },
+      {
+        "title": "Analysis of Multimodal Data Using Deep Learning and Machine Learning",
+        "authors": "Sai Srujan Gutlapalli",
+        "url": "/journals/ajhal/2017/15/",
+        "doi": "10.18034/ajhal.v4i2.658",
+        "date": "2017-12-31",
+        "pdf": "https://i-proclaim.com/journals/ajhal/2017/15/article.pdf",
+        "abstract": "A modality is an event or experience. Life is multimodal, see, hear, smell, feel, and taste. Multimodal experiences involve some world modalities. Artificial intelligence must grasp multimodal views to understand our surroundings. Multimodal machine learning models interact and correlate input from several modalities. It's a multi-disciplinary field with great potential. In this study, we analyze emerging multimodal machine learning technologies and categorize them scientifically rather than focusing on specific multimodal applications. Multimodal machine learning offers more potential and problems than classifications. Most multimodal learning research collects quantitative data from polls and surveys. This research reviews a detailed library of observational studies on multimodal data (MMD) skills for human learning using artificial intelligence-powered approaches including Machine Learning and Deep Learning. This research also describes how MMD has improved learning and in what environments. This paper discusses multimodal learning and its ongoing improvements and approaches to improving learning. Finally, future researchers should carefully consider building a system that aligns multimodal aspects with the study and learning plan. These elements could enhance multimodal learning by facilitating theory and practice activities. This research lays the groundwork for multimodal data use in future learning technologies and development.",
+        "references": true,
+        "downloads": 525,
+        "downloadThrough": "2026-12",
+        "citations": 27
+      },
+      {
+        "title": "Challenges and Opportunities to Implement Inclusive Education",
+        "authors": "Wondwosen Mitiku; Yitayal Alemu; Semahegn Mengsitu",
+        "url": "/journals/ajhal/2014/10/",
+        "doi": "10.18034/ajhal.v1i2.288",
+        "date": "2014-12-31",
+        "pdf": "https://i-proclaim.com/journals/ajhal/2014/10/article.pdf",
+        "abstract": "This study is conducted in order to assess the challenges and opportunities to implement inclusive education in selected primary schools of North GondarZone. In order to attain the objectives of the study, related literatures on international policies and concepts of inclusive education was reviewed in detail. Concerning the significance of the study it is expected that it will highlight those concerned individuals on the existing situation prevailing in connection with the problem under study and devise mechanisms for addressing the observed situation. The study used descriptive survey as a research design to explain the current trends existing in the study area. . As to the samples considered for the study, because there are only two schools it appeared manageable to take them as they are. In regards to participants of the study seventy one participants, namely 4 from the school's principals, 16 from the professional teachers in special needs, and 51 students with different disabilities were involved as sample participants. These samples were taken by using systematic random sampling to give fair and equal chance of selection. With regard to data gathering instrument, questionnaire, structured interview and observation were used to collect data from the participants. The finding roughly show that even though there are some opportunities that support inclusive education it cannot be taken as a guaranty due to lack of awareness, commitment, and collaboration. And there are real challenges that hinder the full implementation of inclusive education. Generally it can be conclude that the challenges outweigh the opportunity on the full implementation of inclusive education and there should be strong collaboration among stakeholders, NGOs, and the concerned bodies in order to realize the journey towards inclusive education.",
+        "references": true,
+        "downloads": 4904,
+        "downloadThrough": "2026-12",
+        "citations": 24
+      },
+      {
+        "title": "Road Accident Analysis and Prediction using Machine Learning Algorithmic Approaches",
+        "authors": "Venkata Koteswara Rao Ballamudi",
+        "url": "/journals/ajhal/2019/20/",
+        "doi": "10.18034/ajhal.v6i2.529",
+        "date": "2019-12-31",
+        "pdf": "https://i-proclaim.com/journals/ajhal/2019/20/article.pdf",
+        "abstract": "Ongoing studies have anticipated that in 2030, car crashes will be the fifth driving reason for death around the world. The main cause of car crashes is difficult to decide these days because of a complex mix of qualities like the mental condition of the driver, road conditions, climate conditions, traffic, and infringement of traffic rules to give some examples. The expenses of fatalities and driver wounds because of car crashes incredibly influence the general public. The use of machine learning methods in the field of road accidents is picking up speed nowadays. The organization of machine learning classifiers has swapped conventional data mining methods for creating higher outcomes and exactness. This work presents a review of different existing businesses related to accident prediction utilizing the machine learning area. Wounds because of road accidents are one of the most pervasive reasons for death separated from health-related issues. The investigation of road accident seriousness was finished by running an accident dataset through a few machine learning arrangement calculations to see which model played out the best in characterizing the accidents into severity classes, for example, slight, extreme, and fatal. It was seen that calculated relapse to perform multilevel order gave the most noteworthy exactness score. It was additionally seen that variables, for example, the number of vehicles, lighting conditions, and road highlights assumed a part in deciding the seriousness of the accident. Engineers and analysts in the car business have attempted to plan and manufacture more secure vehicles, yet auto collisions are unavoidable. Examples associated with hazardous accidents could be identified by building up a prediction model that naturally orders the sort of injury severity of different traffic accidents. These social and roadway designs are valuable in the improvement of traffic security control strategies. Significantly, estimates be founded on logical and target reviews of the reasons for accidents and the seriousness of injuries. This paper presents a few models to predict the seriousness of the injury that happened during traffic accidents utilizing machine-learning paradigms. We considered networks prepared to utilize machine learning methods. Analysis results uncover that among the machine learning ideal models considered different standards paradigm approaches.",
+        "references": true,
+        "downloads": 987,
+        "downloadThrough": "2026-12",
+        "citations": 21
+      },
+      {
+        "title": "The Paradox of Retail Automation: How Self-Checkout Convenience Contrasts with Loyalty to Human Cashiers",
+        "authors": "Md. Nizamuddin; Vineel Mouli Natakam; Dipakkumar Kanubhai Sachani; Sai Charan Reddy Vennapusa; Srinivas Addimulam; Kishore Mullangi",
+        "url": "/journals/ajhal/2019/23/",
+        "doi": "10.18034/ajhal.v6i2.751",
+        "date": "2019-12-31",
+        "pdf": "https://i-proclaim.com/journals/ajhal/2019/23/article.pdf",
+        "abstract": "The paradox of retail automation lies at the intersection of self-checkout convenience and consumer loyalty to human cashiers. This study explores consumer preferences, behaviors, and perceptions regarding self-checkout and human cashier experiences in retail. The study examines the dynamics of checkout experience preferences, usage patterns, and demographic variations through consumer surveys and analysis of key performance indicators. Significant findings highlight the enduring value of human interaction in the retail experience despite the efficiency gains offered by self-checkout technology. The study underscores the importance of balancing efficiency with personalized service, recommending strategies such as hybrid checkout models, staff training, and technological optimization. Policy implications emphasize the need for regulations prioritizing consumer protection and workforce development in an increasingly automated retail landscape. By understanding and addressing the paradox of retail automation, retailers and policymakers can navigate the challenges and opportunities presented by automation while preserving the human touch that remains integral to the retail experience.",
+        "references": true,
+        "downloads": 640,
+        "downloadThrough": "2026-12",
+        "citations": 18
+      }
+    ],
+    "read": [
+      {
+        "title": "Challenges and Opportunities to Implement Inclusive Education",
+        "authors": "Wondwosen Mitiku; Yitayal Alemu; Semahegn Mengsitu",
+        "url": "/journals/ajhal/2014/10/",
+        "doi": "10.18034/ajhal.v1i2.288",
+        "date": "2014-12-31",
+        "pdf": "https://i-proclaim.com/journals/ajhal/2014/10/article.pdf",
+        "abstract": "This study is conducted in order to assess the challenges and opportunities to implement inclusive education in selected primary schools of North GondarZone. In order to attain the objectives of the study, related literatures on international policies and concepts of inclusive education was reviewed in detail. Concerning the significance of the study it is expected that it will highlight those concerned individuals on the existing situation prevailing in connection with the problem under study and devise mechanisms for addressing the observed situation. The study used descriptive survey as a research design to explain the current trends existing in the study area. . As to the samples considered for the study, because there are only two schools it appeared manageable to take them as they are. In regards to participants of the study seventy one participants, namely 4 from the school's principals, 16 from the professional teachers in special needs, and 51 students with different disabilities were involved as sample participants. These samples were taken by using systematic random sampling to give fair and equal chance of selection. With regard to data gathering instrument, questionnaire, structured interview and observation were used to collect data from the participants. The finding roughly show that even though there are some opportunities that support inclusive education it cannot be taken as a guaranty due to lack of awareness, commitment, and collaboration. And there are real challenges that hinder the full implementation of inclusive education. Generally it can be conclude that the challenges outweigh the opportunity on the full implementation of inclusive education and there should be strong collaboration among stakeholders, NGOs, and the concerned bodies in order to realize the journey towards inclusive education.",
+        "references": true,
+        "downloads": 4904,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "Investigating the Prospects of Generative Artificial Intelligence",
+        "authors": "Mounika Mandapuram; Sai Srujan Gutlapalli; Anusha Bodepudi; Manjunath Reddy",
+        "url": "/journals/ajhal/2018/18/",
+        "doi": "10.18034/ajhal.v5i2.659",
+        "date": "2018-12-31",
+        "pdf": "https://i-proclaim.com/journals/ajhal/2018/18/article.pdf",
+        "abstract": "In this exploratory work, we investigate cutting-edge techniques in machine learning known as Generative Artificial Intelligence (GenAI). The costs of trial and error during product development can be significantly reduced if faster, more affordable, and more accurate multi-scale materials simulations powered by fully generative artificial intelligence are available. Engineers have spent decades attempting to develop humanoid robots that are both practical and resemble people in appearance and behavior. Because it enables us to circumvent the inherent dimensionality of this obstacle, generative artificial intelligence has the potential to be a beneficial instrument for the current creation process. Moreover, the research underlines that generative artificial intelligence, capable of producing media such as text, images, and audio in response to prompts, appears to improve daily. In addition, numerous technological companies are currently building and releasing their competing systems.",
+        "references": true,
+        "downloads": 3551,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "Why Neuralink will Change Humanity Forever?",
+        "authors": "Takudzwa Fadziso",
+        "url": "/journals/ajhal/2020/6/",
+        "doi": "10.18034/ajhal.v7i1.518",
+        "date": "2020-06-30",
+        "pdf": "https://i-proclaim.com/journals/ajhal/2020/6/article.pdf",
+        "abstract": "We go over new and current creations that use Artificial Intelligence to enable our use of the devices as the days fly by. This unforeseen flood in the use of AI has increased fragility among individuals that it can leave us without any use. This increased vulnerability prompted people to work out what could be possible between robotics and man-made logic to keep our future secure. The deal also came out, combining all perspectives and achieving a positive relationship between humans and AI. We should use the \"Neural Lace\" innovation as well as the Brain-Machine Interface (BMI) to do this. The paper explored the use of the Brain-Machine Interface, Artificial Intelligence, and Neural Network in order to achieve beneficial contact with AI alongside the entity that makes this conceivable, Neuralink, an Elon Musk startup that has a dream to repair the vulnerability among us.",
+        "references": true,
+        "downloads": 3476,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "The Effectiveness of Contemporary Islamic Scholars in Tackling Pornography Addiction: A Case of Muslim Students in Britain",
+        "authors": "Heena Sayyeda Amir",
+        "url": "/journals/ajhal/2020/10/",
+        "doi": "10.18034/ajhal.v7i2.531",
+        "date": "2020-12-31",
+        "pdf": "https://i-proclaim.com/journals/ajhal/2020/10/article.pdf",
+        "abstract": "In the contemporary era, fatwas mostly contain derivative information from classical texts such as the Quran and Hadith. Fatwas are used to tackle pornography addiction while it may lack productivity in spreading innovative solutions among Muslim students. Failure to provide solid Islamic pornography rehabilitations and disfavouring to speak openly on pornography does not stop the prevalence of pornography among Muslim students. Therefore, the purpose is to explore the prevalence of pornography, its effect on Muslim students, and strategies to overcome pornography addiction. Through SPSS analysis, the numerical data shows that both Muslim male and female students view pornography regardless of its prohibitions. Some Muslim students are engaged in maladaptive behavior, affecting their spirituality, religion, and overall well-being (Ademola, 2017). The study, therefore, suggests alternative awareness programs to support Muslim students to overcome the struggles of pornographic addiction that is often too tempting to resist. Dealing with pornography per today's context perhaps will diminish the statistical rate of Muslim students watching pornography.",
+        "references": true,
+        "downloads": 2782,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "Factors Affecting Women Participation in Leadership Position: The Case of Debre Markos City Administration",
+        "authors": "Genet Bekele Yemenu",
+        "url": "/journals/ajhal/2020/1/",
+        "doi": "10.18034/ajhal.v7i1.364",
+        "date": "2020-01-31",
+        "pdf": "https://i-proclaim.com/journals/ajhal/2020/1/article.pdf",
+        "abstract": "Women face multi –faceted challenges to participate in management position due to different factors. The purpose of this research is to investigate factors that affect participation of women in leadership position. . And for ward some possible suggestion for the challenges identified through this study. The study was descriptive in nature and survey solving method was used in data gathering. Data used in this research was mainly primary and secondary data as well, quantitative and qualitative types was incorporated. The data was collected by interviewing and conducting questionnaires. The study revealed that the current status of women participation was low in number in city administration and there are different factors that affect women’s participation in leadership position. The factors which contribute for women's low participation in leadership positions were categorized under three main factors: societal, institutional (organizational) and individual factors. It was observed those women’s career advancements are not affected by one factor alone but a combination of different factors. From these factors the research found that three factors (institutional socio culture and individual) have decisive contribution for low participation of women in leader ship position. According to the respondents, there are institutional (organizational), socio culture and individual factors that have major contribution to the low representation of women in the leadership positions of governmental organization respectively by proper implementation of women policies in the organization, equal treatment during assignment leadership position, providing training to build women’s capacity and creating awareness to the society that women capable for leadership position the researcher recommends that women should be encouraged and supported in order to compete on leadership positions.",
+        "references": true,
+        "downloads": 2296,
+        "downloadThrough": "2026-12"
+      }
+    ]
+  },
+  "apjee": {
+    "recent": [
+      {
+        "title": "Advances in Autonomous Robotics for Environmental Cleanup and Hazardous Waste Management",
+        "authors": "RamMohan Reddy Kundavaram; Abhishake Reddy Onteddu; Krishna Devarapu; Deekshith Narsina; Md. Nizamuddin",
+        "url": "/journals/apjee/2025/1/",
+        "doi": "10.18034/apjee.v12i1.788",
+        "date": "2025-02-04",
+        "pdf": "https://i-proclaim.com/journals/apjee/2025/1/article.pdf",
+        "abstract": "This research investigates the progress made in autonomous robots for environmental cleaning and hazardous waste management. The objective is to evaluate their efficacy, adaptability, and prospective influence on existing methods. The study used a secondary data review process to combine information from several case studies, technical breakthroughs, and upcoming robot trends. Autonomous robots improve cleaning efficiency and safety in soil cleanup, oil spill response, garbage sorting, and disaster recovery. AI, sensors, and multi-modal robots boost performance. However, sensor accuracy, navigation, and energy management issues persist. The paper emphasizes the policy implications, such as the need for uniform rules, more investment in research and development, and the significance of addressing ethical and social concerns. By focusing on these specific areas, the incorporation of autonomous robots may be enhanced, resulting in more efficient and environmentally friendly solutions for handling environmental risks and waste.",
+        "references": true,
+        "downloads": 731,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "Code Refactoring for Energy-Saving Distributed Systems: A Data Analytics Approach",
+        "authors": "Aditya Manikyala",
+        "url": "/journals/apjee/2024/1/",
+        "doi": "10.18034/apjee.v11i1.780",
+        "date": "2024-02-26",
+        "pdf": "https://i-proclaim.com/journals/apjee/2024/1/article.pdf",
+        "abstract": "This research uses data analytics and code refactoring to improve distributed system energy usage. The goal is to provide a framework for energy profiling, performance monitoring, and predictive analytics to discover inefficiencies and save energy. Secondary data analysis is used to analyze research and case studies on energy-aware refactoring and distributed computing data analytics. Energy profiling is essential for discovering inefficiencies, while algorithm improvement, intelligent job allocation, and redundancy reduction considerably cut energy use. Predictive analytics allows dynamic energy optimization, and real-time feedback loops optimize energy-saving measures. The report also notes data accuracy, computational overhead, and energy efficiency-system performance balance issues. The policy implications include industry standards, clear guidelines, and government incentives required to disseminate energy-efficient code. By promoting energy-aware refactoring, these rules might create more sustainable and cost-effective distributed systems. This study emphasizes data-driven energy efficiency in distributed systems and advances sustainable computing expertise.",
+        "references": true,
+        "downloads": 279,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "AI in Energy Sector HR Recruitment: Balancing Efficiency, Bias Reduction, and Human Touch",
+        "authors": "Afrin Sultana",
+        "url": "/journals/apjee/2023/4/",
+        "doi": "10.18034/apjee.v10i1.806",
+        "date": "2023-07-05",
+        "pdf": "https://i-proclaim.com/journals/apjee/2023/4/article.pdf",
+        "abstract": "Artificial intelligence (AI) is rapidly transforming human resource (HR) recruitment by improving hiring efficiency, reducing administrative workload, and supporting data-driven decision-making. In the energy sector, where organizations increasingly require highly skilled and specialized talent, AI-enabled recruitment systems offer significant opportunities to streamline candidate sourcing, screening, and selection. Despite these advantages, concerns remain regarding algorithmic bias, transparency, ethical decision-making, and the preservation of meaningful human interaction throughout the recruitment process. This study qualitatively examines the integration of AI into HR recruitment within the energy sector, emphasizing the balance between operational efficiency, bias reduction, and the irreplaceable value of human judgment. Drawing on recent literature, organizational perspectives, and selected evidence from digital transformation and AI implementation studies, the article explores how AI can complement rather than replace HR professionals in recruitment decisions. The findings suggest that AI substantially enhances recruitment speed, consistency, and predictive capability while supporting more objective candidate evaluation when appropriately governed. However, effective recruitment outcomes continue to depend on human empathy, contextual understanding, ethical oversight, and final managerial judgment. The study proposes a balanced recruitment framework in which AI functions as a strategic decision-support tool alongside HR expertise. The article contributes practical insights for HR managers and policymakers seeking to implement responsible AI-enabled recruitment practices that improve workforce quality while maintaining fairness, transparency, and human-centered organizational values in the evolving energy sector.",
+        "references": true,
+        "downloads": 87,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "Artificial Intelligence, Sustainability, and Environmental Governance: Emerging Trends and Future Directions",
+        "authors": "Maimuna Tasnim Nusaiba; Kawsher Rahman",
+        "url": "/journals/apjee/2023/3/",
+        "doi": "10.18034/apjee.v10i1.803",
+        "date": "2023-06-06",
+        "pdf": "https://i-proclaim.com/journals/apjee/2023/3/article.pdf",
+        "abstract": "Artificial intelligence (AI) is increasingly recognized as a strategic technology for addressing sustainability and environmental governance challenges. This review examines the evolving relationship between AI, sustainability, and environmental governance by synthesizing recent multidisciplinary literature. The study discusses how AI contributes to sustainable resource management, environmental monitoring, climate resilience, digital governance, and organizational decision-making. It further explores emerging technological trends, including the integration of AI with machine learning, the Internet of Things (IoT), big data analytics, and intelligent decision-support systems. In addition, the review identifies major implementation challenges associated with ethical governance, algorithmic transparency, data privacy, cybersecurity, institutional capacity, and regulatory development. The findings suggest that AI has significant potential to improve environmental performance, strengthen evidence-based policymaking, and support sustainable development across public and private sectors. However, realizing these benefits requires responsible governance frameworks, interdisciplinary collaboration, and continuous investment in research, digital infrastructure, and human capacity. The review concludes that AI should be viewed not merely as a technological innovation but as an enabling platform for achieving long-term environmental sustainability, climate resilience, and effective governance. The study provides practical insights for researchers, policymakers, practitioners, and organizations seeking to integrate AI into sustainable environmental management and governance strategies.",
+        "references": true,
+        "downloads": 108,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "Enhancing Energy Efficiency in Distributed Systems through Code Refactoring and Data Analytics",
+        "authors": "Takudzwa Fadziso; Aditya Manikyala; Hari Priya Kommineni; Satya Surya MKLG Gudimetla Naga Venkata",
+        "url": "/journals/apjee/2023/2/",
+        "doi": "10.18034/apjee.v10i1.778",
+        "date": "2023-02-28",
+        "pdf": "https://i-proclaim.com/journals/apjee/2023/2/article.pdf",
+        "abstract": "This research examines code restructuring and data analytics to improve distributed system energy efficiency. The main goal is to optimize software design and use data-driven insights to decrease energy usage without compromising performance. The secondary data-based assessment examines code refactoring methods like algorithm optimization and memory management and data analytics tools like predictive models and real-time monitoring. Key findings show that code refactoring streamlines algorithms, reduces redundant processes, and improves task distribution. At the same time, data analytics enables adaptive energy management through predictive forecasting, anomaly detection, and dynamic resource allocation. Combining these methods yields a scalable distributed energy efficiency solution. However, ongoing data processing energy costs and integration complexity persist. The report emphasizes the need for incentives for technology investments, training, and established best practices to promote energy-efficient distributed systems. These results indicate that a balanced strategy combining code optimization and powerful data analytics may maintain and improve energy efficiency in the continually changing distributed computing ecosystem.",
+        "references": true,
+        "downloads": 323,
+        "downloadThrough": "2026-12"
+      }
+    ],
+    "cited": [
+      {
+        "title": "How Artificial Intelligence Improves Agricultural Productivity and Sustainability: A Global Thematic Analysis",
+        "authors": "Siddhartha Vadlamudi",
+        "url": "/journals/apjee/2019/11/",
+        "doi": "10.18034/apjee.v6i2.542",
+        "date": "2019-12-31",
+        "pdf": "https://i-proclaim.com/journals/apjee/2019/11/article.pdf",
+        "abstract": "In the face of the agricultural sector's challenges, food security with an increasing human population and high demand for food is a significant problem. Traditional methods used by farmers have not been sufficient to meet the food requirements of the growing population. As a result, the agricultural sector has begun to deploy artificial intelligence to meet the demand for food and sustainability. This study was conducted to examine how AI improves farmers' productivity and sustainability. Data were analyzed using centering resonance analysis, t-test, ANOVA, and text mining news articles from 2014-2019 in Africa, Asia, Europe, and North America. Results show that AI is used primarily to increase productivity and efficiency and secondarily to address labor shortages and environmental sustainability concerns. The results at the regional level reflect the active adoption of AI in North America and Europe, with increasing efforts in Asia and Africa.",
+        "references": true,
+        "downloads": 2497,
+        "downloadThrough": "2026-12",
+        "citations": 28
+      },
+      {
+        "title": "Modeling and Simulation of Electromagnetic Interference in Power Distribution Networks: Implications for Grid Stability",
+        "authors": "Janaki Rama Phanendra Kumar Ande; Aleena Varghese; Suman Reddy Mallipeddi; Dileep Reddy Goda; Sridhar Reddy Yerram",
+        "url": "/journals/apjee/2017/10/",
+        "doi": "10.18034/apjee.v4i2.720",
+        "date": "2017-10-31",
+        "pdf": "https://i-proclaim.com/journals/apjee/2017/10/article.pdf",
+        "abstract": "The subjects of this study are the modeling and simulation of electromagnetic interference (EMI) in power distribution networks and its consequences for grid stability. The key goals are to find the sources of EMI, assess how they affect grid performance, and create mitigation plans. A thorough study of research articles and literature on EMI modeling, simulation methods, and grid stability assessment is part of the methodology. Important discoveries emphasize the various origins and traits of electromagnetic interference (EMI), how it affects voltage control, frequency stability, and power quality, and how to mitigate and improve grid resilience. The policy implications emphasize the significance of standards, research projects, and regulatory frameworks in tackling EMI issues and guaranteeing the dependability of distribution networks. Stakeholders can ensure a consistent and adequate supply of energy to consumers by strengthening the resilience of power distribution networks and including electromagnetic interference (EMI) considerations in design, planning, and operational procedures.",
+        "references": true,
+        "downloads": 344,
+        "downloadThrough": "2026-12",
+        "citations": 28
+      },
+      {
+        "title": "Toward Green Clouds: Sustainable Practices and Energy-Efficient Solutions in Cloud Computing",
+        "authors": "Ravikiran Mahadasa; Pavani Surarapu",
+        "url": "/journals/apjee/2016/11/",
+        "doi": "10.18034/apjee.v3i2.713",
+        "date": "2016-12-17",
+        "pdf": "https://i-proclaim.com/journals/apjee/2016/11/article.pdf",
+        "abstract": "This article explores the imperative shift \"Toward Green Clouds,\" investigating sustainable practices and energy-efficient solutions in cloud computing. Examining the environmental impact of traditional cloud infrastructures, the study identifies critical energy consumption patterns, carbon emissions, and resource depletion. Strategies for enhancing energy efficiency, including advanced cooling technologies, server virtualization, and renewable energy integration, are elucidated as pivotal components for mitigating environmental consequences. The article introduces conceptual frameworks rooted in ecological modernization and triple bottom line considerations, providing a structured roadmap for stakeholders. It underscores the significance of policy interventions, Green Cloud Certification Programs, and continuous improvement initiatives. The major findings highlight a transformative journey toward environmentally responsible cloud computing practices, emphasizing a balance between technological innovation and ecological stewardship for the realization of \"Green Clouds.\"",
+        "references": true,
+        "downloads": 440,
+        "downloadThrough": "2026-12",
+        "citations": 28
+      },
+      {
+        "title": "How Does Cloud Infrastructure Work?",
+        "authors": "Karu Lal",
+        "url": "/journals/apjee/2015/6/",
+        "doi": "10.18034/apjee.v2i2.697",
+        "date": "2015-12-31",
+        "pdf": "https://i-proclaim.com/journals/apjee/2015/6/article.pdf",
+        "abstract": "The components that are required for cloud computing are referred to as \"cloud infrastructure,\" and this word is used to define those components. These components include hardware, abstracted resources, storage, and network resources. Imagine cloud infrastructure as the collection of tools that are required to construct a cloud. You will require cloud infrastructure in order to be able to host your services and apps in the cloud. Within the scope of this essay, we have discussed not only how cloud infrastructure functions but also the components that make up cloud infrastructure.",
+        "references": true,
+        "downloads": 303,
+        "downloadThrough": "2026-12",
+        "citations": 28
+      },
+      {
+        "title": "Energy Consumption and CO2 Emission in Bangladesh: Trends and Policy Implications",
+        "authors": "Md. Sujahangir Kabir Sarkar; Sumaiya Sadeka; Md. Mehedi Hasan Sikdar; Badiuzzaman",
+        "url": "/journals/apjee/2018/5/",
+        "doi": "10.18034/apjee.v5i1.249",
+        "date": "2018-06-30",
+        "pdf": "https://i-proclaim.com/journals/apjee/2018/5/article.pdf",
+        "abstract": "Energy consumption is increasing due to the expansion of economic activity and population size which results higher GHG emission worldwide. The study has examined the trends of energy consumption and CO2 emission in Bangladesh using the secondary data extracted from the World Development Indicators of the World Bank database. The results found that there is an increasing trend of total energy consumption and per capita energy consumption in Bangladesh from 1991 to 2012 where the total energy consumption has been increased nearly three times from 12.55 mtoe (million tonne oil equivalent) in 1991 to 33.17 mtoe in 2012. The total CO2 emission was estimated by 57.07 mtoe in 2011 which was increased by 140.67% compared to the 1991 emission of 15.94 mtoe. Thus, the CO2 emission and per capita emission has also provided increasing trend over the period of 1991 to 2011.It has revealed that the growth of CO2 emission found to be higher than the growth of GDP and energy consumption in Bangladesh. The yearly average growth of CO2 emission has estimated by 6.7% which is higher that the annual average growth of GDP and energy consumption as of 5.25% and 4.77% respectively. This situation calls for serious attention of the country for reducing CO2 emission. Therefore, government needs to develop a national mitigation plan/policy and promote the use and development of green technology, renewable energy and green growth for sustainable energy and environment in Bangladesh.",
+        "references": true,
+        "downloads": 1027,
+        "downloadThrough": "2026-12",
+        "citations": 26
+      }
+    ],
+    "read": [
+      {
+        "title": "How Artificial Intelligence Improves Agricultural Productivity and Sustainability: A Global Thematic Analysis",
+        "authors": "Siddhartha Vadlamudi",
+        "url": "/journals/apjee/2019/11/",
+        "doi": "10.18034/apjee.v6i2.542",
+        "date": "2019-12-31",
+        "pdf": "https://i-proclaim.com/journals/apjee/2019/11/article.pdf",
+        "abstract": "In the face of the agricultural sector's challenges, food security with an increasing human population and high demand for food is a significant problem. Traditional methods used by farmers have not been sufficient to meet the food requirements of the growing population. As a result, the agricultural sector has begun to deploy artificial intelligence to meet the demand for food and sustainability. This study was conducted to examine how AI improves farmers' productivity and sustainability. Data were analyzed using centering resonance analysis, t-test, ANOVA, and text mining news articles from 2014-2019 in Africa, Asia, Europe, and North America. Results show that AI is used primarily to increase productivity and efficiency and secondarily to address labor shortages and environmental sustainability concerns. The results at the regional level reflect the active adoption of AI in North America and Europe, with increasing efforts in Asia and Africa.",
+        "references": true,
+        "downloads": 2497,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "Impacts of Sand and Gravel Quarrying on the Stream Channel and Surrounding Environment",
+        "authors": "Maharabam Anjali Devi; Lunghim Rongmei",
+        "url": "/journals/apjee/2017/1/",
+        "doi": "10.18034/apjee.v4i1.236",
+        "date": "2017-06-30",
+        "pdf": "https://i-proclaim.com/journals/apjee/2017/1/article.pdf",
+        "abstract": "The longtime sustainability of river channel in the natural process depends on the gradient, volume of water, sediment supply and deposition in the river. Naturally, rivers maintain balance of river channel in all stage of the cycle of erosion. However, human activity mainly sand and gravel mining frequently disturb the balance that has much impact on the river morphology. The Imphal River between Motbung to Awang Leikinthabi is one of the worse sand and gravel-querying regions in Manipur. Hence, the main aim of this paper is to assess the impacts of querying on riverine landform and surrounding environment by using Remote Sensing and GIS.",
+        "references": true,
+        "downloads": 1276,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "Marine Spatial Planning: Bangladesh Perspective",
+        "authors": "Md. Asraful Alam",
+        "url": "/journals/apjee/2018/8/",
+        "doi": "10.18034/apjee.v5i2.254",
+        "date": "2018-12-31",
+        "pdf": "https://i-proclaim.com/journals/apjee/2018/8/article.pdf",
+        "abstract": "The concept of Blue Economy has triggered the coastal states to explore their marine resources from their own maritime boundaries. Bangladesh has to be one step advance in the competition as its land based resources are very limited in comparison to its huge population. It must be very critical for Bangladesh if it does not have a well-planned policy adopted in considering both the economic and environmental aspects. MSP can only be the process for Bangladesh to go ahead for consumption of marine resources without jeopardy to marine environment. The existing national policies, plans and legislations for ocean governance are very scattered in nature which needs to be an integrated and uniform legal stand. The study analysis those legal loopholes and recommends for an effective MSP in the Bay of Bengal.",
+        "references": true,
+        "downloads": 1057,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "An Overview of Environmental Scalability and Security in Hybrid Cloud Infrastructure Designs",
+        "authors": "Sandesh Achar",
+        "url": "/journals/apjee/2021/4/",
+        "doi": "10.18034/apjee.v8i2.650",
+        "date": "2021-08-01",
+        "pdf": "https://i-proclaim.com/journals/apjee/2021/4/article.pdf",
+        "abstract": "The practice of using IT resources via the internet with pay-as-you-go pricing is known as cloud computing. The cloud computing market has grown dramatically in the last few years. Most companies are transmitting from on-premises data centers to cloud computing. You can use the cloud as an alternative to purchasing and maintaining computer hardware and software. You can spend time, energy, or money doing everything yourself. This paper presents an overview of the architecture, scalability, economics, consistency-availability-partition, transactions, and security of cloud-based system designs. This study assesses the current cloud development ecosystem using various criteria.",
+        "references": true,
+        "downloads": 1034,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "Energy Consumption and CO2 Emission in Bangladesh: Trends and Policy Implications",
+        "authors": "Md. Sujahangir Kabir Sarkar; Sumaiya Sadeka; Md. Mehedi Hasan Sikdar; Badiuzzaman",
+        "url": "/journals/apjee/2018/5/",
+        "doi": "10.18034/apjee.v5i1.249",
+        "date": "2018-06-30",
+        "pdf": "https://i-proclaim.com/journals/apjee/2018/5/article.pdf",
+        "abstract": "Energy consumption is increasing due to the expansion of economic activity and population size which results higher GHG emission worldwide. The study has examined the trends of energy consumption and CO2 emission in Bangladesh using the secondary data extracted from the World Development Indicators of the World Bank database. The results found that there is an increasing trend of total energy consumption and per capita energy consumption in Bangladesh from 1991 to 2012 where the total energy consumption has been increased nearly three times from 12.55 mtoe (million tonne oil equivalent) in 1991 to 33.17 mtoe in 2012. The total CO2 emission was estimated by 57.07 mtoe in 2011 which was increased by 140.67% compared to the 1991 emission of 15.94 mtoe. Thus, the CO2 emission and per capita emission has also provided increasing trend over the period of 1991 to 2011.It has revealed that the growth of CO2 emission found to be higher than the growth of GDP and energy consumption in Bangladesh. The yearly average growth of CO2 emission has estimated by 6.7% which is higher that the annual average growth of GDP and energy consumption as of 5.25% and 4.77% respectively. This situation calls for serious attention of the country for reducing CO2 emission. Therefore, government needs to develop a national mitigation plan/policy and promote the use and development of green technology, renewable energy and green growth for sustainable energy and environment in Bangladesh.",
+        "references": true,
+        "downloads": 1027,
+        "downloadThrough": "2026-12"
+      }
+    ]
+  },
+  "gdeb": {
+    "recent": [
+      {
+        "title": "Community Engagement in Tourism Management: A Holistic Perspective from Bangladesh",
+        "authors": "Kazi Ahmed Farhan; Muhammad Mohiuddin",
+        "url": "/journals/gdeb/2026/1/",
+        "doi": "10.18034/gdeb.v15i1.799",
+        "date": "2026",
+        "pdf": "https://i-proclaim.com/journals/gdeb/2026/1/article.pdf",
+        "abstract": "This study examines community engagement in tourism management in Bangladesh through a holistic lens, emphasizing participation in planning, decision-making and benefit sharing. It considers how community-based approaches can strengthen local empowerment, cultural preservation, environmental sustainability and inclusive tourism governance, while identifying practical constraints that limit meaningful participation.",
+        "references": true,
+        "downloads": 227,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "Profitability Drivers at the Bank and Macroeconomic Levels: Evidence from Private Commercial Banks in Bangladesh",
+        "authors": "Md. Jahidul Islam; Md. Moniruzzaman; A.H.M. Ziaul Haq; Hasan Md Mahmood Ul Haque; Bonna Sarker; Iqbal Md Mazharul Islam; S. M. Faridul Islam",
+        "url": "/journals/gdeb/2026/2/",
+        "doi": "10.18034/gdeb.v15i1.807",
+        "date": "2026",
+        "pdf": "https://i-proclaim.com/journals/gdeb/2026/2/article.pdf",
+        "abstract": "This study evaluates bank-specific and macroeconomic determinants of profitability among private commercial banks in Bangladesh. Using panel data and panel-corrected standard errors, it examines the influence of credit risk, non-performing loans, capital adequacy and broader economic conditions, offering evidence relevant to bank managers, regulators and financial-sector policy.",
+        "references": true,
+        "downloads": 90,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "The Economic Cost of Heat Stress in Bangladesh's Ready-Made Garment Industry: Evidence on Productivity Loss, Medical Expenditure, and Absenteeism",
+        "authors": "Shah Md. Al-Emran Sarker",
+        "url": "/journals/gdeb/2025/1/",
+        "doi": "10.18034/gdeb.v14i1.801",
+        "date": "2025-12-31",
+        "pdf": "https://i-proclaim.com/journals/gdeb/2025/1/article.pdf",
+        "abstract": "The ready-made garment (RMG) sector is the second largest sector in the world in terms of employment in Bangladesh, which employs around 4-5 million people and generates more than 84% of the country's export earnings. While the evidence of economic and health effects of increasing temperature on the health and productivity of RMG workers are growing, there is no empirical study to quantify the total economic cost at the sector level due to heat stress. A cross-sectional study surveyed 400 production line workers in 20 factories in Dhaka, Gazipur and Narayanganj between March and September 2024 and assessed wet-bulb globe temperature (WBGT) and productivity loss, absenteeism and self-reported out of pocket (OOP) expenditure on heat-related illnesses. Multivariate ordinary least squares (OLS), Poisson regression and a two-part expenditure model were estimated. 92.3% of pre-monsoon working days in the factories experienced mean WBGT above the ISO 33°C action limit. For every 1°C increase in WBGT, there was a 1.82 percentage-point rise in self-reported productivity loss (p &lt; .001) and a 0.54 percentage-point increase in absenteeism (p &lt; .001). The mean annual OOP expenditure was estimated to be BDT 2,560 (USD 23.3) per worker related to heat. At the sector level, the total economic costs estimated for the whole year are BDT 31.14 billion (USD 283.1 million) or 9.24% of the wage bill of the sector. This is expected to increase to USD 476.4 million by 2030, under the RCP8.5 business-as-usual climate scenario. These findings highlight the importance of implementing WBGT-based heat standards in the International Accord framework, mandatory cooling infrastructure, and paid heat leave policies.",
+        "references": true,
+        "downloads": 52,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "Supply Chain Optimization: Machine Learning Applications in Inventory Management for E-Commerce",
+        "authors": "Ferdouse Ara Tuli; Manzoor Anwar Mohammed; Dipakkumar Kanubhai Sachani",
+        "url": "/journals/gdeb/2024/1/",
+        "doi": "10.18034/gdeb.v13i1.758",
+        "date": "2024-06-30",
+        "pdf": "https://i-proclaim.com/journals/gdeb/2024/1/article.pdf",
+        "abstract": "This study delves into the potential impact of machine learning (ML) on supply chain optimization and inventory management for e-commerce. Our primary focus is analyzing the accuracy of demand forecasting, optimizing inventory levels, and evaluating the impact of real-time decision-making on supply chain efficiency. Using a secondary data-based review methodology, this study explores the implementation of advanced predictive analytics, real-time data processing, autonomous operations, and personalized customer experiences in prominent e-commerce companies like Amazon, Walmart, and Alibaba. Our findings show impressive advancements in demand forecasting accuracy, dynamic inventory management, and operational responsiveness. These improvements have led to cost savings and increased customer satisfaction. Nevertheless, some drawbacks exist, such as the significant expenses associated with implementation, concerns about data privacy, and the potential for overfitting the model. Policy implications call for solid data protection regulations, financial assistance for smaller businesses, and ethical guidelines for AI to promote fair and responsible machine learning applications. By tackling these obstacles, companies can maximize the potential of ML technologies to enhance efficiency, promote sustainability, and gain a competitive edge in the ever-changing world of e-commerce.",
+        "references": true,
+        "downloads": 1045,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "Harnessing Blue Economy Potential for Sustainable Development: Navigating Opportunities and Challenges",
+        "authors": "Farhanaz Luna",
+        "url": "/journals/gdeb/2024/2/",
+        "doi": "10.18034/gdeb.v13i1.768",
+        "date": "2024-06-30",
+        "pdf": "https://i-proclaim.com/journals/gdeb/2024/2/article.pdf",
+        "abstract": "The blue economy, an innovative approach to sustainable development, holds the potential to transform our world. It emphasizes the responsible use of ocean resources to foster economic growth, improve livelihoods, and preserve marine ecosystems. This paper delves into the multifaceted aspects of the blue economy, exploring its potential as a catalyst for global prosperity. By analyzing successful case studies, policy frameworks, and technological advancements, this research examines how the blue economy can be harnessed to address pressing challenges such as climate change, poverty alleviation, and food security. Furthermore, the paper highlights the importance of international collaboration, innovative technologies, and policy coherence in maximizing the benefits of the blue economy. Through a comprehensive analysis of the blue economy's current state and future prospects, this study provides valuable insights for policymakers, researchers, and stakeholders, emphasizing the need for sustainable practices to ensure a harmonious coexistence between humanity and the oceans.",
+        "references": true,
+        "downloads": 434,
+        "downloadThrough": "2026-12"
+      }
+    ],
+    "cited": [
+      {
+        "title": "Thermoplastic Elastomers: Emerging Trends and Applications in Rubber Manufacturing",
+        "authors": "Jayadip GhanshyamBhai Tejani",
+        "url": "/journals/gdeb/2017/13/",
+        "doi": "10.18034/gdeb.v6i2.737",
+        "date": "2017-12-31",
+        "pdf": "https://i-proclaim.com/journals/gdeb/2017/13/article.pdf",
+        "abstract": "Rubber manufacturing is revolutionized by thermoplastic elastomers (TPEs), incredibly adaptable materials uniquely combining sustainability, processability, and elasticity. This review examines the new developments and uses of TPEs across a range of industries, with an emphasis on the consumer products, construction, automotive, and healthcare sectors. This study aims to investigate the development of TPE families, evaluate their features and uses, spot emerging trends, and consider policy consequences. A thorough literature analysis, industry reports, and research articles about TPEs and rubber manufacture were compiled to gather secondary data. The key conclusions include the adaptability of TPEs in various sectors, bio-based and functional TPE developments, and difficulties with material stability and recycling potential. The significance of regulatory frameworks, research funding, and collaboration in fostering TPE innovation and adoption is emphasized by policy implications. TPEs have the potential to lead the industry's shift toward high-performance, sustainable materials in the future, creating new avenues for product development and competitive advantage. Researchers, politicians, and industry stakeholders who want to use TPE technologies to improve rubber production processes and increase environmental sustainability will find this study very insightful.",
+        "references": true,
+        "downloads": 437,
+        "downloadThrough": "2026-12",
+        "citations": 41
+      },
+      {
+        "title": "Beyond Human Judgment: Exploring the Impact of Artificial Intelligence on HR Decision-Making Efficiency and Fairness",
+        "authors": "Md Abul Khair; Ravikiran Mahadasa; Ferdouse Ara Tuli; Janaki Rama Phanendra Kumar Ande",
+        "url": "/journals/gdeb/2020/13/",
+        "doi": "10.18034/gdeb.v9i2.730",
+        "date": "2020-12-31",
+        "pdf": "https://i-proclaim.com/journals/gdeb/2020/13/article.pdf",
+        "abstract": "This study aims to evaluate the impact of artificial intelligence (AI) on the efficiency and fairness of human resources (HR) decision-making. The key goals are to determine how artificial intelligence improves decision-making efficiency, investigate the fairness issues involved in AI-driven human resource practices, and make policy suggestions for engaging in ethical HR practices. The approach utilized is known as secondary data analysis. It is used to synthesize insights and patterns by pulling upon previously published literature and empirical investigations; even though artificial intelligence technologies present an opportunity to optimize human resource operations and improve organizational performance, significant findings demonstrate that these technologies also create ethical problems connected to algorithmic biases and an absence of transparency. Regulatory oversight, ethical standards, data governance, diversity and inclusion programs, and constant monitoring and assessment are some of the policy implications that should be considered to guarantee responsible deployment of artificial intelligence in human resource contexts. When it comes to human resource decision-making, companies can embrace the revolutionary potential of artificial intelligence (AI) while maintaining ethical standards if they prioritize justice, openness, and accountability.",
+        "references": true,
+        "downloads": 1782,
+        "downloadThrough": "2026-12",
+        "citations": 40
+      },
+      {
+        "title": "Community Engagement in Southeast Asia's Tourism Industry: Empowering Local Economies",
+        "authors": "Shati Sarmin Rahman; Parikshith Reddy Baddam",
+        "url": "/journals/gdeb/2021/6/",
+        "doi": "10.18034/gdeb.v10i2.715",
+        "date": "2021-07-27",
+        "pdf": "https://i-proclaim.com/journals/gdeb/2021/6/article.pdf",
+        "abstract": "Community engagement is increasingly recognized as a crucial component of sustainable tourism development in Southeast Asia. This study examines the role of community engagement in empowering local economies within the region's tourism industry. The main objectives were to analyze current community engagement practices, assess their impacts on regional economies, and identify challenges and opportunities for sustainable development. A secondary data-based review approach was employed, drawing from academic journals, reports, and government publications. Significant findings reveal that community-based tourism initiatives drive economic empowerment and foster cultural preservation and social cohesion. However, challenges such as power imbalances and environmental degradation persist. Policy implications underscore the need to strengthen community engagement mechanisms, promote sustainable tourism practices, support local entrepreneurship, and foster partnerships and alliances among stakeholders. By addressing these challenges and implementing appropriate policies, Southeast Asia can create more inclusive, resilient, and sustainable tourism destinations that benefit communities and visitors.",
+        "references": true,
+        "downloads": 1187,
+        "downloadThrough": "2026-12",
+        "citations": 37
+      },
+      {
+        "title": "Data-Driven Decision Making: A Framework for Integrating Workforce Analytics and Predictive HR Metrics in Digitalized Environments",
+        "authors": "Ferdouse Ara Tuli; Aleena Varghese; Janaki Rama Phanendra Kumar Ande",
+        "url": "/journals/gdeb/2018/10/",
+        "doi": "10.18034/gdeb.v7i2.724",
+        "date": "2018-12-31",
+        "pdf": "https://i-proclaim.com/journals/gdeb/2018/10/article.pdf",
+        "abstract": "This research offers a methodology for combining predictive HR indicators and workforce analytics to support data-driven HRM decision-making in digitalized settings. The study investigated the difficulties, prospects, tactics for executing, and optimal approaches related to the amalgamation of workforce analytics and predictive HR metrics. Additionally, the study sought to ascertain the policy ramifications for both firms and legislators. The study thoroughly analyzed prior research and secondary data sources to investigate the topic. The significance of data quality and governance, organizational alignment and leadership support, cooperation and cross-functional engagement, training and development, piloting and iterative improvement, and ongoing learning and adaptation are among the key conclusions. To facilitate the adoption and optimization of data-driven decision-making in HRM, policy implications include the requirement for data governance frameworks, training and development programs, regulatory frameworks, and incentives for innovation. This framework offers insightful analysis and helpful recommendations for firms using data to improve workforce management procedures and foster organizational performance in digitalized settings.",
+        "references": true,
+        "downloads": 1267,
+        "downloadThrough": "2026-12",
+        "citations": 32
+      },
+      {
+        "title": "Application of Artificial Intelligence (AI) Technologies to Accelerate Market Segmentation",
+        "authors": "Mounika Mandapuram; Sai Srujan Gutlapalli; Manjunath Reddy; Anusha Bodepudi",
+        "url": "/journals/gdeb/2020/11/",
+        "doi": "10.18034/gdeb.v9i2.662",
+        "date": "2020-12-31",
+        "pdf": "https://i-proclaim.com/journals/gdeb/2020/11/article.pdf",
+        "abstract": "In recent years, rapid advancements have been made in information technology, processing power, data handling systems, robotics, and artificial intelligence. These advancements have been made possible by recent developments in robotics. As a result of its tremendous potential and usefulness, it is currently being utilized in a wide variety of industries, including information technology, the retail sector, space science, the automotive industry, the entertainment industry, medical, transportation, medical, social sciences, and business management, amongst others. This article focuses on the exciting connotation between market segmentation and artificial intelligence (AI), which has emerged due to recent developments in the industry. Even while the propositions are being made, the ways of AI engagement in developing applications are being developed. Digital marketing, a legitimate application of marketing science, has successfully boosted customer engagement and provided value for businesses. This is performed by utilizing various digital and electronic services. In this article, we will discuss what artificial intelligence (AI) is and how recent AI breakthroughs influence the expansion and development of market segmentation. In addition, this article explores how the activities and functions of sales and marketing are affected by the various AI techniques and methodologies currently available.",
+        "references": true,
+        "downloads": 1922,
+        "downloadThrough": "2026-12",
+        "citations": 31
+      }
+    ],
+    "read": [
+      {
+        "title": "Personal Branding in Online Platform",
+        "authors": "Fahim Shaker; Reaz Hafiz",
+        "url": "/journals/gdeb/2014/12/",
+        "doi": "10.18034/gdeb.v3i2.154",
+        "date": "2014-12-31",
+        "pdf": "https://i-proclaim.com/journals/gdeb/2014/12/article.pdf",
+        "abstract": "Online personal branding connotes a way to communicate favorable attributes of an individual self in the online platform in order to differentiate oneself from others that will assist to attain the professional goals along with relational aspirations. Numerous studies focused on the importance of having a strong personal brand but mostly ignored the way of developing it in the virtual world.&nbsp; The objective of the paper is to explore various literatures from different disciplines to address the issue of developing a contextual framework of “construction of online personal brands.” The study covers the area of personality dimensions, personal brand identity both core and extended, influence of surroundings in identity creation in the online environment, individual’s image positioning and management etc. JEL Classification Code: M31; M37",
+        "references": true,
+        "downloads": 3673,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "Impact of Globalization on Human Resource Management",
+        "authors": "Manna Akter Lina",
+        "url": "/journals/gdeb/2018/5/",
+        "doi": "10.18034/gdeb.v7i2.109",
+        "date": "2018-12-31",
+        "pdf": "https://i-proclaim.com/journals/gdeb/2018/5/article.pdf",
+        "abstract": "Globalization has a most important implication for human resource management practice in general. For some, globalization creates pressures for taking best, a transferable set of HRM practices that can spread around the world. It is a force that touches the lives of people living in all countries of the world. In the age of globalization, there is an opportunity to enter new markets, to improved job opportunities and higher remuneration for skilled employees. The challenges are equally numerous. Organizations need to deal with a mature workforce; and they must attract, integrate and maintain multicultural employment pools; human rights and business practices to be successful. The shortage between the demand and supply of talent is likely to increase, notably for high skilled employees and for the next generation of business executives. Global staffing and management of the workforce effectively in diverse culture are the key goals of global human resources. Organizations that manage these challenges effectively will find success and improve the lives of human resources throughout the world.",
+        "references": true,
+        "downloads": 3370,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "A Study on SWOT Analysis of Pharmaceutical Industry: The Bangladesh Context",
+        "authors": "Meem Rafiul Hoq; Md. Ali Ahsan; Tanim–A Tabassum",
+        "url": "/journals/gdeb/2013/17/",
+        "doi": "10.18034/gdeb.v2i2.188",
+        "date": "2013-12-31",
+        "pdf": "https://i-proclaim.com/journals/gdeb/2013/17/article.pdf",
+        "abstract": "Pharmaceutical industry is one of the most important sector in Bangladesh. It is the only industry, which has its own strong manufacturing capabilities to produce the pharmaceuticals product. In this study it is tried to find out what types of strengths, weaknesses, opportunities and threats the pharmaceuticals companies face in Bangladesh. There are about 250 pharmaceuticals firms in Bangladesh. Among them some companies are the large size and more sophisticated. Some companies are small sizes and traditional qualities. A few companies dominate the whole medicine market. So they have to face severe competition in pharmaceuticals market. SOWT (Strength, Opportunity, Weakness, and Threat) analysis of any industry sector investigates the important factors that are possibility of the industry and influencing the companies operating in that sector. The purpose of this study is to analyze the pharmaceutical sector of Bangladesh using the framework of SWOT. This paper brings to light on the SWOT analysis of pharmaceuticals industry in Bangladesh and provided some valuables suggestions to overcome the weaknesses and threats, there are some suggestions to utilize the strengths and opportunities properly. Through this study the researchers try to discuss the affect of various macro-economic factors of strength, opportunity, weakness, and threat aspect on the industry and its related problems and prospects for the future. JEL Classification Code: O25; O25",
+        "references": true,
+        "downloads": 3204,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "The Influence of Blue Ocean Strategy on Organizational Performance",
+        "authors": "Md. Habibur Rahman; Sabbrina Choudhury",
+        "url": "/journals/gdeb/2019/8/",
+        "doi": "10.18034/gdeb.v8i2.101",
+        "date": "2019-12-31",
+        "pdf": "https://i-proclaim.com/journals/gdeb/2019/8/article.pdf",
+        "abstract": "The study deals with the blue ocean strategy (BOS) that offers users a framework for making uncontested market space and diverts the outlooks from the existing competition to the creation of innovative value and demand. The purpose of the study is to determine the influence of BOS on organizational performance. In this study, we systematically examine previous research on these topics of BOS. The findings show that there is a significant contribution of BOS to the enhancement of organizational performance. The study recommends that the policymakers should perform a critical analysis of BOS before implementation to see its suitability in the desired organization. Additionally, we identify future research areas that provide scholars opportunities to push theoretical boundaries and offer further insights into the study of BOS. JEL Classification Codes: M31, L25",
+        "references": true,
+        "downloads": 1969,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "Application of Artificial Intelligence (AI) Technologies to Accelerate Market Segmentation",
+        "authors": "Mounika Mandapuram; Sai Srujan Gutlapalli; Manjunath Reddy; Anusha Bodepudi",
+        "url": "/journals/gdeb/2020/11/",
+        "doi": "10.18034/gdeb.v9i2.662",
+        "date": "2020-12-31",
+        "pdf": "https://i-proclaim.com/journals/gdeb/2020/11/article.pdf",
+        "abstract": "In recent years, rapid advancements have been made in information technology, processing power, data handling systems, robotics, and artificial intelligence. These advancements have been made possible by recent developments in robotics. As a result of its tremendous potential and usefulness, it is currently being utilized in a wide variety of industries, including information technology, the retail sector, space science, the automotive industry, the entertainment industry, medical, transportation, medical, social sciences, and business management, amongst others. This article focuses on the exciting connotation between market segmentation and artificial intelligence (AI), which has emerged due to recent developments in the industry. Even while the propositions are being made, the ways of AI engagement in developing applications are being developed. Digital marketing, a legitimate application of marketing science, has successfully boosted customer engagement and provided value for businesses. This is performed by utilizing various digital and electronic services. In this article, we will discuss what artificial intelligence (AI) is and how recent AI breakthroughs influence the expansion and development of market segmentation. In addition, this article explores how the activities and functions of sales and marketing are affected by the various AI techniques and methodologies currently available.",
+        "references": true,
+        "downloads": 1922,
+        "downloadThrough": "2026-12"
+      }
+    ]
+  },
+  "updated": "2026-12-17"
+}

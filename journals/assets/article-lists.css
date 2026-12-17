@@ -1,0 +1,51 @@
+.article-list-heading, .article-list-controls, .article-list-links {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .45rem 1rem;
+}
+
+.article-list-heading {
+  justify-content: space-between;
+  margin-bottom: .8rem;
+}
+
+.article-list-heading h2 { margin: 0; }
+
+.article-list-controls button {
+  padding: .5rem .85rem;
+  background: white;
+  color: var(--brand);
+  border: 1px solid currentColor;
+  border-radius: .4rem;
+  font: inherit;
+  font-size: .9rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.article-list-controls [aria-pressed="true"] {
+  color: white;
+  background: var(--brand);
+  border-color: var(--brand);
+}
+
+.article-list-items {
+  padding: 0;
+  margin: 0 0 .75rem;
+  list-style: none;
+  font-size: .94rem;
+  line-height: 1.4;
+}
+
+.article-list-items li {
+  border-top: 1px solid #d5dae0;
+  padding: .65rem .75rem;
+}
+
+.article-list-items li:nth-child(odd) { background: rgb(255 255 255 / 65%); }
+.article-list-items h3 { margin: 0; font-size: 1rem; line-height: 1.35; }
+.article-list-items p { margin: .2rem 0; }
+.article-list-items summary { cursor: pointer; width: fit-content; }
+.article-list-items a, .article-list-archive a, .article-list-heading a { color: var(--brand); text-decoration: underline; }
+.article-list-note { font-size: .86rem; margin: .55rem 0; }

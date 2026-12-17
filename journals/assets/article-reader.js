@@ -217,3 +217,13 @@ if (!document.querySelector("[data-site-header]")) {
   siteScript.src = new URL("../../script.js", document.currentScript.src).href;
   document.head.append(siteScript);
 }
+
+{
+  const references = [...document.querySelectorAll("h2")].find(
+    heading => heading.textContent.trim() === "References"
+  );
+  if (references && !document.getElementById("references")) {
+    references.id = "references";
+    if (location.hash === "#references") references.scrollIntoView();
+  }
+}
