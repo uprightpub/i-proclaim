@@ -137,26 +137,44 @@ body:is(.theme-gdeb, .theme-apjee, .theme-ajhal, .theme-abcjar) .nav .identity i
 }
 
 .journal-policy-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: .5rem 1.2rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .75rem 1rem;
+  margin: 1rem 0 0;
   padding: 0;
   list-style: none;
 }
 
 .journal-policy-links a {
-  display: inline-block;
-  padding-block: .2rem;
+  display: grid;
+  place-items: center;
+  height: 100%;
+  min-height: 3.25rem;
+  padding: .6rem .85rem;
+  border: 1px solid rgba(var(--brand-rgb), .22);
+  border-radius: .75rem;
+  background: var(--paper);
   color: var(--brand);
   font-weight: 650;
-  text-underline-offset: .2em;
+  line-height: 1.35;
+  text-align: center;
+  text-decoration: none;
 }
+
 .journal-policy-links a:hover,
 .journal-policy-links a:focus-visible {
-  color: var(--ink);
+  border-color: var(--brand);
   background: rgba(var(--brand-rgb), .09);
-  text-decoration-thickness: 2px;
 }
+
+@media (max-width: 720px) {
+  .journal-policy-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 460px) {
+  .journal-policy-links { grid-template-columns: minmax(0, 1fr); }
+}
+
 #journal-policies {
   scroll-margin-block-start: 6rem;
 }
