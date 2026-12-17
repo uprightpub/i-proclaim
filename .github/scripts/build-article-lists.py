@@ -78,9 +78,9 @@ for slug, issns in ISSNS.items():
     if not recent or not cited:
         raise ValueError(f"No articles or Crossref matches for {slug}")
     result[slug] = {
-        "recent": recent[:8],
-        "cited": sorted(cited, key=lambda row: row["citations"], reverse=True)[:8],
-        "read": sorted(read, key=lambda row: row["downloads"], reverse=True)[:8],
+        "recent": recent[:7],
+        "cited": sorted(cited, key=lambda row: row["citations"], reverse=True)[:7],
+        "read": sorted(read, key=lambda row: row["downloads"], reverse=True)[:7],
     }
     print(slug, len(recent), len(cited), len(read))
 
