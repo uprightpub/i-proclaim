@@ -581,27 +581,27 @@
   "gdeb": {
     "recent": [
       {
-        "title": "Community Engagement in Tourism Management: A Holistic Perspective from Bangladesh",
-        "authors": "Kazi Ahmed Farhan; Muhammad Mohiuddin",
-        "url": "/journals/gdeb/2026/1/",
-        "doi": "10.18034/gdeb.v15i1.799",
-        "date": "2026",
-        "pdf": "https://i-proclaim.com/journals/gdeb/2026/1/article.pdf",
-        "abstract": "This study examines community engagement in tourism management in Bangladesh through a holistic lens, emphasizing participation in planning, decision-making and benefit sharing. It considers how community-based approaches can strengthen local empowerment, cultural preservation, environmental sustainability and inclusive tourism governance, while identifying practical constraints that limit meaningful participation.",
-        "references": true,
-        "downloads": 227,
-        "downloadThrough": "2026-12"
-      },
-      {
         "title": "Profitability Drivers at the Bank and Macroeconomic Levels: Evidence from Private Commercial Banks in Bangladesh",
         "authors": "Md. Jahidul Islam; Md. Moniruzzaman; A.H.M. Ziaul Haq; Hasan Md Mahmood Ul Haque; Bonna Sarker; Iqbal Md Mazharul Islam; S. M. Faridul Islam",
         "url": "/journals/gdeb/2026/2/",
         "doi": "10.18034/gdeb.v15i1.807",
-        "date": "2026",
+        "date": "2026-08-12",
         "pdf": "https://i-proclaim.com/journals/gdeb/2026/2/article.pdf",
         "abstract": "This study evaluates bank-specific and macroeconomic determinants of profitability among private commercial banks in Bangladesh. Using panel data and panel-corrected standard errors, it examines the influence of credit risk, non-performing loans, capital adequacy and broader economic conditions, offering evidence relevant to bank managers, regulators and financial-sector policy.",
         "references": true,
         "downloads": 90,
+        "downloadThrough": "2026-12"
+      },
+      {
+        "title": "Community Engagement in Tourism Management: A Holistic Perspective from Bangladesh",
+        "authors": "Kazi Ahmed Farhan; Muhammad Mohiuddin",
+        "url": "/journals/gdeb/2026/1/",
+        "doi": "10.18034/gdeb.v15i1.799",
+        "date": "2026-05-05",
+        "pdf": "https://i-proclaim.com/journals/gdeb/2026/1/article.pdf",
+        "abstract": "This study examines community engagement in tourism management in Bangladesh through a holistic lens, emphasizing participation in planning, decision-making and benefit sharing. It considers how community-based approaches can strengthen local empowerment, cultural preservation, environmental sustainability and inclusive tourism governance, while identifying practical constraints that limit meaningful participation.",
+        "references": true,
+        "downloads": 227,
         "downloadThrough": "2026-12"
       },
       {
