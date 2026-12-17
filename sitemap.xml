@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://i-proclaim.com/</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
@@ -22,4 +25,24 @@
   <url><loc>https://i-proclaim.com/legal.html</loc><lastmod>2026-09-05</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://i-proclaim.com/cookies.html</loc><lastmod>2026-09-05</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://i-proclaim.com/journals/reviewer-guidance.html</loc></url>
+{% for file in site.static_files %}
+  {% assign parts = file.path | split: '/' %}
+  {% if parts[1] == 'journals' %}
+    {% assign journal = parts[2] %}
+    {% if journal == 'abcjar' or journal == 'ajhal' or journal == 'apjee' or journal == 'gdeb' %}
+      {% assign depth = parts | size %}
+      {% if parts[3] == 'index.html' and depth == 4 %}
+  <url><loc>https://i-proclaim.com/journals/{{ journal }}/</loc></url>
+      {% elsif parts[3] == 'archives' and depth == 5 and file.extname == '.html' and parts[4] != 'index.html' %}
+  <url><loc>https://i-proclaim.com{{ file.path | xml_escape }}</loc></url>
+      {% elsif depth == 6 and parts[5] == 'index.html' %}
+        {% assign year = parts[3] | plus: 0 %}
+        {% assign number = parts[4] | plus: 0 %}
+        {% if year >= 1900 and number > 0 %}
+  <url><loc>https://i-proclaim.com/journals/{{ journal }}/{{ parts[3] }}/{{ parts[4] }}/</loc></url>
+        {% endif %}
+      {% endif %}
+    {% endif %}
+  {% endif %}
+{% endfor %}
 </urlset>
