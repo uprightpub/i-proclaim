@@ -18,6 +18,8 @@
   function link(label, href) {
     const node = element("a", label);
     node.href = href;
+    node.target = "_blank";
+    node.rel = "noopener";
     return node;
   }
 
