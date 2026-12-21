@@ -391,7 +391,7 @@
         "references": true,
         "downloads": 4904,
         "downloadThrough": "2026-12",
-        "citations": 24
+        "citations": 25
       },
       {
         "title": "Road Accident Analysis and Prediction using Machine Learning Algorithmic Approaches",
@@ -1067,5 +1067,5 @@
       }
     ]
   },
-  "updated": "2026-12-17"
+  "updated": "2026-12-21"
 }
