@@ -1,5 +1,6 @@
 """Create publication certificates from the journal's published article index."""
 import json
+import re
 from html import escape
 from pathlib import Path
 from urllib.parse import quote
@@ -25,10 +26,12 @@ MANIFEST = ROOT / "journals/assets/article-resources.json"
 
 
 def paragraph(pdf, text, font, size, top, max_height, color):
+    markup = re.sub(r"([\u0980-\u09ff]+(?: [\u0980-\u09ff]+)*)",
+                    r'<font name="CertificateBengali">\1</font>', escape(text))
     while size >= 10:
         style = ParagraphStyle("certificate", fontName=font, fontSize=size,
-                               leading=size * 1.24, textColor=color, alignment=TA_CENTER)
-        block = Paragraph(escape(text), style)
+                               leading=size * 1.24, textColor=color, alignment=TA_CENTER, shaping=True)
+        block = Paragraph(markup, style)
         _, height = block.wrap(660, max_height)
         if height <= max_height:
             block.drawOn(pdf, (landscape(A4)[0] - 660) / 2, top - height)
@@ -79,6 +82,8 @@ def make_certificate(article, destination):
 def main():
     pdfmetrics.registerFont(TTFont("CertificateSans", str(FONT_DIR / "DejaVuSans.ttf")))
     pdfmetrics.registerFont(TTFont("CertificateSerif", str(FONT_DIR / "DejaVuSerif.ttf")))
+    pdfmetrics.registerFont(TTFont("CertificateBengali",
+                                  "/usr/share/fonts/truetype/noto/NotoSerifBengali-Regular.ttf"))
     records = json.loads(MANIFEST.read_text(encoding="utf-8"))
     articles = json.loads((ROOT / "journal-search-data.json").read_text(encoding="utf-8"))
     count = 0
