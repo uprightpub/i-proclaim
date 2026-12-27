@@ -8,6 +8,7 @@ from datetime import datetime
 from html import escape, unescape
 from html.parser import HTMLParser
 from pathlib import Path
+from unicodedata import normalize
 
 import requests
 
@@ -248,7 +249,8 @@ def upload_pdf(session, endpoint, draft, pdf):
 
 def normalize_html(value):
     plain = " ".join(unescape(re.sub(r"<[^>]+>", " ", value)).split())
-    return plain.translate(str.maketrans("‘’“”", "\u0027\u0027\u0022\u0022"))
+    plain = plain.replace("â€™", "’")
+    return normalize("NFC", plain).replace("ﬁ", "fi").translate(str.maketrans("‘’“”", "\u0027\u0027\u0022\u0022"))
 
 
 def verify_record(session, record_id, metadata, pdf, *, repair_existing=False):
@@ -304,12 +306,22 @@ def verify_abstract(session, record_id, metadata, current, expected_abstract):
         description = saved.get("description", "")
         if expected_abstract not in normalize_html(description):
             abstract_html = metadata["description"].rsplit("<p>Published in ", 1)[0]
+            abstract_html = abstract_html.replace("â€™", "’").replace("ﬁ", "fi")
             api(session, "PUT", endpoint, json={"metadata": {**saved, "description": abstract_html + description}})
         result = api(session, "POST", endpoint + "/actions/publish")
         saved = result.get("metadata", {})
         if (not result.get("submitted") or saved.get("doi", "").lower() != metadata["doi"]
                 or expected_abstract not in normalize_html(saved.get("description", ""))):
-            raise RuntimeError(f"Abstract update not verified for Zenodo record {record_id}")
+            from difflib import SequenceMatcher
+
+            actual = normalize_html(saved.get("description") or "")
+            best = SequenceMatcher(None, expected_abstract, actual, autojunk=False)
+            delta = [
+                (kind, expected_abstract[a:b][:16], actual[c:d][:16])
+                for kind, a, b, c, d in best.get_opcodes()
+                if kind in {"replace", "delete"} or (kind == "insert" and a not in {0, len(expected_abstract)})
+            ][:6]
+            raise RuntimeError(f"Abstract update not verified for Zenodo record {record_id}; text differences: {delta!r}")
         print(f"Reverified journal Abstract on Zenodo record {record_id}", flush=True)
 
 
