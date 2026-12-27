@@ -49,30 +49,25 @@ jobs:
               return " ".join(unescape(re.sub(r"<[^>]*>", " ", html)).split())
           
           
-          def verify_record(session, record_id, metadata, pdf):
+          def record_checks(session, record_id, metadata, pdf):
               record = archive["api"](session, "GET", f"{API}/records/{record_id}")
               saved = record.get("metadata", {})
               if record.get("id") != record_id:
                   raise ValueError("Zenodo returned a different record ID")
-              if (record.get("doi") or saved.get("doi") or "").casefold() != metadata["doi"]:
-                  raise ValueError("Original DOI differs in Zenodo")
               abstract_html, separator, _ = metadata["description"].rpartition("<p>Published in ")
               expected = plain(abstract_html) if separator else ""
-              if not expected:
-                  raise ValueError("Journal Abstract is missing")
-              if expected not in plain(saved.get("description") or ""):
-                  raise ValueError("Zenodo description is missing the journal Abstract")
               with pdf.open("rb") as handle:
-                  checksum = "md5:" + file_digest(handle, lambda: md5(usedforsecurity=False)).hexdigest()
-              if saved.get("access_right") != "open":
-                  raise ValueError("Zenodo record is not publicly accessible")
-              if not any(
-                  file.get("key", "").lower().endswith(".pdf")
-                  and file.get("checksum", "").lower() == checksum
-                  and file.get("size") == pdf.stat().st_size
-                  for file in record.get("files", [])
-              ):
-                  raise ValueError("Zenodo PDF is missing or differs from the publisher PDF")
+                  checksum = file_digest(handle, lambda: md5(usedforsecurity=False)).hexdigest()
+              return {
+                  "doi": (record.get("doi") or saved.get("doi") or "").casefold() == metadata["doi"],
+                  "abstract": bool(expected) and expected in plain(saved.get("description") or ""),
+                  "pdf": saved.get("access_right") == "open" and any(
+                      file.get("key", "").lower().endswith(".pdf")
+                      and file.get("checksum", "").lower().removeprefix("md5:") == checksum
+                      and file.get("size") == pdf.stat().st_size
+                      for file in record.get("files", [])
+                  ),
+              }
           
           
           def verify_page(page, route, record_id, doi, abstract_html):
@@ -137,18 +132,37 @@ jobs:
                               continue
                           if type(record_id) is not int or record_id <= 0:
                               raise ValueError("Invalid Zenodo record ID")
-                          if live_id != record_id:
-                              raise ValueError("Live manifest differs from the repository mapping")
-                          verify_record(session, record_id, metadata, pdf)
-                          abstract, _, _ = metadata["description"].rpartition("<p>Published in ")
-                          verify_page(page, route, record_id, metadata["doi"], abstract)
-                          count["verified"] += 1
-                          print(f"Verified {journal} {route} {metadata['doi']} {record_id}", flush=True)
                       except Exception as exc:
                           exceptions.append([journal, route, entry.get("doi"), str(exc).splitlines()[0]])
+                          continue
+          
+                      checks = {}
+                      try:
+                          checks.update(record_checks(session, record_id, metadata, pdf))
+                      except Exception as exc:
+                          exceptions.append([journal, route, metadata["doi"], str(exc).splitlines()[0]])
+          
+                      try:
+                          if live_id != record_id:
+                              raise ValueError("Live manifest differs from the repository mapping")
+                          abstract, _, _ = metadata["description"].rpartition("<p>Published in ")
+                          verify_page(page, route, record_id, metadata["doi"], abstract)
+                          checks["link"] = True
+                      except Exception as exc:
+                          checks["link"] = False
+                          exceptions.append([journal, route, metadata["doi"], str(exc).splitlines()[0]])
+          
+                      for key, passed in checks.items():
+                          count[key] += passed
+                      failed = [key for key, passed in checks.items() if not passed]
+                      if failed:
+                          exceptions.append([journal, route, metadata["doi"], "Failed checks: " + ", ".join(failed)])
+                      if len(checks) == 4 and all(checks.values()):
+                          count["verified"] += 1
+                          print(f"Verified {journal} {route} {metadata['doi']} {record_id}", flush=True)
               for journal, count in counts.items():
                   print(journal, " ".join(f"{key}={count[key]}"
-                                         for key in ("indexed", "eligible", "mapped", "live", "verified", "missing")))
+                                         for key in ("indexed", "eligible", "mapped", "live", "doi", "abstract", "pdf", "link", "verified", "missing")))
               for journal, route, doi, reason in exceptions:
                   print(f"Exception {journal} {route} {doi or '(no DOI)'}: {reason}")
               return int(any(count["indexed"] != count["verified"] for count in counts.values()))
