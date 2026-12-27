@@ -12,6 +12,7 @@ from reportlab.lib.colors import HexColor
 from reportlab.lib.enums import TA_CENTER
 from reportlab.lib.pagesizes import A4, landscape
 from reportlab.lib.styles import ParagraphStyle
+from reportlab.lib.utils import ImageReader
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas
@@ -43,7 +44,7 @@ def paragraph(pdf, text, font, size, top, max_height, color):
     raise ValueError(f"Text exceeds available space: {text}")
 
 
-def make_certificate(article, destination):
+def make_certificate(article, destination, doi_icon):
     journal, accent = JOURNALS[article["journal"]]
     accent = HexColor(accent)
     ink = HexColor("#1c2836")
@@ -53,6 +54,7 @@ def make_certificate(article, destination):
     pdf = canvas.Canvas(str(destination), pagesize=(width, height), invariant=True)
     pdf.setTitle("Certificate of Publication | " + article["title"])
     pdf.setAuthor("i-Proclaim Research Academy")
+    pdf.setSubject("Certificate of publication. DOI logo: DOI Foundation (CC BY 4.0).")
     pdf.setFillColor(HexColor("#fcfaf5"))
     pdf.rect(0, 0, width, height, fill=1, stroke=0)
     pdf.setStrokeColor(accent)
@@ -73,8 +75,23 @@ def make_certificate(article, destination):
     doi = article.get("doi", "").strip()
     publication = f'Publication year {article["year"]}'
     if doi:
-        publication += "  ·  DOI " + doi
-    paragraph(pdf, publication, "CertificateSans", 12, 112, 26, accent)
+        label = publication + "  ·"
+        font, size, baseline = "CertificateSans", 12, 101
+        label_width = pdfmetrics.stringWidth(label, font, size)
+        doi_width = pdfmetrics.stringWidth(doi, font, size)
+        icon_size, gap = 17, 6
+        left = (width - label_width - doi_width - icon_size - 2 * gap) / 2
+        icon_x = left + label_width + gap
+        doi_x = icon_x + icon_size + gap
+        pdf.setFont(font, size)
+        pdf.setFillColor(accent)
+        pdf.drawString(left, baseline, label)
+        pdf.drawImage(doi_icon, icon_x, baseline - 4, icon_size, icon_size, mask="auto")
+        pdf.drawString(doi_x, baseline, doi)
+        pdf.linkURL("https://doi.org/" + quote(doi, safe="/"),
+                    (icon_x, baseline - 4, doi_x + doi_width, baseline + 13), relative=0)
+    else:
+        paragraph(pdf, publication, "CertificateSans", 12, 112, 26, accent)
     article_url = "https://i-proclaim.com/" + quote(article["url"], safe="/")
     _, _, year, serial = article["url"].strip("/").split("/")
     certificate_id = f'{article["journal"]}-{year}-{int(serial):03d}'
@@ -100,6 +117,7 @@ def main():
     pdfmetrics.registerFont(TTFont("CertificateSerif", str(FONT_DIR / "DejaVuSerif.ttf")))
     pdfmetrics.registerFont(TTFont("CertificateBengali",
                                   "/usr/share/fonts/truetype/noto/NotoSerifBengali-Regular.ttf"))
+    doi_icon = ImageReader(str(ROOT / "journals/assets/doi-icon.webp"))
     records = json.loads(MANIFEST.read_text(encoding="utf-8"))
     articles = json.loads((ROOT / "journal-search-data.json").read_text(encoding="utf-8"))
     count = 0
@@ -116,7 +134,7 @@ def main():
         certificate = f'journals/{journal.lower()}/certificates/{parts[2]}-{parts[3]}.pdf'
         destination = ROOT / certificate
         destination.parent.mkdir(parents=True, exist_ok=True)
-        make_certificate(article, destination)
+        make_certificate(article, destination, doi_icon)
         records.setdefault(path.rstrip("/") + "/", {})["certificate"] = certificate
         count += 1
     MANIFEST.write_text(json.dumps(records, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
