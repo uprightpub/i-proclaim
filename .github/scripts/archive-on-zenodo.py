@@ -93,6 +93,14 @@ def publication(entry):
         if f.read(5) != b"%PDF-":
             raise ValueError("File is not a PDF")
     published = field("publication_date") or field("date")
+    # Crossref's published-online dates for records whose issue pages give only the year.
+    online_dates = {
+        "10.18034/ajhal.v5i2.552": ("2018", "2021-06-06"),
+        "10.18034/gdeb.v13i2.789": ("2024", "2025-03-01"),
+    }
+    issue_year, online_date = online_dates.get(doi, (None, None))
+    if published == issue_year:
+        published = online_date
     published = datetime.strptime(published.replace("/", "-"), "%Y-%m-%d").date().isoformat()
     authors = meta.get("citation_author", [])
     if not authors or not field("title") or not field("journal_title"):
