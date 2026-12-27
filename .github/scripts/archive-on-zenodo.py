@@ -17,6 +17,14 @@ DEPOSITS = API + "/deposit/depositions"
 MANIFEST = Path("journals/assets/article-resources.json")
 JOURNALS = {"ABCJAR", "AJHAL", "APJEE", "GDEB"}
 LICENSES = {"by": "cc-by-4.0", "by-nc": "cc-by-nc-4.0"}
+AUDIT_RECORDS = {
+    "journals/abcjar/2018/10/": 4118126,
+    "journals/abcjar/2019/5/": 3699521,
+    "journals/ajhal/2014/5/": 25681831,
+    "journals/apjee/2014/10/": 25682580,
+    "journals/gdeb/2019/9/": 4541493,
+    "journals/gdeb/2025/1/": 20689152,
+}
 
 
 class ArticleMetadata(HTMLParser):
@@ -243,27 +251,47 @@ def normalize_html(value):
     return plain.translate(str.maketrans("‘’“”", "\u0027\u0027\u0022\u0022"))
 
 
-def verify_record(session, record_id, metadata, pdf):
+def verify_record(session, record_id, metadata, pdf, *, repair_existing=False):
     endpoint = f"{DEPOSITS}/{int(record_id)}"
     public_endpoint = f"{API}/records/{int(record_id)}"
     expected_abstract = normalize_html(metadata["description"].rsplit("<p>Published in ", 1)[0])
     record = api(session, "GET", public_endpoint)
     current = record.get("metadata", {})
-    if (record.get("doi") or current.get("doi", "")).lower() != metadata["doi"]:
+    if record.get("id") != record_id or (record.get("doi") or current.get("doi", "")).lower() != metadata["doi"]:
         raise RuntimeError(f"DOI mismatch for existing Zenodo record {record_id}")
     checksum = hashlib.md5(pdf.read_bytes(), usedforsecurity=False).hexdigest()
-    if not any(
+    matching_pdf = current.get("access_right") == "open" and any(
         f.get("key", "").lower().endswith(".pdf")
         and f.get("checksum", "").removeprefix("md5:").lower() == checksum
+        and f.get("size") == pdf.stat().st_size
         for f in record.get("files", [])
-    ):
+    )
+    abstract_error = None
+    if matching_pdf or repair_existing:
+        try:
+            verify_abstract(session, record_id, metadata, current, expected_abstract)
+        except (RuntimeError, requests.RequestException) as exc:
+            if matching_pdf:
+                raise
+            abstract_error = str(exc).splitlines()[0]
+
+    if not matching_pdf:
         names = ", ".join(f.get("key") or "(unnamed)" for f in record.get("files", []))
         try:
             deposit = api(session, "GET", endpoint)
-            access = "account can retrieve the deposition" if deposit else "no deposition returned"
+            access = f"deposition state {deposit.get('state')}, created {deposit.get('created')}"
+            if repair_existing:
+                print(f"PDF details {record_id}: publisher size {pdf.stat().st_size}; "
+                      f"Zenodo files {[(f.get('key'), f.get('size')) for f in record.get('files', [])]}", flush=True)
         except (RuntimeError, requests.RequestException) as exc:
             access = str(exc).split(":", 1)[0].splitlines()[0]
-        raise RuntimeError(f"No matching publisher PDF in Zenodo record {record_id}; files: {names or 'none'}; {access}")
+        abstract_status = f"; Abstract update: {abstract_error}" if abstract_error else ""
+        raise RuntimeError(f"No matching publisher PDF in Zenodo record {record_id}; "
+                           f"files: {names or 'none'}; {access}{abstract_status}")
+
+
+def verify_abstract(session, record_id, metadata, current, expected_abstract):
+    endpoint = f"{DEPOSITS}/{record_id}"
     if expected_abstract not in normalize_html(current.get("description", "")):
         deposit = api(session, "GET", endpoint)
         saved = deposit["metadata"]
@@ -282,6 +310,7 @@ def verify_record(session, record_id, metadata, pdf):
         if (not result.get("submitted") or saved.get("doi", "").lower() != metadata["doi"]
                 or expected_abstract not in normalize_html(saved.get("description", ""))):
             raise RuntimeError(f"Abstract update not verified for Zenodo record {record_id}")
+        print(f"Reverified journal Abstract on Zenodo record {record_id}", flush=True)
 
 
 def main():
@@ -311,18 +340,23 @@ def main():
                 skipped.append((route, str(exc)))
                 print(f"Skipped {route}: {exc}", flush=True)
                 continue
-            if resources.get(route, {}).get("zenodoRecord"):
+            mapped_id = resources.get(route, {}).get("zenodoRecord")
+            audit_id = AUDIT_RECORDS.get(route)
+            if mapped_id and not audit_id:
                 continue
             try:
-                record_id = preserve(session, metadata, pdf)
-                verify_record(session, record_id, metadata, pdf)
+                if audit_id and mapped_id not in (None, audit_id):
+                    raise RuntimeError(f"Unexpected Zenodo mapping {mapped_id}; audit identified {audit_id}")
+                record_id = audit_id or preserve(session, metadata, pdf)
+                verify_record(session, record_id, metadata, pdf, repair_existing=bool(audit_id))
             except (RuntimeError, requests.RequestException) as exc:
                 skipped.append((route, str(exc)))
                 print(f"Unverified {route} {metadata['doi']}: {exc}", flush=True)
                 continue
             print(f"Verified {entry['journal']} {route} {metadata['doi']} -> https://zenodo.org/records/{record_id}", flush=True)
-            resources.setdefault(route, {})["zenodoRecord"] = record_id
-            MANIFEST.write_text(json.dumps(resources, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+            if mapped_id != record_id:
+                resources.setdefault(route, {})["zenodoRecord"] = record_id
+                MANIFEST.write_text(json.dumps(resources, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
             processed += 1
             if limit and processed >= limit:
                 break
