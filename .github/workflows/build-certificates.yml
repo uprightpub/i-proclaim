@@ -1,0 +1,35 @@
+name: Build publication certificates
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/scripts/build-certificates.py'
+      - '.github/workflows/build-certificates.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publication-certificates
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install PDF tools
+        run: python3 -m pip install reportlab==4.4.5
+      - name: Generate certificates
+        run: python3 .github/scripts/build-certificates.py
+      - name: Commit certificates
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add journals/*/certificates journals/assets/article-resources.json
+          git diff --cached --quiet && exit 0
+          git commit -m 'Generate article publication certificates'
+          git pull --rebase
+          git push
