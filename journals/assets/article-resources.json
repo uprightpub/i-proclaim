@@ -652,7 +652,8 @@
     "zenodoRecord": 25681679
   },
   "journals/gdeb/2024/6/": {
-    "certificate": "journals/gdeb/certificates/2024-6.pdf"
+    "certificate": "journals/gdeb/certificates/2024-6.pdf",
+    "zenodoRecord": 25684492
   },
   "journals/gdeb/2025/1/": {
     "certificate": "journals/gdeb/certificates/2025-1.pdf",
@@ -907,7 +908,8 @@
     "zenodoRecord": 25682243
   },
   "journals/ajhal/2018/15/": {
-    "certificate": "journals/ajhal/certificates/2018-15.pdf"
+    "certificate": "journals/ajhal/certificates/2018-15.pdf",
+    "zenodoRecord": 25684601
   },
   "journals/ajhal/2018/16/": {
     "certificate": "journals/ajhal/certificates/2018-16.pdf",
@@ -1670,337 +1672,444 @@
     "zenodoRecord": 25684217
   },
   "journals/abcjar/2014/6/": {
-    "certificate": "journals/abcjar/certificates/2014-6.pdf"
+    "certificate": "journals/abcjar/certificates/2014-6.pdf",
+    "zenodoRecord": 25684224
   },
   "journals/abcjar/2014/7/": {
-    "certificate": "journals/abcjar/certificates/2014-7.pdf"
+    "certificate": "journals/abcjar/certificates/2014-7.pdf",
+    "zenodoRecord": 25684932
   },
   "journals/abcjar/2014/8/": {
-    "certificate": "journals/abcjar/certificates/2014-8.pdf"
+    "certificate": "journals/abcjar/certificates/2014-8.pdf",
+    "zenodoRecord": 25684937
   },
   "journals/abcjar/2014/9/": {
-    "certificate": "journals/abcjar/certificates/2014-9.pdf"
+    "certificate": "journals/abcjar/certificates/2014-9.pdf",
+    "zenodoRecord": 25684941
   },
   "journals/abcjar/2014/10/": {
-    "certificate": "journals/abcjar/certificates/2014-10.pdf"
+    "certificate": "journals/abcjar/certificates/2014-10.pdf",
+    "zenodoRecord": 25684989
   },
   "journals/abcjar/2014/11/": {
-    "certificate": "journals/abcjar/certificates/2014-11.pdf"
+    "certificate": "journals/abcjar/certificates/2014-11.pdf",
+    "zenodoRecord": 25685003
   },
   "journals/abcjar/2014/12/": {
-    "certificate": "journals/abcjar/certificates/2014-12.pdf"
+    "certificate": "journals/abcjar/certificates/2014-12.pdf",
+    "zenodoRecord": 25685006
   },
   "journals/abcjar/2014/13/": {
-    "certificate": "journals/abcjar/certificates/2014-13.pdf"
+    "certificate": "journals/abcjar/certificates/2014-13.pdf",
+    "zenodoRecord": 25685037
   },
   "journals/abcjar/2014/14/": {
-    "certificate": "journals/abcjar/certificates/2014-14.pdf"
+    "certificate": "journals/abcjar/certificates/2014-14.pdf",
+    "zenodoRecord": 25685055
   },
   "journals/abcjar/2014/15/": {
-    "certificate": "journals/abcjar/certificates/2014-15.pdf"
+    "certificate": "journals/abcjar/certificates/2014-15.pdf",
+    "zenodoRecord": 25685066
   },
   "journals/abcjar/2015/1/": {
-    "certificate": "journals/abcjar/certificates/2015-1.pdf"
+    "certificate": "journals/abcjar/certificates/2015-1.pdf",
+    "zenodoRecord": 25685070
   },
   "journals/abcjar/2015/2/": {
-    "certificate": "journals/abcjar/certificates/2015-2.pdf"
+    "certificate": "journals/abcjar/certificates/2015-2.pdf",
+    "zenodoRecord": 25685079
   },
   "journals/abcjar/2015/3/": {
-    "certificate": "journals/abcjar/certificates/2015-3.pdf"
+    "certificate": "journals/abcjar/certificates/2015-3.pdf",
+    "zenodoRecord": 25685139
   },
   "journals/abcjar/2015/4/": {
-    "certificate": "journals/abcjar/certificates/2015-4.pdf"
+    "certificate": "journals/abcjar/certificates/2015-4.pdf",
+    "zenodoRecord": 25685164
   },
   "journals/abcjar/2015/5/": {
-    "certificate": "journals/abcjar/certificates/2015-5.pdf"
+    "certificate": "journals/abcjar/certificates/2015-5.pdf",
+    "zenodoRecord": 25685170
   },
   "journals/abcjar/2015/6/": {
-    "certificate": "journals/abcjar/certificates/2015-6.pdf"
+    "certificate": "journals/abcjar/certificates/2015-6.pdf",
+    "zenodoRecord": 25685187
   },
   "journals/abcjar/2015/7/": {
-    "certificate": "journals/abcjar/certificates/2015-7.pdf"
+    "certificate": "journals/abcjar/certificates/2015-7.pdf",
+    "zenodoRecord": 25685233
   },
   "journals/abcjar/2015/8/": {
-    "certificate": "journals/abcjar/certificates/2015-8.pdf"
+    "certificate": "journals/abcjar/certificates/2015-8.pdf",
+    "zenodoRecord": 25685270
   },
   "journals/abcjar/2015/9/": {
-    "certificate": "journals/abcjar/certificates/2015-9.pdf"
+    "certificate": "journals/abcjar/certificates/2015-9.pdf",
+    "zenodoRecord": 25685281
   },
   "journals/abcjar/2015/10/": {
-    "certificate": "journals/abcjar/certificates/2015-10.pdf"
+    "certificate": "journals/abcjar/certificates/2015-10.pdf",
+    "zenodoRecord": 25685290
   },
   "journals/abcjar/2015/11/": {
-    "certificate": "journals/abcjar/certificates/2015-11.pdf"
+    "certificate": "journals/abcjar/certificates/2015-11.pdf",
+    "zenodoRecord": 25685344
   },
   "journals/abcjar/2015/12/": {
-    "certificate": "journals/abcjar/certificates/2015-12.pdf"
+    "certificate": "journals/abcjar/certificates/2015-12.pdf",
+    "zenodoRecord": 25685399
   },
   "journals/abcjar/2015/13/": {
-    "certificate": "journals/abcjar/certificates/2015-13.pdf"
+    "certificate": "journals/abcjar/certificates/2015-13.pdf",
+    "zenodoRecord": 25685446
   },
   "journals/abcjar/2015/14/": {
-    "certificate": "journals/abcjar/certificates/2015-14.pdf"
+    "certificate": "journals/abcjar/certificates/2015-14.pdf",
+    "zenodoRecord": 25685488
   },
   "journals/abcjar/2016/1/": {
-    "certificate": "journals/abcjar/certificates/2016-1.pdf"
+    "certificate": "journals/abcjar/certificates/2016-1.pdf",
+    "zenodoRecord": 25685507
   },
   "journals/abcjar/2016/2/": {
-    "certificate": "journals/abcjar/certificates/2016-2.pdf"
+    "certificate": "journals/abcjar/certificates/2016-2.pdf",
+    "zenodoRecord": 25685551
   },
   "journals/abcjar/2016/3/": {
-    "certificate": "journals/abcjar/certificates/2016-3.pdf"
+    "certificate": "journals/abcjar/certificates/2016-3.pdf",
+    "zenodoRecord": 25685579
   },
   "journals/abcjar/2016/4/": {
-    "certificate": "journals/abcjar/certificates/2016-4.pdf"
+    "certificate": "journals/abcjar/certificates/2016-4.pdf",
+    "zenodoRecord": 25685610
   },
   "journals/abcjar/2016/5/": {
-    "certificate": "journals/abcjar/certificates/2016-5.pdf"
+    "certificate": "journals/abcjar/certificates/2016-5.pdf",
+    "zenodoRecord": 25685667
   },
   "journals/abcjar/2016/6/": {
-    "certificate": "journals/abcjar/certificates/2016-6.pdf"
+    "certificate": "journals/abcjar/certificates/2016-6.pdf",
+    "zenodoRecord": 25685698
   },
   "journals/abcjar/2016/7/": {
-    "certificate": "journals/abcjar/certificates/2016-7.pdf"
+    "certificate": "journals/abcjar/certificates/2016-7.pdf",
+    "zenodoRecord": 25685775
   },
   "journals/abcjar/2016/8/": {
-    "certificate": "journals/abcjar/certificates/2016-8.pdf"
+    "certificate": "journals/abcjar/certificates/2016-8.pdf",
+    "zenodoRecord": 25685798
   },
   "journals/abcjar/2016/9/": {
-    "certificate": "journals/abcjar/certificates/2016-9.pdf"
+    "certificate": "journals/abcjar/certificates/2016-9.pdf",
+    "zenodoRecord": 25685824
   },
   "journals/abcjar/2016/10/": {
-    "certificate": "journals/abcjar/certificates/2016-10.pdf"
+    "certificate": "journals/abcjar/certificates/2016-10.pdf",
+    "zenodoRecord": 25685858
   },
   "journals/abcjar/2016/11/": {
-    "certificate": "journals/abcjar/certificates/2016-11.pdf"
+    "certificate": "journals/abcjar/certificates/2016-11.pdf",
+    "zenodoRecord": 25685864
   },
   "journals/abcjar/2016/12/": {
-    "certificate": "journals/abcjar/certificates/2016-12.pdf"
+    "certificate": "journals/abcjar/certificates/2016-12.pdf",
+    "zenodoRecord": 25685872
   },
   "journals/abcjar/2016/13/": {
-    "certificate": "journals/abcjar/certificates/2016-13.pdf"
+    "certificate": "journals/abcjar/certificates/2016-13.pdf",
+    "zenodoRecord": 25685885
   },
   "journals/abcjar/2017/1/": {
-    "certificate": "journals/abcjar/certificates/2017-1.pdf"
+    "certificate": "journals/abcjar/certificates/2017-1.pdf",
+    "zenodoRecord": 25685917
   },
   "journals/abcjar/2017/2/": {
-    "certificate": "journals/abcjar/certificates/2017-2.pdf"
+    "certificate": "journals/abcjar/certificates/2017-2.pdf",
+    "zenodoRecord": 25685929
   },
   "journals/abcjar/2017/3/": {
-    "certificate": "journals/abcjar/certificates/2017-3.pdf"
+    "certificate": "journals/abcjar/certificates/2017-3.pdf",
+    "zenodoRecord": 25685951
   },
   "journals/abcjar/2017/4/": {
-    "certificate": "journals/abcjar/certificates/2017-4.pdf"
+    "certificate": "journals/abcjar/certificates/2017-4.pdf",
+    "zenodoRecord": 25686000
   },
   "journals/abcjar/2017/5/": {
-    "certificate": "journals/abcjar/certificates/2017-5.pdf"
+    "certificate": "journals/abcjar/certificates/2017-5.pdf",
+    "zenodoRecord": 25686038
   },
   "journals/abcjar/2017/6/": {
-    "certificate": "journals/abcjar/certificates/2017-6.pdf"
+    "certificate": "journals/abcjar/certificates/2017-6.pdf",
+    "zenodoRecord": 25686105
   },
   "journals/abcjar/2017/7/": {
-    "certificate": "journals/abcjar/certificates/2017-7.pdf"
+    "certificate": "journals/abcjar/certificates/2017-7.pdf",
+    "zenodoRecord": 25686123
   },
   "journals/abcjar/2017/8/": {
-    "certificate": "journals/abcjar/certificates/2017-8.pdf"
+    "certificate": "journals/abcjar/certificates/2017-8.pdf",
+    "zenodoRecord": 25686145
   },
   "journals/abcjar/2017/9/": {
-    "certificate": "journals/abcjar/certificates/2017-9.pdf"
+    "certificate": "journals/abcjar/certificates/2017-9.pdf",
+    "zenodoRecord": 25686199
   },
   "journals/abcjar/2017/10/": {
     "certificate": "journals/abcjar/certificates/2017-10.pdf"
   },
   "journals/abcjar/2017/11/": {
-    "certificate": "journals/abcjar/certificates/2017-11.pdf"
+    "certificate": "journals/abcjar/certificates/2017-11.pdf",
+    "zenodoRecord": 25686427
   },
   "journals/abcjar/2017/12/": {
-    "certificate": "journals/abcjar/certificates/2017-12.pdf"
+    "certificate": "journals/abcjar/certificates/2017-12.pdf",
+    "zenodoRecord": 25686439
   },
   "journals/abcjar/2018/1/": {
-    "certificate": "journals/abcjar/certificates/2018-1.pdf"
+    "certificate": "journals/abcjar/certificates/2018-1.pdf",
+    "zenodoRecord": 25686478
   },
   "journals/abcjar/2018/2/": {
-    "certificate": "journals/abcjar/certificates/2018-2.pdf"
+    "certificate": "journals/abcjar/certificates/2018-2.pdf",
+    "zenodoRecord": 25686491
   },
   "journals/abcjar/2018/3/": {
-    "certificate": "journals/abcjar/certificates/2018-3.pdf"
+    "certificate": "journals/abcjar/certificates/2018-3.pdf",
+    "zenodoRecord": 25686505
   },
   "journals/abcjar/2018/4/": {
-    "certificate": "journals/abcjar/certificates/2018-4.pdf"
+    "certificate": "journals/abcjar/certificates/2018-4.pdf",
+    "zenodoRecord": 25686521
   },
   "journals/abcjar/2018/5/": {
-    "certificate": "journals/abcjar/certificates/2018-5.pdf"
+    "certificate": "journals/abcjar/certificates/2018-5.pdf",
+    "zenodoRecord": 25686541
   },
   "journals/abcjar/2018/6/": {
-    "certificate": "journals/abcjar/certificates/2018-6.pdf"
+    "certificate": "journals/abcjar/certificates/2018-6.pdf",
+    "zenodoRecord": 25686563
   },
   "journals/abcjar/2018/7/": {
-    "certificate": "journals/abcjar/certificates/2018-7.pdf"
+    "certificate": "journals/abcjar/certificates/2018-7.pdf",
+    "zenodoRecord": 25686593
   },
   "journals/abcjar/2018/8/": {
-    "certificate": "journals/abcjar/certificates/2018-8.pdf"
+    "certificate": "journals/abcjar/certificates/2018-8.pdf",
+    "zenodoRecord": 25686618
   },
   "journals/abcjar/2018/9/": {
-    "certificate": "journals/abcjar/certificates/2018-9.pdf"
+    "certificate": "journals/abcjar/certificates/2018-9.pdf",
+    "zenodoRecord": 25686631
   },
   "journals/abcjar/2018/10/": {
     "certificate": "journals/abcjar/certificates/2018-10.pdf"
   },
   "journals/abcjar/2018/11/": {
-    "certificate": "journals/abcjar/certificates/2018-11.pdf"
+    "certificate": "journals/abcjar/certificates/2018-11.pdf",
+    "zenodoRecord": 25686644
   },
   "journals/abcjar/2018/12/": {
-    "certificate": "journals/abcjar/certificates/2018-12.pdf"
+    "certificate": "journals/abcjar/certificates/2018-12.pdf",
+    "zenodoRecord": 25686654
   },
   "journals/abcjar/2018/13/": {
-    "certificate": "journals/abcjar/certificates/2018-13.pdf"
+    "certificate": "journals/abcjar/certificates/2018-13.pdf",
+    "zenodoRecord": 25686667
   },
   "journals/abcjar/2018/14/": {
-    "certificate": "journals/abcjar/certificates/2018-14.pdf"
+    "certificate": "journals/abcjar/certificates/2018-14.pdf",
+    "zenodoRecord": 25686705
   },
   "journals/abcjar/2018/15/": {
-    "certificate": "journals/abcjar/certificates/2018-15.pdf"
+    "certificate": "journals/abcjar/certificates/2018-15.pdf",
+    "zenodoRecord": 25686776
   },
   "journals/abcjar/2019/1/": {
     "certificate": "journals/abcjar/certificates/2019-1.pdf"
   },
   "journals/abcjar/2019/2/": {
-    "certificate": "journals/abcjar/certificates/2019-2.pdf"
+    "certificate": "journals/abcjar/certificates/2019-2.pdf",
+    "zenodoRecord": 25686835
   },
   "journals/abcjar/2019/3/": {
-    "certificate": "journals/abcjar/certificates/2019-3.pdf"
+    "certificate": "journals/abcjar/certificates/2019-3.pdf",
+    "zenodoRecord": 25686886
   },
   "journals/abcjar/2019/4/": {
-    "certificate": "journals/abcjar/certificates/2019-4.pdf"
+    "certificate": "journals/abcjar/certificates/2019-4.pdf",
+    "zenodoRecord": 25686932
   },
   "journals/abcjar/2019/5/": {
     "certificate": "journals/abcjar/certificates/2019-5.pdf"
   },
   "journals/abcjar/2019/6/": {
-    "certificate": "journals/abcjar/certificates/2019-6.pdf"
+    "certificate": "journals/abcjar/certificates/2019-6.pdf",
+    "zenodoRecord": 25686968
   },
   "journals/abcjar/2019/7/": {
-    "certificate": "journals/abcjar/certificates/2019-7.pdf"
+    "certificate": "journals/abcjar/certificates/2019-7.pdf",
+    "zenodoRecord": 25687018
   },
   "journals/abcjar/2019/8/": {
-    "certificate": "journals/abcjar/certificates/2019-8.pdf"
+    "certificate": "journals/abcjar/certificates/2019-8.pdf",
+    "zenodoRecord": 25687075
   },
   "journals/abcjar/2019/9/": {
-    "certificate": "journals/abcjar/certificates/2019-9.pdf"
+    "certificate": "journals/abcjar/certificates/2019-9.pdf",
+    "zenodoRecord": 25687234
   },
   "journals/abcjar/2019/10/": {
-    "certificate": "journals/abcjar/certificates/2019-10.pdf"
+    "certificate": "journals/abcjar/certificates/2019-10.pdf",
+    "zenodoRecord": 25687262
   },
   "journals/abcjar/2019/11/": {
-    "certificate": "journals/abcjar/certificates/2019-11.pdf"
+    "certificate": "journals/abcjar/certificates/2019-11.pdf",
+    "zenodoRecord": 25687294
   },
   "journals/abcjar/2019/12/": {
-    "certificate": "journals/abcjar/certificates/2019-12.pdf"
+    "certificate": "journals/abcjar/certificates/2019-12.pdf",
+    "zenodoRecord": 25687344
   },
   "journals/abcjar/2019/13/": {
-    "certificate": "journals/abcjar/certificates/2019-13.pdf"
+    "certificate": "journals/abcjar/certificates/2019-13.pdf",
+    "zenodoRecord": 25687347
   },
   "journals/abcjar/2020/1/": {
-    "certificate": "journals/abcjar/certificates/2020-1.pdf"
+    "certificate": "journals/abcjar/certificates/2020-1.pdf",
+    "zenodoRecord": 25687371
   },
   "journals/abcjar/2020/2/": {
-    "certificate": "journals/abcjar/certificates/2020-2.pdf"
+    "certificate": "journals/abcjar/certificates/2020-2.pdf",
+    "zenodoRecord": 25687430
   },
   "journals/abcjar/2020/3/": {
-    "certificate": "journals/abcjar/certificates/2020-3.pdf"
+    "certificate": "journals/abcjar/certificates/2020-3.pdf",
+    "zenodoRecord": 25687495
   },
   "journals/abcjar/2020/4/": {
-    "certificate": "journals/abcjar/certificates/2020-4.pdf"
+    "certificate": "journals/abcjar/certificates/2020-4.pdf",
+    "zenodoRecord": 25687517
   },
   "journals/abcjar/2020/5/": {
-    "certificate": "journals/abcjar/certificates/2020-5.pdf"
+    "certificate": "journals/abcjar/certificates/2020-5.pdf",
+    "zenodoRecord": 25687540
   },
   "journals/abcjar/2020/6/": {
-    "certificate": "journals/abcjar/certificates/2020-6.pdf"
+    "certificate": "journals/abcjar/certificates/2020-6.pdf",
+    "zenodoRecord": 25687562
   },
   "journals/abcjar/2020/7/": {
-    "certificate": "journals/abcjar/certificates/2020-7.pdf"
+    "certificate": "journals/abcjar/certificates/2020-7.pdf",
+    "zenodoRecord": 25687605
   },
   "journals/abcjar/2020/8/": {
-    "certificate": "journals/abcjar/certificates/2020-8.pdf"
+    "certificate": "journals/abcjar/certificates/2020-8.pdf",
+    "zenodoRecord": 25687617
   },
   "journals/abcjar/2020/9/": {
-    "certificate": "journals/abcjar/certificates/2020-9.pdf"
+    "certificate": "journals/abcjar/certificates/2020-9.pdf",
+    "zenodoRecord": 25687660
   },
   "journals/abcjar/2020/10/": {
-    "certificate": "journals/abcjar/certificates/2020-10.pdf"
+    "certificate": "journals/abcjar/certificates/2020-10.pdf",
+    "zenodoRecord": 25687715
   },
   "journals/abcjar/2020/11/": {
-    "certificate": "journals/abcjar/certificates/2020-11.pdf"
+    "certificate": "journals/abcjar/certificates/2020-11.pdf",
+    "zenodoRecord": 25687749
   },
   "journals/abcjar/2020/12/": {
-    "certificate": "journals/abcjar/certificates/2020-12.pdf"
+    "certificate": "journals/abcjar/certificates/2020-12.pdf",
+    "zenodoRecord": 25687792
   },
   "journals/abcjar/2020/13/": {
-    "certificate": "journals/abcjar/certificates/2020-13.pdf"
+    "certificate": "journals/abcjar/certificates/2020-13.pdf",
+    "zenodoRecord": 25687843
   },
   "journals/abcjar/2020/14/": {
-    "certificate": "journals/abcjar/certificates/2020-14.pdf"
+    "certificate": "journals/abcjar/certificates/2020-14.pdf",
+    "zenodoRecord": 25687849
   },
   "journals/abcjar/2021/1/": {
-    "certificate": "journals/abcjar/certificates/2021-1.pdf"
+    "certificate": "journals/abcjar/certificates/2021-1.pdf",
+    "zenodoRecord": 25687907
   },
   "journals/abcjar/2021/2/": {
-    "certificate": "journals/abcjar/certificates/2021-2.pdf"
+    "certificate": "journals/abcjar/certificates/2021-2.pdf",
+    "zenodoRecord": 25687934
   },
   "journals/abcjar/2021/3/": {
-    "certificate": "journals/abcjar/certificates/2021-3.pdf"
+    "certificate": "journals/abcjar/certificates/2021-3.pdf",
+    "zenodoRecord": 25687981
   },
   "journals/abcjar/2021/4/": {
-    "certificate": "journals/abcjar/certificates/2021-4.pdf"
+    "certificate": "journals/abcjar/certificates/2021-4.pdf",
+    "zenodoRecord": 25688032
   },
   "journals/abcjar/2021/5/": {
-    "certificate": "journals/abcjar/certificates/2021-5.pdf"
+    "certificate": "journals/abcjar/certificates/2021-5.pdf",
+    "zenodoRecord": 25688057
   },
   "journals/abcjar/2021/6/": {
-    "certificate": "journals/abcjar/certificates/2021-6.pdf"
+    "certificate": "journals/abcjar/certificates/2021-6.pdf",
+    "zenodoRecord": 25688067
   },
   "journals/abcjar/2021/7/": {
-    "certificate": "journals/abcjar/certificates/2021-7.pdf"
+    "certificate": "journals/abcjar/certificates/2021-7.pdf",
+    "zenodoRecord": 25688075
   },
   "journals/abcjar/2021/8/": {
-    "certificate": "journals/abcjar/certificates/2021-8.pdf"
+    "certificate": "journals/abcjar/certificates/2021-8.pdf",
+    "zenodoRecord": 25688077
   },
   "journals/abcjar/2021/9/": {
-    "certificate": "journals/abcjar/certificates/2021-9.pdf"
+    "certificate": "journals/abcjar/certificates/2021-9.pdf",
+    "zenodoRecord": 25688091
   },
   "journals/abcjar/2021/10/": {
-    "certificate": "journals/abcjar/certificates/2021-10.pdf"
+    "certificate": "journals/abcjar/certificates/2021-10.pdf",
+    "zenodoRecord": 25688098
   },
   "journals/abcjar/2021/11/": {
-    "certificate": "journals/abcjar/certificates/2021-11.pdf"
+    "certificate": "journals/abcjar/certificates/2021-11.pdf",
+    "zenodoRecord": 25688116
   },
   "journals/abcjar/2021/12/": {
-    "certificate": "journals/abcjar/certificates/2021-12.pdf"
+    "certificate": "journals/abcjar/certificates/2021-12.pdf",
+    "zenodoRecord": 25688123
   },
   "journals/abcjar/2021/13/": {
-    "certificate": "journals/abcjar/certificates/2021-13.pdf"
+    "certificate": "journals/abcjar/certificates/2021-13.pdf",
+    "zenodoRecord": 25688147
   },
   "journals/abcjar/2021/14/": {
-    "certificate": "journals/abcjar/certificates/2021-14.pdf"
+    "certificate": "journals/abcjar/certificates/2021-14.pdf",
+    "zenodoRecord": 25688165
   },
   "journals/abcjar/2022/1/": {
-    "certificate": "journals/abcjar/certificates/2022-1.pdf"
+    "certificate": "journals/abcjar/certificates/2022-1.pdf",
+    "zenodoRecord": 25688204
   },
   "journals/abcjar/2022/2/": {
-    "certificate": "journals/abcjar/certificates/2022-2.pdf"
+    "certificate": "journals/abcjar/certificates/2022-2.pdf",
+    "zenodoRecord": 25688238
   },
   "journals/abcjar/2022/3/": {
-    "certificate": "journals/abcjar/certificates/2022-3.pdf"
+    "certificate": "journals/abcjar/certificates/2022-3.pdf",
+    "zenodoRecord": 25688311
   },
   "journals/abcjar/2022/4/": {
-    "certificate": "journals/abcjar/certificates/2022-4.pdf"
+    "certificate": "journals/abcjar/certificates/2022-4.pdf",
+    "zenodoRecord": 25688318
   },
   "journals/abcjar/2022/5/": {
-    "certificate": "journals/abcjar/certificates/2022-5.pdf"
+    "certificate": "journals/abcjar/certificates/2022-5.pdf",
+    "zenodoRecord": 25688368
   },
   "journals/abcjar/2022/6/": {
-    "certificate": "journals/abcjar/certificates/2022-6.pdf"
+    "certificate": "journals/abcjar/certificates/2022-6.pdf",
+    "zenodoRecord": 25688419
   },
   "journals/abcjar/2022/7/": {
     "certificate": "journals/abcjar/certificates/2022-7.pdf"
