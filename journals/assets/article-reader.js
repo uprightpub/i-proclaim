@@ -258,7 +258,9 @@ if (pdfButton && articleTitle) {
         /^journals\/(abcjar|ajhal|apjee|gdeb)\/certificates\/[A-Za-z0-9_-]+\.pdf$/.test(record.certificate)) {
       const certificate = document.createElement("a");
       certificate.className = "reader-pdf reader-certificate";
-      certificate.href = new URL(record.certificate, siteRoot).href;
+      const certificateUrl = new URL(record.certificate, siteRoot);
+      certificateUrl.searchParams.set("v", "doi-icon");
+      certificate.href = certificateUrl.href;
       certificate.download = "";
       certificate.textContent = "Download Certificate";
       pdfButton.after(" ", certificate);
