@@ -1,5 +1,9 @@
 name: Preserve journal articles on Zenodo
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/preserve-journals.yml'
   workflow_dispatch:
     inputs:
       limit:
@@ -24,7 +28,7 @@ jobs:
       - name: Preserve licensed PDFs and verify original DOIs
         env:
           ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
-          ZENODO_LIMIT: ${{ inputs.limit || '0' }}
+          ZENODO_LIMIT: ${{ inputs.limit || '1' }}
         run: python3 .github/scripts/archive-on-zenodo.py
       - name: Save verified records
         if: always()
