@@ -138,6 +138,15 @@ def preserve(session, metadata, pdf):
 
     drafts = api(session, "GET", DEPOSITS, params=query)
     matched = [d for d in drafts if d.get("metadata", {}).get("doi", "").lower() == doi]
+    if not matched:
+        title = metadata["title"].replace("\\", "\\\\").replace('"', '\\"')
+        drafts = api(session, "GET", DEPOSITS, params={"q": f'title:"{title}"', "status": "draft", "size": 100})
+        for candidate in drafts:
+            saved = candidate.get("metadata", {})
+            if (saved.get("doi") or "").lower() == doi:
+                matched.append(candidate)
+            elif saved.get("title") == metadata["title"] and not saved.get("doi"):
+                raise RuntimeError(f"Zenodo draft {candidate['id']} has the same title but no original DOI")
     if len(matched) > 1:
         raise RuntimeError(f"Multiple account depositions for {doi}")
     if matched and matched[0].get("submitted"):
@@ -146,20 +155,67 @@ def preserve(session, metadata, pdf):
         raise RuntimeError(f"Published account record for {doi} has no PDF")
     draft = matched[0] if matched else api(session, "POST", DEPOSITS, json={"metadata": metadata})
     endpoint = f'{DEPOSITS}/{draft["id"]}'
-    draft = api(session, "PUT", endpoint, json={"metadata": metadata})
+    try:
+        draft = api(session, "PUT", endpoint, json={"metadata": metadata})
+    except (RuntimeError, requests.RequestException) as exc:
+        raise RuntimeError(f"Could not save metadata for Zenodo draft {draft['id']}: {exc}") from exc
     if draft.get("metadata", {}).get("doi", "").lower() != doi:
         raise RuntimeError(f"Zenodo did not accept original DOI for draft {draft['id']}")
+    if draft.get("submitted") or draft.get("state") != "inprogress":
+        raise RuntimeError(f"Zenodo draft {draft['id']} is not open for file upload")
     if any(f.get("filename") != "article.pdf" for f in draft.get("files", [])):
         raise RuntimeError(f"Draft {draft['id']} contains unrelated files")
-    with pdf.open("rb") as file:
-        api(session, "PUT", draft["links"]["bucket"] + "/article.pdf",
-            data=file, headers={"Content-Type": "application/octet-stream"})
+    upload_pdf(session, endpoint, draft, pdf)
     result = api(session, "POST", endpoint + "/actions/publish")
     returned_doi = result.get("doi") or result.get("metadata", {}).get("doi", "")
     if returned_doi.lower() != doi or not result.get("submitted"):
         raise RuntimeError(f"Publication not verified for draft {draft['id']}")
     return result["id"]
 
+
+def upload_pdf(session, endpoint, draft, pdf):
+    with pdf.open("rb") as file:
+        checksum = hashlib.file_digest(file, lambda: hashlib.md5(usedforsecurity=False)).hexdigest()
+    size = pdf.stat().st_size
+
+    def matching_file(files):
+        return any(
+            f.get("filename") == "article.pdf"
+            and f.get("checksum", "").lower().removeprefix("md5:") == checksum
+            and f.get("filesize") == size
+            for f in files
+        )
+
+    if matching_file(draft.get("files", [])):
+        return
+    try:
+        with pdf.open("rb") as file:
+            api(session, "PUT", draft["links"]["bucket"] + "/article.pdf",
+                data=file, headers={"Content-Type": "application/octet-stream"})
+    except RuntimeError as exc:
+        if not str(exc).startswith("Zenodo PUT returned HTTP 404:"):
+            raise RuntimeError(f"Could not upload PDF for Zenodo draft {draft['id']}: {exc}") from exc
+        # Confirm the same editable draft and avoid a second upload if Zenodo
+        # stored the first request despite the bucket response.
+        try:
+            current = api(session, "GET", endpoint)
+            if (current.get("submitted") or current.get("state") != "inprogress"
+                    or current.get("metadata", {}).get("doi") != draft["metadata"]["doi"]):
+                raise RuntimeError("The draft's state or DOI changed")
+            files = api(session, "GET", endpoint + "/files")
+            if matching_file(files):
+                return
+            if files:
+                raise RuntimeError("The draft already contains a different file")
+            print(f"Retrying file upload on existing Zenodo draft {draft['id']}", flush=True)
+            with pdf.open("rb") as file:
+                api(session, "POST", endpoint + "/files", data={"name": "article.pdf"},
+                    files={"file": ("article.pdf", file, "application/pdf")})
+        except (RuntimeError, requests.RequestException) as fallback:
+            raise RuntimeError(f"Could not recover file upload for Zenodo draft {draft['id']}: {fallback}") from fallback
+
+    if not matching_file(api(session, "GET", endpoint + "/files")):
+        raise RuntimeError(f"Uploaded PDF checksum or size differs for Zenodo draft {draft['id']}")
 
 def normalize_html(value):
     plain = " ".join(unescape(re.sub(r"<[^>]+>", " ", value)).split())
@@ -180,7 +236,13 @@ def verify_record(session, record_id, metadata, pdf):
         and f.get("checksum", "").removeprefix("md5:").lower() == checksum
         for f in record.get("files", [])
     ):
-        raise RuntimeError(f"No matching publisher PDF in Zenodo record {record_id}")
+        names = ", ".join(f.get("key") or "(unnamed)" for f in record.get("files", []))
+        try:
+            deposit = api(session, "GET", endpoint)
+            access = "account can retrieve the deposition" if deposit else "no deposition returned"
+        except (RuntimeError, requests.RequestException) as exc:
+            access = str(exc).split(":", 1)[0].splitlines()[0]
+        raise RuntimeError(f"No matching publisher PDF in Zenodo record {record_id}; files: {names or 'none'}; {access}")
     if expected_abstract not in normalize_html(current.get("description", "")):
         deposit = api(session, "GET", endpoint)
         saved = deposit["metadata"]
@@ -244,6 +306,8 @@ def main():
             if limit and processed >= limit:
                 break
     print(f"Verified {processed} records in this run; skipped {len(skipped)}.")
+    if skipped:
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":
