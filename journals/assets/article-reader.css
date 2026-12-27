@@ -488,3 +488,8 @@ html:has(meta[name="citation_title"]) body.article-reader.theme-ajhal .site-head
 @media (max-width: 580px) {
   .reader-article-tools { grid-template-columns: minmax(0, 1fr); }
 }
+
+.reader-certificate {
+  margin-block-start: .25rem;
+  margin-inline-start: .35rem;
+}
