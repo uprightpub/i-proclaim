@@ -151,6 +151,30 @@ def preserve(session, metadata, pdf):
     return result["id"]
 
 
+def backfill_abstract(session, record_id, metadata):
+    description = metadata["description"]
+    publisher_note = description[description.rfind("<p>Published in "):]
+    if description == publisher_note:
+        return
+    endpoint = f"{DEPOSITS}/{int(record_id)}"
+    record = api(session, "GET", endpoint)
+    current = record.get("metadata", {})
+    if current.get("doi", "").lower() != metadata["doi"]:
+        raise RuntimeError(f"DOI mismatch for existing Zenodo record {record_id}")
+    if current.get("description", "").strip() != publisher_note:
+        return
+    if record.get("state") == "done":
+        api(session, "POST", endpoint + "/actions/edit")
+    elif record.get("state") != "inprogress":
+        raise RuntimeError(f"Unexpected state for Zenodo record {record_id}")
+    api(session, "PUT", endpoint, json={"metadata": {**current, "description": description}})
+    result = api(session, "POST", endpoint + "/actions/publish")
+    saved = result.get("metadata", {})
+    if not result.get("submitted") or saved.get("doi", "").lower() != metadata["doi"] or saved.get("description") != description:
+        raise RuntimeError(f"Abstract update not verified for Zenodo record {record_id}")
+    print(f"Verified abstract for https://zenodo.org/records/{record_id}", flush=True)
+
+
 def main():
     if not os.environ.get("ZENODO_TOKEN"):
         raise RuntimeError("ZENODO_TOKEN is missing")
@@ -169,8 +193,6 @@ def main():
             if entry["journal"] not in JOURNALS or entry["type"] != "Research article":
                 continue
             route = entry["url"]
-            if resources.get(route, {}).get("zenodoRecord"):
-                continue
             try:
                 metadata, pdf = publication(entry)
                 if metadata["doi"] in seen:
@@ -179,6 +201,14 @@ def main():
             except (ValueError, OSError) as exc:
                 skipped.append((route, str(exc)))
                 print(f"Skipped {route}: {exc}", flush=True)
+                continue
+            existing = resources.get(route, {}).get("zenodoRecord")
+            if existing:
+                try:
+                    backfill_abstract(session, existing, metadata)
+                except (RuntimeError, requests.RequestException) as exc:
+                    skipped.append((route, str(exc)))
+                    print(f"Abstract update failed for {route}: {exc}", flush=True)
                 continue
             record_id = preserve(session, metadata, pdf)
             resources.setdefault(route, {})["zenodoRecord"] = record_id
