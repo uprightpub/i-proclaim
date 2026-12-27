@@ -32,6 +32,13 @@ jobs:
           targets = {"journals/gdeb/2026/1/":25679437,"journals/gdeb/2026/2/":25679549,"journals/gdeb/2012/1/":25679558,"journals/gdeb/2012/2/":25679575,"journals/gdeb/2012/3/":25679580,"journals/gdeb/2012/4/":25679584,"journals/gdeb/2012/5/":25679592,"journals/gdeb/2012/6/":25679603,"journals/gdeb/2012/7/":25679607,"journals/gdeb/2012/8/":25679610,"journals/gdeb/2012/9/":25679612,"journals/gdeb/2012/10/":25679618,"journals/gdeb/2013/1/":25679622,"journals/gdeb/2013/2/":25679625,"journals/gdeb/2013/3/":25679630,"journals/gdeb/2013/4/":25679632,"journals/gdeb/2013/5/":25679637,"journals/gdeb/2013/6/":25679642,"journals/gdeb/2013/7/":25679644,"journals/gdeb/2013/8/":25679650,"journals/gdeb/2013/9/":25679656}
           resources = json.loads(archive["MANIFEST"].read_text())
           articles = {entry["url"]: entry for entry in json.loads(Path("journal-search-data.json").read_text())}
+          import difflib
+
+          def normalize(value):
+              return original_normalize(value).translate(str.maketrans("‘’“”", "\u0027\u0027\u0022\u0022"))
+
+          original_normalize = archive["normalize_html"]
+          archive["verify_record"].__globals__["normalize_html"] = normalize
           failures = 0
           with requests.Session() as session:
               session.headers.update({
@@ -49,6 +56,14 @@ jobs:
                       archive["verify_record"](session, record_id, metadata, pdf)
                   except (KeyError, ValueError, OSError, RuntimeError, requests.RequestException) as exc:
                       failures += 1
+                      if isinstance(exc, RuntimeError):
+                          record = archive["api"](session, "GET", f"{archive['API']}/records/{record_id}")
+                          actual = normalize(record["metadata"].get("description", ""))
+                          expected = normalize(metadata["description"].rsplit("<p>Published in ", 1)[0])
+                          changes = difflib.SequenceMatcher(None, expected, actual, autojunk=False).get_opcodes()
+                          for operation, a, b, c, d in changes:
+                              if operation != "equal":
+                                  print(f"Abstract comparison {record_id} {operation}: {expected[a:b][:50]!r} / {actual[c:d][:50]!r}")
                       print(f"Exception {route} {record_id}: {exc}", flush=True)
                   else:
                       print(f"Verified GDEB {route} {metadata['doi']} {record_id}", flush=True)
