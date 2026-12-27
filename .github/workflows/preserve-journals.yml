@@ -1,5 +1,9 @@
 name: Preserve journal articles on Zenodo
 on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/preserve-journals.yml'
   workflow_dispatch:
     inputs:
       limit:
