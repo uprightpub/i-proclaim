@@ -38,8 +38,14 @@ def api(session, method, url, **kwargs):
         data = kwargs.get("data")
         if hasattr(data, "seek"):
             data.seek(0)
-        response = session.request(method, url, timeout=90, allow_redirects=False, **kwargs)
-        if response.status_code == 429 or (method == "GET" and response.status_code >= 500):
+        try:
+            response = session.request(method, url, timeout=90, allow_redirects=False, **kwargs)
+        except (requests.Timeout, requests.ConnectionError):
+            if method not in {"GET", "PUT"} or attempt == 4:
+                raise
+            time.sleep(5 * 2**attempt)
+            continue
+        if response.status_code == 429 or (method in {"GET", "PUT"} and response.status_code in {500, 502, 503, 504}):
             delay = response.headers.get("Retry-After", "")
             time.sleep(min(120, int(delay)) if delay.isdigit() else 5 * 2**attempt)
             continue

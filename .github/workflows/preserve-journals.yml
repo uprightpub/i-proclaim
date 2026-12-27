@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/preserve-journals.yml'
+      - '.github/scripts/archive-on-zenodo.py'
   workflow_dispatch:
     inputs:
       limit:
