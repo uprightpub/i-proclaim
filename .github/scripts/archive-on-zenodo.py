@@ -156,9 +156,30 @@ def preserve(session, metadata, pdf):
     draft = matched[0] if matched else api(session, "POST", DEPOSITS, json={"metadata": metadata})
     endpoint = f'{DEPOSITS}/{draft["id"]}'
     try:
-        draft = api(session, "PUT", endpoint, json={"metadata": metadata})
+        draft = api(session, "GET", endpoint)
     except (RuntimeError, requests.RequestException) as exc:
-        raise RuntimeError(f"Could not save metadata for Zenodo draft {draft['id']}: {exc}") from exc
+        raise RuntimeError(f"Could not retrieve Zenodo draft {draft['id']}: {exc}") from exc
+    saved = draft.get("metadata", {})
+    if draft.get("submitted") and (saved.get("doi") or "").lower() == doi:
+        return draft["id"]
+    if draft.get("state") != "inprogress":
+        raise RuntimeError(f"Zenodo draft {draft['id']} has state {draft.get('state')!r}")
+    saved_license = saved.get("license")
+    if isinstance(saved_license, dict):
+        saved_license = saved_license.get("id")
+    metadata_ready = (
+        normalize_html(metadata["description"]) == normalize_html(saved.get("description") or "")
+        and saved_license == metadata["license"]
+        and all(
+            saved.get(field) == metadata[field]
+            for field in ("doi", "title", "publication_date", "upload_type", "publication_type", "access_right")
+        )
+    )
+    if not metadata_ready:
+        try:
+            draft = api(session, "PUT", endpoint, json={"metadata": metadata})
+        except (RuntimeError, requests.RequestException) as exc:
+            raise RuntimeError(f"Could not save metadata for Zenodo draft {draft['id']}: {exc}") from exc
     if draft.get("metadata", {}).get("doi", "").lower() != doi:
         raise RuntimeError(f"Zenodo did not accept original DOI for draft {draft['id']}")
     if draft.get("submitted") or draft.get("state") != "inprogress":
