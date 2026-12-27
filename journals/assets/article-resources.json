@@ -1,1 +1,1649 @@
-{}
+{
+  "journals/gdeb/2026/1/": {
+    "certificate": "journals/gdeb/certificates/2026-1.pdf"
+  },
+  "journals/gdeb/2026/2/": {
+    "certificate": "journals/gdeb/certificates/2026-2.pdf"
+  },
+  "journals/gdeb/2012/1/": {
+    "certificate": "journals/gdeb/certificates/2012-1.pdf"
+  },
+  "journals/gdeb/2012/2/": {
+    "certificate": "journals/gdeb/certificates/2012-2.pdf"
+  },
+  "journals/gdeb/2012/3/": {
+    "certificate": "journals/gdeb/certificates/2012-3.pdf"
+  },
+  "journals/gdeb/2012/4/": {
+    "certificate": "journals/gdeb/certificates/2012-4.pdf"
+  },
+  "journals/gdeb/2012/5/": {
+    "certificate": "journals/gdeb/certificates/2012-5.pdf"
+  },
+  "journals/gdeb/2012/6/": {
+    "certificate": "journals/gdeb/certificates/2012-6.pdf"
+  },
+  "journals/gdeb/2012/7/": {
+    "certificate": "journals/gdeb/certificates/2012-7.pdf"
+  },
+  "journals/gdeb/2012/8/": {
+    "certificate": "journals/gdeb/certificates/2012-8.pdf"
+  },
+  "journals/gdeb/2012/9/": {
+    "certificate": "journals/gdeb/certificates/2012-9.pdf"
+  },
+  "journals/gdeb/2012/10/": {
+    "certificate": "journals/gdeb/certificates/2012-10.pdf"
+  },
+  "journals/gdeb/2013/1/": {
+    "certificate": "journals/gdeb/certificates/2013-1.pdf"
+  },
+  "journals/gdeb/2013/2/": {
+    "certificate": "journals/gdeb/certificates/2013-2.pdf"
+  },
+  "journals/gdeb/2013/3/": {
+    "certificate": "journals/gdeb/certificates/2013-3.pdf"
+  },
+  "journals/gdeb/2013/4/": {
+    "certificate": "journals/gdeb/certificates/2013-4.pdf"
+  },
+  "journals/gdeb/2013/5/": {
+    "certificate": "journals/gdeb/certificates/2013-5.pdf"
+  },
+  "journals/gdeb/2013/6/": {
+    "certificate": "journals/gdeb/certificates/2013-6.pdf"
+  },
+  "journals/gdeb/2013/7/": {
+    "certificate": "journals/gdeb/certificates/2013-7.pdf"
+  },
+  "journals/gdeb/2013/8/": {
+    "certificate": "journals/gdeb/certificates/2013-8.pdf"
+  },
+  "journals/gdeb/2013/9/": {
+    "certificate": "journals/gdeb/certificates/2013-9.pdf"
+  },
+  "journals/gdeb/2013/10/": {
+    "certificate": "journals/gdeb/certificates/2013-10.pdf"
+  },
+  "journals/gdeb/2013/11/": {
+    "certificate": "journals/gdeb/certificates/2013-11.pdf"
+  },
+  "journals/gdeb/2013/12/": {
+    "certificate": "journals/gdeb/certificates/2013-12.pdf"
+  },
+  "journals/gdeb/2013/13/": {
+    "certificate": "journals/gdeb/certificates/2013-13.pdf"
+  },
+  "journals/gdeb/2013/14/": {
+    "certificate": "journals/gdeb/certificates/2013-14.pdf"
+  },
+  "journals/gdeb/2013/15/": {
+    "certificate": "journals/gdeb/certificates/2013-15.pdf"
+  },
+  "journals/gdeb/2013/16/": {
+    "certificate": "journals/gdeb/certificates/2013-16.pdf"
+  },
+  "journals/gdeb/2013/17/": {
+    "certificate": "journals/gdeb/certificates/2013-17.pdf"
+  },
+  "journals/gdeb/2013/18/": {
+    "certificate": "journals/gdeb/certificates/2013-18.pdf"
+  },
+  "journals/gdeb/2014/1/": {
+    "certificate": "journals/gdeb/certificates/2014-1.pdf"
+  },
+  "journals/gdeb/2014/2/": {
+    "certificate": "journals/gdeb/certificates/2014-2.pdf"
+  },
+  "journals/gdeb/2014/3/": {
+    "certificate": "journals/gdeb/certificates/2014-3.pdf"
+  },
+  "journals/gdeb/2014/4/": {
+    "certificate": "journals/gdeb/certificates/2014-4.pdf"
+  },
+  "journals/gdeb/2014/5/": {
+    "certificate": "journals/gdeb/certificates/2014-5.pdf"
+  },
+  "journals/gdeb/2014/6/": {
+    "certificate": "journals/gdeb/certificates/2014-6.pdf"
+  },
+  "journals/gdeb/2014/7/": {
+    "certificate": "journals/gdeb/certificates/2014-7.pdf"
+  },
+  "journals/gdeb/2014/8/": {
+    "certificate": "journals/gdeb/certificates/2014-8.pdf"
+  },
+  "journals/gdeb/2014/9/": {
+    "certificate": "journals/gdeb/certificates/2014-9.pdf"
+  },
+  "journals/gdeb/2014/10/": {
+    "certificate": "journals/gdeb/certificates/2014-10.pdf"
+  },
+  "journals/gdeb/2014/11/": {
+    "certificate": "journals/gdeb/certificates/2014-11.pdf"
+  },
+  "journals/gdeb/2014/12/": {
+    "certificate": "journals/gdeb/certificates/2014-12.pdf"
+  },
+  "journals/gdeb/2014/13/": {
+    "certificate": "journals/gdeb/certificates/2014-13.pdf"
+  },
+  "journals/gdeb/2014/14/": {
+    "certificate": "journals/gdeb/certificates/2014-14.pdf"
+  },
+  "journals/gdeb/2014/15/": {
+    "certificate": "journals/gdeb/certificates/2014-15.pdf"
+  },
+  "journals/gdeb/2014/16/": {
+    "certificate": "journals/gdeb/certificates/2014-16.pdf"
+  },
+  "journals/gdeb/2014/17/": {
+    "certificate": "journals/gdeb/certificates/2014-17.pdf"
+  },
+  "journals/gdeb/2014/18/": {
+    "certificate": "journals/gdeb/certificates/2014-18.pdf"
+  },
+  "journals/gdeb/2014/19/": {
+    "certificate": "journals/gdeb/certificates/2014-19.pdf"
+  },
+  "journals/gdeb/2014/20/": {
+    "certificate": "journals/gdeb/certificates/2014-20.pdf"
+  },
+  "journals/gdeb/2014/21/": {
+    "certificate": "journals/gdeb/certificates/2014-21.pdf"
+  },
+  "journals/gdeb/2015/1/": {
+    "certificate": "journals/gdeb/certificates/2015-1.pdf"
+  },
+  "journals/gdeb/2015/2/": {
+    "certificate": "journals/gdeb/certificates/2015-2.pdf"
+  },
+  "journals/gdeb/2015/3/": {
+    "certificate": "journals/gdeb/certificates/2015-3.pdf"
+  },
+  "journals/gdeb/2015/4/": {
+    "certificate": "journals/gdeb/certificates/2015-4.pdf"
+  },
+  "journals/gdeb/2015/5/": {
+    "certificate": "journals/gdeb/certificates/2015-5.pdf"
+  },
+  "journals/gdeb/2015/6/": {
+    "certificate": "journals/gdeb/certificates/2015-6.pdf"
+  },
+  "journals/gdeb/2015/7/": {
+    "certificate": "journals/gdeb/certificates/2015-7.pdf"
+  },
+  "journals/gdeb/2015/8/": {
+    "certificate": "journals/gdeb/certificates/2015-8.pdf"
+  },
+  "journals/gdeb/2015/9/": {
+    "certificate": "journals/gdeb/certificates/2015-9.pdf"
+  },
+  "journals/gdeb/2015/10/": {
+    "certificate": "journals/gdeb/certificates/2015-10.pdf"
+  },
+  "journals/gdeb/2015/11/": {
+    "certificate": "journals/gdeb/certificates/2015-11.pdf"
+  },
+  "journals/gdeb/2015/12/": {
+    "certificate": "journals/gdeb/certificates/2015-12.pdf"
+  },
+  "journals/gdeb/2015/13/": {
+    "certificate": "journals/gdeb/certificates/2015-13.pdf"
+  },
+  "journals/gdeb/2015/14/": {
+    "certificate": "journals/gdeb/certificates/2015-14.pdf"
+  },
+  "journals/gdeb/2015/15/": {
+    "certificate": "journals/gdeb/certificates/2015-15.pdf"
+  },
+  "journals/gdeb/2015/16/": {
+    "certificate": "journals/gdeb/certificates/2015-16.pdf"
+  },
+  "journals/gdeb/2015/17/": {
+    "certificate": "journals/gdeb/certificates/2015-17.pdf"
+  },
+  "journals/gdeb/2016/1/": {
+    "certificate": "journals/gdeb/certificates/2016-1.pdf"
+  },
+  "journals/gdeb/2016/2/": {
+    "certificate": "journals/gdeb/certificates/2016-2.pdf"
+  },
+  "journals/gdeb/2016/3/": {
+    "certificate": "journals/gdeb/certificates/2016-3.pdf"
+  },
+  "journals/gdeb/2016/4/": {
+    "certificate": "journals/gdeb/certificates/2016-4.pdf"
+  },
+  "journals/gdeb/2016/5/": {
+    "certificate": "journals/gdeb/certificates/2016-5.pdf"
+  },
+  "journals/gdeb/2016/6/": {
+    "certificate": "journals/gdeb/certificates/2016-6.pdf"
+  },
+  "journals/gdeb/2016/7/": {
+    "certificate": "journals/gdeb/certificates/2016-7.pdf"
+  },
+  "journals/gdeb/2016/8/": {
+    "certificate": "journals/gdeb/certificates/2016-8.pdf"
+  },
+  "journals/gdeb/2016/9/": {
+    "certificate": "journals/gdeb/certificates/2016-9.pdf"
+  },
+  "journals/gdeb/2016/10/": {
+    "certificate": "journals/gdeb/certificates/2016-10.pdf"
+  },
+  "journals/gdeb/2016/11/": {
+    "certificate": "journals/gdeb/certificates/2016-11.pdf"
+  },
+  "journals/gdeb/2016/12/": {
+    "certificate": "journals/gdeb/certificates/2016-12.pdf"
+  },
+  "journals/gdeb/2016/13/": {
+    "certificate": "journals/gdeb/certificates/2016-13.pdf"
+  },
+  "journals/gdeb/2016/14/": {
+    "certificate": "journals/gdeb/certificates/2016-14.pdf"
+  },
+  "journals/gdeb/2017/1/": {
+    "certificate": "journals/gdeb/certificates/2017-1.pdf"
+  },
+  "journals/gdeb/2017/2/": {
+    "certificate": "journals/gdeb/certificates/2017-2.pdf"
+  },
+  "journals/gdeb/2017/3/": {
+    "certificate": "journals/gdeb/certificates/2017-3.pdf"
+  },
+  "journals/gdeb/2017/4/": {
+    "certificate": "journals/gdeb/certificates/2017-4.pdf"
+  },
+  "journals/gdeb/2017/5/": {
+    "certificate": "journals/gdeb/certificates/2017-5.pdf"
+  },
+  "journals/gdeb/2017/6/": {
+    "certificate": "journals/gdeb/certificates/2017-6.pdf"
+  },
+  "journals/gdeb/2017/7/": {
+    "certificate": "journals/gdeb/certificates/2017-7.pdf"
+  },
+  "journals/gdeb/2017/8/": {
+    "certificate": "journals/gdeb/certificates/2017-8.pdf"
+  },
+  "journals/gdeb/2017/9/": {
+    "certificate": "journals/gdeb/certificates/2017-9.pdf"
+  },
+  "journals/gdeb/2017/10/": {
+    "certificate": "journals/gdeb/certificates/2017-10.pdf"
+  },
+  "journals/gdeb/2017/11/": {
+    "certificate": "journals/gdeb/certificates/2017-11.pdf"
+  },
+  "journals/gdeb/2017/12/": {
+    "certificate": "journals/gdeb/certificates/2017-12.pdf"
+  },
+  "journals/gdeb/2017/13/": {
+    "certificate": "journals/gdeb/certificates/2017-13.pdf"
+  },
+  "journals/gdeb/2018/1/": {
+    "certificate": "journals/gdeb/certificates/2018-1.pdf"
+  },
+  "journals/gdeb/2018/2/": {
+    "certificate": "journals/gdeb/certificates/2018-2.pdf"
+  },
+  "journals/gdeb/2018/3/": {
+    "certificate": "journals/gdeb/certificates/2018-3.pdf"
+  },
+  "journals/gdeb/2018/4/": {
+    "certificate": "journals/gdeb/certificates/2018-4.pdf"
+  },
+  "journals/gdeb/2018/5/": {
+    "certificate": "journals/gdeb/certificates/2018-5.pdf"
+  },
+  "journals/gdeb/2018/6/": {
+    "certificate": "journals/gdeb/certificates/2018-6.pdf"
+  },
+  "journals/gdeb/2018/7/": {
+    "certificate": "journals/gdeb/certificates/2018-7.pdf"
+  },
+  "journals/gdeb/2018/8/": {
+    "certificate": "journals/gdeb/certificates/2018-8.pdf"
+  },
+  "journals/gdeb/2018/9/": {
+    "certificate": "journals/gdeb/certificates/2018-9.pdf"
+  },
+  "journals/gdeb/2018/10/": {
+    "certificate": "journals/gdeb/certificates/2018-10.pdf"
+  },
+  "journals/gdeb/2018/11/": {
+    "certificate": "journals/gdeb/certificates/2018-11.pdf"
+  },
+  "journals/gdeb/2019/1/": {
+    "certificate": "journals/gdeb/certificates/2019-1.pdf"
+  },
+  "journals/gdeb/2019/2/": {
+    "certificate": "journals/gdeb/certificates/2019-2.pdf"
+  },
+  "journals/gdeb/2019/3/": {
+    "certificate": "journals/gdeb/certificates/2019-3.pdf"
+  },
+  "journals/gdeb/2019/4/": {
+    "certificate": "journals/gdeb/certificates/2019-4.pdf"
+  },
+  "journals/gdeb/2019/5/": {
+    "certificate": "journals/gdeb/certificates/2019-5.pdf"
+  },
+  "journals/gdeb/2019/6/": {
+    "certificate": "journals/gdeb/certificates/2019-6.pdf"
+  },
+  "journals/gdeb/2019/7/": {
+    "certificate": "journals/gdeb/certificates/2019-7.pdf"
+  },
+  "journals/gdeb/2019/8/": {
+    "certificate": "journals/gdeb/certificates/2019-8.pdf"
+  },
+  "journals/gdeb/2019/9/": {
+    "certificate": "journals/gdeb/certificates/2019-9.pdf"
+  },
+  "journals/gdeb/2019/10/": {
+    "certificate": "journals/gdeb/certificates/2019-10.pdf"
+  },
+  "journals/gdeb/2019/11/": {
+    "certificate": "journals/gdeb/certificates/2019-11.pdf"
+  },
+  "journals/gdeb/2019/12/": {
+    "certificate": "journals/gdeb/certificates/2019-12.pdf"
+  },
+  "journals/gdeb/2019/13/": {
+    "certificate": "journals/gdeb/certificates/2019-13.pdf"
+  },
+  "journals/gdeb/2019/14/": {
+    "certificate": "journals/gdeb/certificates/2019-14.pdf"
+  },
+  "journals/gdeb/2020/1/": {
+    "certificate": "journals/gdeb/certificates/2020-1.pdf"
+  },
+  "journals/gdeb/2020/2/": {
+    "certificate": "journals/gdeb/certificates/2020-2.pdf"
+  },
+  "journals/gdeb/2020/3/": {
+    "certificate": "journals/gdeb/certificates/2020-3.pdf"
+  },
+  "journals/gdeb/2020/4/": {
+    "certificate": "journals/gdeb/certificates/2020-4.pdf"
+  },
+  "journals/gdeb/2020/5/": {
+    "certificate": "journals/gdeb/certificates/2020-5.pdf"
+  },
+  "journals/gdeb/2020/6/": {
+    "certificate": "journals/gdeb/certificates/2020-6.pdf"
+  },
+  "journals/gdeb/2020/7/": {
+    "certificate": "journals/gdeb/certificates/2020-7.pdf"
+  },
+  "journals/gdeb/2020/8/": {
+    "certificate": "journals/gdeb/certificates/2020-8.pdf"
+  },
+  "journals/gdeb/2020/9/": {
+    "certificate": "journals/gdeb/certificates/2020-9.pdf"
+  },
+  "journals/gdeb/2020/10/": {
+    "certificate": "journals/gdeb/certificates/2020-10.pdf"
+  },
+  "journals/gdeb/2020/11/": {
+    "certificate": "journals/gdeb/certificates/2020-11.pdf"
+  },
+  "journals/gdeb/2020/12/": {
+    "certificate": "journals/gdeb/certificates/2020-12.pdf"
+  },
+  "journals/gdeb/2020/13/": {
+    "certificate": "journals/gdeb/certificates/2020-13.pdf"
+  },
+  "journals/gdeb/2021/1/": {
+    "certificate": "journals/gdeb/certificates/2021-1.pdf"
+  },
+  "journals/gdeb/2021/2/": {
+    "certificate": "journals/gdeb/certificates/2021-2.pdf"
+  },
+  "journals/gdeb/2021/3/": {
+    "certificate": "journals/gdeb/certificates/2021-3.pdf"
+  },
+  "journals/gdeb/2021/4/": {
+    "certificate": "journals/gdeb/certificates/2021-4.pdf"
+  },
+  "journals/gdeb/2021/5/": {
+    "certificate": "journals/gdeb/certificates/2021-5.pdf"
+  },
+  "journals/gdeb/2021/6/": {
+    "certificate": "journals/gdeb/certificates/2021-6.pdf"
+  },
+  "journals/gdeb/2021/7/": {
+    "certificate": "journals/gdeb/certificates/2021-7.pdf"
+  },
+  "journals/gdeb/2021/8/": {
+    "certificate": "journals/gdeb/certificates/2021-8.pdf"
+  },
+  "journals/gdeb/2021/9/": {
+    "certificate": "journals/gdeb/certificates/2021-9.pdf"
+  },
+  "journals/gdeb/2021/10/": {
+    "certificate": "journals/gdeb/certificates/2021-10.pdf"
+  },
+  "journals/gdeb/2022/1/": {
+    "certificate": "journals/gdeb/certificates/2022-1.pdf"
+  },
+  "journals/gdeb/2022/2/": {
+    "certificate": "journals/gdeb/certificates/2022-2.pdf"
+  },
+  "journals/gdeb/2022/3/": {
+    "certificate": "journals/gdeb/certificates/2022-3.pdf"
+  },
+  "journals/gdeb/2022/4/": {
+    "certificate": "journals/gdeb/certificates/2022-4.pdf"
+  },
+  "journals/gdeb/2022/5/": {
+    "certificate": "journals/gdeb/certificates/2022-5.pdf"
+  },
+  "journals/gdeb/2022/6/": {
+    "certificate": "journals/gdeb/certificates/2022-6.pdf"
+  },
+  "journals/gdeb/2022/7/": {
+    "certificate": "journals/gdeb/certificates/2022-7.pdf"
+  },
+  "journals/gdeb/2022/8/": {
+    "certificate": "journals/gdeb/certificates/2022-8.pdf"
+  },
+  "journals/gdeb/2022/9/": {
+    "certificate": "journals/gdeb/certificates/2022-9.pdf"
+  },
+  "journals/gdeb/2023/1/": {
+    "certificate": "journals/gdeb/certificates/2023-1.pdf"
+  },
+  "journals/gdeb/2023/2/": {
+    "certificate": "journals/gdeb/certificates/2023-2.pdf"
+  },
+  "journals/gdeb/2023/3/": {
+    "certificate": "journals/gdeb/certificates/2023-3.pdf"
+  },
+  "journals/gdeb/2023/4/": {
+    "certificate": "journals/gdeb/certificates/2023-4.pdf"
+  },
+  "journals/gdeb/2023/5/": {
+    "certificate": "journals/gdeb/certificates/2023-5.pdf"
+  },
+  "journals/gdeb/2023/6/": {
+    "certificate": "journals/gdeb/certificates/2023-6.pdf"
+  },
+  "journals/gdeb/2024/1/": {
+    "certificate": "journals/gdeb/certificates/2024-1.pdf"
+  },
+  "journals/gdeb/2024/2/": {
+    "certificate": "journals/gdeb/certificates/2024-2.pdf"
+  },
+  "journals/gdeb/2024/3/": {
+    "certificate": "journals/gdeb/certificates/2024-3.pdf"
+  },
+  "journals/gdeb/2024/4/": {
+    "certificate": "journals/gdeb/certificates/2024-4.pdf"
+  },
+  "journals/gdeb/2024/5/": {
+    "certificate": "journals/gdeb/certificates/2024-5.pdf"
+  },
+  "journals/gdeb/2024/6/": {
+    "certificate": "journals/gdeb/certificates/2024-6.pdf"
+  },
+  "journals/gdeb/2025/1/": {
+    "certificate": "journals/gdeb/certificates/2025-1.pdf"
+  },
+  "journals/ajhal/2014/1/": {
+    "certificate": "journals/ajhal/certificates/2014-1.pdf"
+  },
+  "journals/ajhal/2014/2/": {
+    "certificate": "journals/ajhal/certificates/2014-2.pdf"
+  },
+  "journals/ajhal/2014/3/": {
+    "certificate": "journals/ajhal/certificates/2014-3.pdf"
+  },
+  "journals/ajhal/2014/4/": {
+    "certificate": "journals/ajhal/certificates/2014-4.pdf"
+  },
+  "journals/ajhal/2014/5/": {
+    "certificate": "journals/ajhal/certificates/2014-5.pdf"
+  },
+  "journals/ajhal/2014/6/": {
+    "certificate": "journals/ajhal/certificates/2014-6.pdf"
+  },
+  "journals/ajhal/2014/7/": {
+    "certificate": "journals/ajhal/certificates/2014-7.pdf"
+  },
+  "journals/ajhal/2014/8/": {
+    "certificate": "journals/ajhal/certificates/2014-8.pdf"
+  },
+  "journals/ajhal/2014/9/": {
+    "certificate": "journals/ajhal/certificates/2014-9.pdf"
+  },
+  "journals/ajhal/2014/10/": {
+    "certificate": "journals/ajhal/certificates/2014-10.pdf"
+  },
+  "journals/ajhal/2015/1/": {
+    "certificate": "journals/ajhal/certificates/2015-1.pdf"
+  },
+  "journals/ajhal/2015/2/": {
+    "certificate": "journals/ajhal/certificates/2015-2.pdf"
+  },
+  "journals/ajhal/2015/3/": {
+    "certificate": "journals/ajhal/certificates/2015-3.pdf"
+  },
+  "journals/ajhal/2015/4/": {
+    "certificate": "journals/ajhal/certificates/2015-4.pdf"
+  },
+  "journals/ajhal/2015/5/": {
+    "certificate": "journals/ajhal/certificates/2015-5.pdf"
+  },
+  "journals/ajhal/2015/6/": {
+    "certificate": "journals/ajhal/certificates/2015-6.pdf"
+  },
+  "journals/ajhal/2015/7/": {
+    "certificate": "journals/ajhal/certificates/2015-7.pdf"
+  },
+  "journals/ajhal/2015/8/": {
+    "certificate": "journals/ajhal/certificates/2015-8.pdf"
+  },
+  "journals/ajhal/2015/9/": {
+    "certificate": "journals/ajhal/certificates/2015-9.pdf"
+  },
+  "journals/ajhal/2015/10/": {
+    "certificate": "journals/ajhal/certificates/2015-10.pdf"
+  },
+  "journals/ajhal/2016/1/": {
+    "certificate": "journals/ajhal/certificates/2016-1.pdf"
+  },
+  "journals/ajhal/2016/2/": {
+    "certificate": "journals/ajhal/certificates/2016-2.pdf"
+  },
+  "journals/ajhal/2016/3/": {
+    "certificate": "journals/ajhal/certificates/2016-3.pdf"
+  },
+  "journals/ajhal/2016/4/": {
+    "certificate": "journals/ajhal/certificates/2016-4.pdf"
+  },
+  "journals/ajhal/2016/5/": {
+    "certificate": "journals/ajhal/certificates/2016-5.pdf"
+  },
+  "journals/ajhal/2016/6/": {
+    "certificate": "journals/ajhal/certificates/2016-6.pdf"
+  },
+  "journals/ajhal/2016/7/": {
+    "certificate": "journals/ajhal/certificates/2016-7.pdf"
+  },
+  "journals/ajhal/2016/8/": {
+    "certificate": "journals/ajhal/certificates/2016-8.pdf"
+  },
+  "journals/ajhal/2016/9/": {
+    "certificate": "journals/ajhal/certificates/2016-9.pdf"
+  },
+  "journals/ajhal/2016/10/": {
+    "certificate": "journals/ajhal/certificates/2016-10.pdf"
+  },
+  "journals/ajhal/2016/11/": {
+    "certificate": "journals/ajhal/certificates/2016-11.pdf"
+  },
+  "journals/ajhal/2016/12/": {
+    "certificate": "journals/ajhal/certificates/2016-12.pdf"
+  },
+  "journals/ajhal/2016/13/": {
+    "certificate": "journals/ajhal/certificates/2016-13.pdf"
+  },
+  "journals/ajhal/2017/1/": {
+    "certificate": "journals/ajhal/certificates/2017-1.pdf"
+  },
+  "journals/ajhal/2017/2/": {
+    "certificate": "journals/ajhal/certificates/2017-2.pdf"
+  },
+  "journals/ajhal/2017/3/": {
+    "certificate": "journals/ajhal/certificates/2017-3.pdf"
+  },
+  "journals/ajhal/2017/4/": {
+    "certificate": "journals/ajhal/certificates/2017-4.pdf"
+  },
+  "journals/ajhal/2017/5/": {
+    "certificate": "journals/ajhal/certificates/2017-5.pdf"
+  },
+  "journals/ajhal/2017/6/": {
+    "certificate": "journals/ajhal/certificates/2017-6.pdf"
+  },
+  "journals/ajhal/2017/7/": {
+    "certificate": "journals/ajhal/certificates/2017-7.pdf"
+  },
+  "journals/ajhal/2017/8/": {
+    "certificate": "journals/ajhal/certificates/2017-8.pdf"
+  },
+  "journals/ajhal/2017/9/": {
+    "certificate": "journals/ajhal/certificates/2017-9.pdf"
+  },
+  "journals/ajhal/2017/10/": {
+    "certificate": "journals/ajhal/certificates/2017-10.pdf"
+  },
+  "journals/ajhal/2017/11/": {
+    "certificate": "journals/ajhal/certificates/2017-11.pdf"
+  },
+  "journals/ajhal/2017/12/": {
+    "certificate": "journals/ajhal/certificates/2017-12.pdf"
+  },
+  "journals/ajhal/2017/13/": {
+    "certificate": "journals/ajhal/certificates/2017-13.pdf"
+  },
+  "journals/ajhal/2017/14/": {
+    "certificate": "journals/ajhal/certificates/2017-14.pdf"
+  },
+  "journals/ajhal/2017/15/": {
+    "certificate": "journals/ajhal/certificates/2017-15.pdf"
+  },
+  "journals/ajhal/2018/1/": {
+    "certificate": "journals/ajhal/certificates/2018-1.pdf"
+  },
+  "journals/ajhal/2018/2/": {
+    "certificate": "journals/ajhal/certificates/2018-2.pdf"
+  },
+  "journals/ajhal/2018/3/": {
+    "certificate": "journals/ajhal/certificates/2018-3.pdf"
+  },
+  "journals/ajhal/2018/4/": {
+    "certificate": "journals/ajhal/certificates/2018-4.pdf"
+  },
+  "journals/ajhal/2018/5/": {
+    "certificate": "journals/ajhal/certificates/2018-5.pdf"
+  },
+  "journals/ajhal/2018/6/": {
+    "certificate": "journals/ajhal/certificates/2018-6.pdf"
+  },
+  "journals/ajhal/2018/7/": {
+    "certificate": "journals/ajhal/certificates/2018-7.pdf"
+  },
+  "journals/ajhal/2018/8/": {
+    "certificate": "journals/ajhal/certificates/2018-8.pdf"
+  },
+  "journals/ajhal/2018/9/": {
+    "certificate": "journals/ajhal/certificates/2018-9.pdf"
+  },
+  "journals/ajhal/2018/10/": {
+    "certificate": "journals/ajhal/certificates/2018-10.pdf"
+  },
+  "journals/ajhal/2018/11/": {
+    "certificate": "journals/ajhal/certificates/2018-11.pdf"
+  },
+  "journals/ajhal/2018/12/": {
+    "certificate": "journals/ajhal/certificates/2018-12.pdf"
+  },
+  "journals/ajhal/2018/13/": {
+    "certificate": "journals/ajhal/certificates/2018-13.pdf"
+  },
+  "journals/ajhal/2018/14/": {
+    "certificate": "journals/ajhal/certificates/2018-14.pdf"
+  },
+  "journals/ajhal/2018/15/": {
+    "certificate": "journals/ajhal/certificates/2018-15.pdf"
+  },
+  "journals/ajhal/2018/16/": {
+    "certificate": "journals/ajhal/certificates/2018-16.pdf"
+  },
+  "journals/ajhal/2018/17/": {
+    "certificate": "journals/ajhal/certificates/2018-17.pdf"
+  },
+  "journals/ajhal/2018/18/": {
+    "certificate": "journals/ajhal/certificates/2018-18.pdf"
+  },
+  "journals/ajhal/2019/1/": {
+    "certificate": "journals/ajhal/certificates/2019-1.pdf"
+  },
+  "journals/ajhal/2019/2/": {
+    "certificate": "journals/ajhal/certificates/2019-2.pdf"
+  },
+  "journals/ajhal/2019/3/": {
+    "certificate": "journals/ajhal/certificates/2019-3.pdf"
+  },
+  "journals/ajhal/2019/4/": {
+    "certificate": "journals/ajhal/certificates/2019-4.pdf"
+  },
+  "journals/ajhal/2019/5/": {
+    "certificate": "journals/ajhal/certificates/2019-5.pdf"
+  },
+  "journals/ajhal/2019/6/": {
+    "certificate": "journals/ajhal/certificates/2019-6.pdf"
+  },
+  "journals/ajhal/2019/7/": {
+    "certificate": "journals/ajhal/certificates/2019-7.pdf"
+  },
+  "journals/ajhal/2019/8/": {
+    "certificate": "journals/ajhal/certificates/2019-8.pdf"
+  },
+  "journals/ajhal/2019/9/": {
+    "certificate": "journals/ajhal/certificates/2019-9.pdf"
+  },
+  "journals/ajhal/2019/10/": {
+    "certificate": "journals/ajhal/certificates/2019-10.pdf"
+  },
+  "journals/ajhal/2019/11/": {
+    "certificate": "journals/ajhal/certificates/2019-11.pdf"
+  },
+  "journals/ajhal/2019/12/": {
+    "certificate": "journals/ajhal/certificates/2019-12.pdf"
+  },
+  "journals/ajhal/2019/13/": {
+    "certificate": "journals/ajhal/certificates/2019-13.pdf"
+  },
+  "journals/ajhal/2019/14/": {
+    "certificate": "journals/ajhal/certificates/2019-14.pdf"
+  },
+  "journals/ajhal/2019/15/": {
+    "certificate": "journals/ajhal/certificates/2019-15.pdf"
+  },
+  "journals/ajhal/2019/16/": {
+    "certificate": "journals/ajhal/certificates/2019-16.pdf"
+  },
+  "journals/ajhal/2019/17/": {
+    "certificate": "journals/ajhal/certificates/2019-17.pdf"
+  },
+  "journals/ajhal/2019/18/": {
+    "certificate": "journals/ajhal/certificates/2019-18.pdf"
+  },
+  "journals/ajhal/2019/20/": {
+    "certificate": "journals/ajhal/certificates/2019-20.pdf"
+  },
+  "journals/ajhal/2019/21/": {
+    "certificate": "journals/ajhal/certificates/2019-21.pdf"
+  },
+  "journals/ajhal/2019/22/": {
+    "certificate": "journals/ajhal/certificates/2019-22.pdf"
+  },
+  "journals/ajhal/2019/23/": {
+    "certificate": "journals/ajhal/certificates/2019-23.pdf"
+  },
+  "journals/ajhal/2020/1/": {
+    "certificate": "journals/ajhal/certificates/2020-1.pdf"
+  },
+  "journals/ajhal/2020/2/": {
+    "certificate": "journals/ajhal/certificates/2020-2.pdf"
+  },
+  "journals/ajhal/2020/3/": {
+    "certificate": "journals/ajhal/certificates/2020-3.pdf"
+  },
+  "journals/ajhal/2020/4/": {
+    "certificate": "journals/ajhal/certificates/2020-4.pdf"
+  },
+  "journals/ajhal/2020/5/": {
+    "certificate": "journals/ajhal/certificates/2020-5.pdf"
+  },
+  "journals/ajhal/2020/6/": {
+    "certificate": "journals/ajhal/certificates/2020-6.pdf"
+  },
+  "journals/ajhal/2020/7/": {
+    "certificate": "journals/ajhal/certificates/2020-7.pdf"
+  },
+  "journals/ajhal/2020/8/": {
+    "certificate": "journals/ajhal/certificates/2020-8.pdf"
+  },
+  "journals/ajhal/2020/9/": {
+    "certificate": "journals/ajhal/certificates/2020-9.pdf"
+  },
+  "journals/ajhal/2020/10/": {
+    "certificate": "journals/ajhal/certificates/2020-10.pdf"
+  },
+  "journals/ajhal/2020/11/": {
+    "certificate": "journals/ajhal/certificates/2020-11.pdf"
+  },
+  "journals/ajhal/2020/12/": {
+    "certificate": "journals/ajhal/certificates/2020-12.pdf"
+  },
+  "journals/ajhal/2021/1/": {
+    "certificate": "journals/ajhal/certificates/2021-1.pdf"
+  },
+  "journals/ajhal/2021/2/": {
+    "certificate": "journals/ajhal/certificates/2021-2.pdf"
+  },
+  "journals/ajhal/2021/3/": {
+    "certificate": "journals/ajhal/certificates/2021-3.pdf"
+  },
+  "journals/ajhal/2021/4/": {
+    "certificate": "journals/ajhal/certificates/2021-4.pdf"
+  },
+  "journals/ajhal/2021/5/": {
+    "certificate": "journals/ajhal/certificates/2021-5.pdf"
+  },
+  "journals/ajhal/2021/6/": {
+    "certificate": "journals/ajhal/certificates/2021-6.pdf"
+  },
+  "journals/ajhal/2021/7/": {
+    "certificate": "journals/ajhal/certificates/2021-7.pdf"
+  },
+  "journals/ajhal/2021/8/": {
+    "certificate": "journals/ajhal/certificates/2021-8.pdf"
+  },
+  "journals/ajhal/2022/1/": {
+    "certificate": "journals/ajhal/certificates/2022-1.pdf"
+  },
+  "journals/ajhal/2022/2/": {
+    "certificate": "journals/ajhal/certificates/2022-2.pdf"
+  },
+  "journals/ajhal/2022/3/": {
+    "certificate": "journals/ajhal/certificates/2022-3.pdf"
+  },
+  "journals/ajhal/2022/4/": {
+    "certificate": "journals/ajhal/certificates/2022-4.pdf"
+  },
+  "journals/ajhal/2022/5/": {
+    "certificate": "journals/ajhal/certificates/2022-5.pdf"
+  },
+  "journals/ajhal/2022/6/": {
+    "certificate": "journals/ajhal/certificates/2022-6.pdf"
+  },
+  "journals/ajhal/2023/1/": {
+    "certificate": "journals/ajhal/certificates/2023-1.pdf"
+  },
+  "journals/ajhal/2024/1/": {
+    "certificate": "journals/ajhal/certificates/2024-1.pdf"
+  },
+  "journals/ajhal/2025/1/": {
+    "certificate": "journals/ajhal/certificates/2025-1.pdf"
+  },
+  "journals/apjee/2014/1/": {
+    "certificate": "journals/apjee/certificates/2014-1.pdf"
+  },
+  "journals/apjee/2014/2/": {
+    "certificate": "journals/apjee/certificates/2014-2.pdf"
+  },
+  "journals/apjee/2014/3/": {
+    "certificate": "journals/apjee/certificates/2014-3.pdf"
+  },
+  "journals/apjee/2014/4/": {
+    "certificate": "journals/apjee/certificates/2014-4.pdf"
+  },
+  "journals/apjee/2014/5/": {
+    "certificate": "journals/apjee/certificates/2014-5.pdf"
+  },
+  "journals/apjee/2014/6/": {
+    "certificate": "journals/apjee/certificates/2014-6.pdf"
+  },
+  "journals/apjee/2014/7/": {
+    "certificate": "journals/apjee/certificates/2014-7.pdf"
+  },
+  "journals/apjee/2014/8/": {
+    "certificate": "journals/apjee/certificates/2014-8.pdf"
+  },
+  "journals/apjee/2014/9/": {
+    "certificate": "journals/apjee/certificates/2014-9.pdf"
+  },
+  "journals/apjee/2014/10/": {
+    "certificate": "journals/apjee/certificates/2014-10.pdf"
+  },
+  "journals/apjee/2014/11/": {
+    "certificate": "journals/apjee/certificates/2014-11.pdf"
+  },
+  "journals/apjee/2015/1/": {
+    "certificate": "journals/apjee/certificates/2015-1.pdf"
+  },
+  "journals/apjee/2015/2/": {
+    "certificate": "journals/apjee/certificates/2015-2.pdf"
+  },
+  "journals/apjee/2015/3/": {
+    "certificate": "journals/apjee/certificates/2015-3.pdf"
+  },
+  "journals/apjee/2015/4/": {
+    "certificate": "journals/apjee/certificates/2015-4.pdf"
+  },
+  "journals/apjee/2015/5/": {
+    "certificate": "journals/apjee/certificates/2015-5.pdf"
+  },
+  "journals/apjee/2015/6/": {
+    "certificate": "journals/apjee/certificates/2015-6.pdf"
+  },
+  "journals/apjee/2016/1/": {
+    "certificate": "journals/apjee/certificates/2016-1.pdf"
+  },
+  "journals/apjee/2016/2/": {
+    "certificate": "journals/apjee/certificates/2016-2.pdf"
+  },
+  "journals/apjee/2016/3/": {
+    "certificate": "journals/apjee/certificates/2016-3.pdf"
+  },
+  "journals/apjee/2016/4/": {
+    "certificate": "journals/apjee/certificates/2016-4.pdf"
+  },
+  "journals/apjee/2016/5/": {
+    "certificate": "journals/apjee/certificates/2016-5.pdf"
+  },
+  "journals/apjee/2016/6/": {
+    "certificate": "journals/apjee/certificates/2016-6.pdf"
+  },
+  "journals/apjee/2016/7/": {
+    "certificate": "journals/apjee/certificates/2016-7.pdf"
+  },
+  "journals/apjee/2016/8/": {
+    "certificate": "journals/apjee/certificates/2016-8.pdf"
+  },
+  "journals/apjee/2016/9/": {
+    "certificate": "journals/apjee/certificates/2016-9.pdf"
+  },
+  "journals/apjee/2016/10/": {
+    "certificate": "journals/apjee/certificates/2016-10.pdf"
+  },
+  "journals/apjee/2016/11/": {
+    "certificate": "journals/apjee/certificates/2016-11.pdf"
+  },
+  "journals/apjee/2017/1/": {
+    "certificate": "journals/apjee/certificates/2017-1.pdf"
+  },
+  "journals/apjee/2017/2/": {
+    "certificate": "journals/apjee/certificates/2017-2.pdf"
+  },
+  "journals/apjee/2017/3/": {
+    "certificate": "journals/apjee/certificates/2017-3.pdf"
+  },
+  "journals/apjee/2017/4/": {
+    "certificate": "journals/apjee/certificates/2017-4.pdf"
+  },
+  "journals/apjee/2017/5/": {
+    "certificate": "journals/apjee/certificates/2017-5.pdf"
+  },
+  "journals/apjee/2017/6/": {
+    "certificate": "journals/apjee/certificates/2017-6.pdf"
+  },
+  "journals/apjee/2017/7/": {
+    "certificate": "journals/apjee/certificates/2017-7.pdf"
+  },
+  "journals/apjee/2017/8/": {
+    "certificate": "journals/apjee/certificates/2017-8.pdf"
+  },
+  "journals/apjee/2017/9/": {
+    "certificate": "journals/apjee/certificates/2017-9.pdf"
+  },
+  "journals/apjee/2017/10/": {
+    "certificate": "journals/apjee/certificates/2017-10.pdf"
+  },
+  "journals/apjee/2018/1/": {
+    "certificate": "journals/apjee/certificates/2018-1.pdf"
+  },
+  "journals/apjee/2018/2/": {
+    "certificate": "journals/apjee/certificates/2018-2.pdf"
+  },
+  "journals/apjee/2018/3/": {
+    "certificate": "journals/apjee/certificates/2018-3.pdf"
+  },
+  "journals/apjee/2018/4/": {
+    "certificate": "journals/apjee/certificates/2018-4.pdf"
+  },
+  "journals/apjee/2018/5/": {
+    "certificate": "journals/apjee/certificates/2018-5.pdf"
+  },
+  "journals/apjee/2018/6/": {
+    "certificate": "journals/apjee/certificates/2018-6.pdf"
+  },
+  "journals/apjee/2018/7/": {
+    "certificate": "journals/apjee/certificates/2018-7.pdf"
+  },
+  "journals/apjee/2018/8/": {
+    "certificate": "journals/apjee/certificates/2018-8.pdf"
+  },
+  "journals/apjee/2018/9/": {
+    "certificate": "journals/apjee/certificates/2018-9.pdf"
+  },
+  "journals/apjee/2018/10/": {
+    "certificate": "journals/apjee/certificates/2018-10.pdf"
+  },
+  "journals/apjee/2018/11/": {
+    "certificate": "journals/apjee/certificates/2018-11.pdf"
+  },
+  "journals/apjee/2018/12/": {
+    "certificate": "journals/apjee/certificates/2018-12.pdf"
+  },
+  "journals/apjee/2018/13/": {
+    "certificate": "journals/apjee/certificates/2018-13.pdf"
+  },
+  "journals/apjee/2018/14/": {
+    "certificate": "journals/apjee/certificates/2018-14.pdf"
+  },
+  "journals/apjee/2018/15/": {
+    "certificate": "journals/apjee/certificates/2018-15.pdf"
+  },
+  "journals/apjee/2019/1/": {
+    "certificate": "journals/apjee/certificates/2019-1.pdf"
+  },
+  "journals/apjee/2019/2/": {
+    "certificate": "journals/apjee/certificates/2019-2.pdf"
+  },
+  "journals/apjee/2019/3/": {
+    "certificate": "journals/apjee/certificates/2019-3.pdf"
+  },
+  "journals/apjee/2019/4/": {
+    "certificate": "journals/apjee/certificates/2019-4.pdf"
+  },
+  "journals/apjee/2019/5/": {
+    "certificate": "journals/apjee/certificates/2019-5.pdf"
+  },
+  "journals/apjee/2019/6/": {
+    "certificate": "journals/apjee/certificates/2019-6.pdf"
+  },
+  "journals/apjee/2019/7/": {
+    "certificate": "journals/apjee/certificates/2019-7.pdf"
+  },
+  "journals/apjee/2019/8/": {
+    "certificate": "journals/apjee/certificates/2019-8.pdf"
+  },
+  "journals/apjee/2019/9/": {
+    "certificate": "journals/apjee/certificates/2019-9.pdf"
+  },
+  "journals/apjee/2019/10/": {
+    "certificate": "journals/apjee/certificates/2019-10.pdf"
+  },
+  "journals/apjee/2019/11/": {
+    "certificate": "journals/apjee/certificates/2019-11.pdf"
+  },
+  "journals/apjee/2019/12/": {
+    "certificate": "journals/apjee/certificates/2019-12.pdf"
+  },
+  "journals/apjee/2019/13/": {
+    "certificate": "journals/apjee/certificates/2019-13.pdf"
+  },
+  "journals/apjee/2020/1/": {
+    "certificate": "journals/apjee/certificates/2020-1.pdf"
+  },
+  "journals/apjee/2020/2/": {
+    "certificate": "journals/apjee/certificates/2020-2.pdf"
+  },
+  "journals/apjee/2020/3/": {
+    "certificate": "journals/apjee/certificates/2020-3.pdf"
+  },
+  "journals/apjee/2020/4/": {
+    "certificate": "journals/apjee/certificates/2020-4.pdf"
+  },
+  "journals/apjee/2020/5/": {
+    "certificate": "journals/apjee/certificates/2020-5.pdf"
+  },
+  "journals/apjee/2020/6/": {
+    "certificate": "journals/apjee/certificates/2020-6.pdf"
+  },
+  "journals/apjee/2020/7/": {
+    "certificate": "journals/apjee/certificates/2020-7.pdf"
+  },
+  "journals/apjee/2020/8/": {
+    "certificate": "journals/apjee/certificates/2020-8.pdf"
+  },
+  "journals/apjee/2020/9/": {
+    "certificate": "journals/apjee/certificates/2020-9.pdf"
+  },
+  "journals/apjee/2020/10/": {
+    "certificate": "journals/apjee/certificates/2020-10.pdf"
+  },
+  "journals/apjee/2020/11/": {
+    "certificate": "journals/apjee/certificates/2020-11.pdf"
+  },
+  "journals/apjee/2020/12/": {
+    "certificate": "journals/apjee/certificates/2020-12.pdf"
+  },
+  "journals/apjee/2020/13/": {
+    "certificate": "journals/apjee/certificates/2020-13.pdf"
+  },
+  "journals/apjee/2021/1/": {
+    "certificate": "journals/apjee/certificates/2021-1.pdf"
+  },
+  "journals/apjee/2021/2/": {
+    "certificate": "journals/apjee/certificates/2021-2.pdf"
+  },
+  "journals/apjee/2021/3/": {
+    "certificate": "journals/apjee/certificates/2021-3.pdf"
+  },
+  "journals/apjee/2021/4/": {
+    "certificate": "journals/apjee/certificates/2021-4.pdf"
+  },
+  "journals/apjee/2021/5/": {
+    "certificate": "journals/apjee/certificates/2021-5.pdf"
+  },
+  "journals/apjee/2021/6/": {
+    "certificate": "journals/apjee/certificates/2021-6.pdf"
+  },
+  "journals/apjee/2021/7/": {
+    "certificate": "journals/apjee/certificates/2021-7.pdf"
+  },
+  "journals/apjee/2021/8/": {
+    "certificate": "journals/apjee/certificates/2021-8.pdf"
+  },
+  "journals/apjee/2021/9/": {
+    "certificate": "journals/apjee/certificates/2021-9.pdf"
+  },
+  "journals/apjee/2022/1/": {
+    "certificate": "journals/apjee/certificates/2022-1.pdf"
+  },
+  "journals/apjee/2022/2/": {
+    "certificate": "journals/apjee/certificates/2022-2.pdf"
+  },
+  "journals/apjee/2022/3/": {
+    "certificate": "journals/apjee/certificates/2022-3.pdf"
+  },
+  "journals/apjee/2022/4/": {
+    "certificate": "journals/apjee/certificates/2022-4.pdf"
+  },
+  "journals/apjee/2022/5/": {
+    "certificate": "journals/apjee/certificates/2022-5.pdf"
+  },
+  "journals/apjee/2022/6/": {
+    "certificate": "journals/apjee/certificates/2022-6.pdf"
+  },
+  "journals/apjee/2022/7/": {
+    "certificate": "journals/apjee/certificates/2022-7.pdf"
+  },
+  "journals/apjee/2022/8/": {
+    "certificate": "journals/apjee/certificates/2022-8.pdf"
+  },
+  "journals/apjee/2022/9/": {
+    "certificate": "journals/apjee/certificates/2022-9.pdf"
+  },
+  "journals/apjee/2022/10/": {
+    "certificate": "journals/apjee/certificates/2022-10.pdf"
+  },
+  "journals/apjee/2022/11/": {
+    "certificate": "journals/apjee/certificates/2022-11.pdf"
+  },
+  "journals/apjee/2022/12/": {
+    "certificate": "journals/apjee/certificates/2022-12.pdf"
+  },
+  "journals/apjee/2023/1/": {
+    "certificate": "journals/apjee/certificates/2023-1.pdf"
+  },
+  "journals/apjee/2023/2/": {
+    "certificate": "journals/apjee/certificates/2023-2.pdf"
+  },
+  "journals/apjee/2023/3/": {
+    "certificate": "journals/apjee/certificates/2023-3.pdf"
+  },
+  "journals/apjee/2023/4/": {
+    "certificate": "journals/apjee/certificates/2023-4.pdf"
+  },
+  "journals/apjee/2024/1/": {
+    "certificate": "journals/apjee/certificates/2024-1.pdf"
+  },
+  "journals/apjee/2025/1/": {
+    "certificate": "journals/apjee/certificates/2025-1.pdf"
+  },
+  "journals/abcjar/2012/1/": {
+    "certificate": "journals/abcjar/certificates/2012-1.pdf"
+  },
+  "journals/abcjar/2012/2/": {
+    "certificate": "journals/abcjar/certificates/2012-2.pdf"
+  },
+  "journals/abcjar/2012/3/": {
+    "certificate": "journals/abcjar/certificates/2012-3.pdf"
+  },
+  "journals/abcjar/2012/4/": {
+    "certificate": "journals/abcjar/certificates/2012-4.pdf"
+  },
+  "journals/abcjar/2012/5/": {
+    "certificate": "journals/abcjar/certificates/2012-5.pdf"
+  },
+  "journals/abcjar/2012/6/": {
+    "certificate": "journals/abcjar/certificates/2012-6.pdf"
+  },
+  "journals/abcjar/2012/7/": {
+    "certificate": "journals/abcjar/certificates/2012-7.pdf"
+  },
+  "journals/abcjar/2012/8/": {
+    "certificate": "journals/abcjar/certificates/2012-8.pdf"
+  },
+  "journals/abcjar/2012/9/": {
+    "certificate": "journals/abcjar/certificates/2012-9.pdf"
+  },
+  "journals/abcjar/2012/10/": {
+    "certificate": "journals/abcjar/certificates/2012-10.pdf"
+  },
+  "journals/abcjar/2012/11/": {
+    "certificate": "journals/abcjar/certificates/2012-11.pdf"
+  },
+  "journals/abcjar/2012/12/": {
+    "certificate": "journals/abcjar/certificates/2012-12.pdf"
+  },
+  "journals/abcjar/2012/13/": {
+    "certificate": "journals/abcjar/certificates/2012-13.pdf"
+  },
+  "journals/abcjar/2013/1/": {
+    "certificate": "journals/abcjar/certificates/2013-1.pdf"
+  },
+  "journals/abcjar/2013/2/": {
+    "certificate": "journals/abcjar/certificates/2013-2.pdf"
+  },
+  "journals/abcjar/2013/3/": {
+    "certificate": "journals/abcjar/certificates/2013-3.pdf"
+  },
+  "journals/abcjar/2013/4/": {
+    "certificate": "journals/abcjar/certificates/2013-4.pdf"
+  },
+  "journals/abcjar/2013/5/": {
+    "certificate": "journals/abcjar/certificates/2013-5.pdf"
+  },
+  "journals/abcjar/2013/6/": {
+    "certificate": "journals/abcjar/certificates/2013-6.pdf"
+  },
+  "journals/abcjar/2013/7/": {
+    "certificate": "journals/abcjar/certificates/2013-7.pdf"
+  },
+  "journals/abcjar/2013/8/": {
+    "certificate": "journals/abcjar/certificates/2013-8.pdf"
+  },
+  "journals/abcjar/2013/9/": {
+    "certificate": "journals/abcjar/certificates/2013-9.pdf"
+  },
+  "journals/abcjar/2013/10/": {
+    "certificate": "journals/abcjar/certificates/2013-10.pdf"
+  },
+  "journals/abcjar/2013/11/": {
+    "certificate": "journals/abcjar/certificates/2013-11.pdf"
+  },
+  "journals/abcjar/2013/12/": {
+    "certificate": "journals/abcjar/certificates/2013-12.pdf"
+  },
+  "journals/abcjar/2014/1/": {
+    "certificate": "journals/abcjar/certificates/2014-1.pdf"
+  },
+  "journals/abcjar/2014/2/": {
+    "certificate": "journals/abcjar/certificates/2014-2.pdf"
+  },
+  "journals/abcjar/2014/3/": {
+    "certificate": "journals/abcjar/certificates/2014-3.pdf"
+  },
+  "journals/abcjar/2014/4/": {
+    "certificate": "journals/abcjar/certificates/2014-4.pdf"
+  },
+  "journals/abcjar/2014/5/": {
+    "certificate": "journals/abcjar/certificates/2014-5.pdf"
+  },
+  "journals/abcjar/2014/6/": {
+    "certificate": "journals/abcjar/certificates/2014-6.pdf"
+  },
+  "journals/abcjar/2014/7/": {
+    "certificate": "journals/abcjar/certificates/2014-7.pdf"
+  },
+  "journals/abcjar/2014/8/": {
+    "certificate": "journals/abcjar/certificates/2014-8.pdf"
+  },
+  "journals/abcjar/2014/9/": {
+    "certificate": "journals/abcjar/certificates/2014-9.pdf"
+  },
+  "journals/abcjar/2014/10/": {
+    "certificate": "journals/abcjar/certificates/2014-10.pdf"
+  },
+  "journals/abcjar/2014/11/": {
+    "certificate": "journals/abcjar/certificates/2014-11.pdf"
+  },
+  "journals/abcjar/2014/12/": {
+    "certificate": "journals/abcjar/certificates/2014-12.pdf"
+  },
+  "journals/abcjar/2014/13/": {
+    "certificate": "journals/abcjar/certificates/2014-13.pdf"
+  },
+  "journals/abcjar/2014/14/": {
+    "certificate": "journals/abcjar/certificates/2014-14.pdf"
+  },
+  "journals/abcjar/2014/15/": {
+    "certificate": "journals/abcjar/certificates/2014-15.pdf"
+  },
+  "journals/abcjar/2015/1/": {
+    "certificate": "journals/abcjar/certificates/2015-1.pdf"
+  },
+  "journals/abcjar/2015/2/": {
+    "certificate": "journals/abcjar/certificates/2015-2.pdf"
+  },
+  "journals/abcjar/2015/3/": {
+    "certificate": "journals/abcjar/certificates/2015-3.pdf"
+  },
+  "journals/abcjar/2015/4/": {
+    "certificate": "journals/abcjar/certificates/2015-4.pdf"
+  },
+  "journals/abcjar/2015/5/": {
+    "certificate": "journals/abcjar/certificates/2015-5.pdf"
+  },
+  "journals/abcjar/2015/6/": {
+    "certificate": "journals/abcjar/certificates/2015-6.pdf"
+  },
+  "journals/abcjar/2015/7/": {
+    "certificate": "journals/abcjar/certificates/2015-7.pdf"
+  },
+  "journals/abcjar/2015/8/": {
+    "certificate": "journals/abcjar/certificates/2015-8.pdf"
+  },
+  "journals/abcjar/2015/9/": {
+    "certificate": "journals/abcjar/certificates/2015-9.pdf"
+  },
+  "journals/abcjar/2015/10/": {
+    "certificate": "journals/abcjar/certificates/2015-10.pdf"
+  },
+  "journals/abcjar/2015/11/": {
+    "certificate": "journals/abcjar/certificates/2015-11.pdf"
+  },
+  "journals/abcjar/2015/12/": {
+    "certificate": "journals/abcjar/certificates/2015-12.pdf"
+  },
+  "journals/abcjar/2015/13/": {
+    "certificate": "journals/abcjar/certificates/2015-13.pdf"
+  },
+  "journals/abcjar/2015/14/": {
+    "certificate": "journals/abcjar/certificates/2015-14.pdf"
+  },
+  "journals/abcjar/2016/1/": {
+    "certificate": "journals/abcjar/certificates/2016-1.pdf"
+  },
+  "journals/abcjar/2016/2/": {
+    "certificate": "journals/abcjar/certificates/2016-2.pdf"
+  },
+  "journals/abcjar/2016/3/": {
+    "certificate": "journals/abcjar/certificates/2016-3.pdf"
+  },
+  "journals/abcjar/2016/4/": {
+    "certificate": "journals/abcjar/certificates/2016-4.pdf"
+  },
+  "journals/abcjar/2016/5/": {
+    "certificate": "journals/abcjar/certificates/2016-5.pdf"
+  },
+  "journals/abcjar/2016/6/": {
+    "certificate": "journals/abcjar/certificates/2016-6.pdf"
+  },
+  "journals/abcjar/2016/7/": {
+    "certificate": "journals/abcjar/certificates/2016-7.pdf"
+  },
+  "journals/abcjar/2016/8/": {
+    "certificate": "journals/abcjar/certificates/2016-8.pdf"
+  },
+  "journals/abcjar/2016/9/": {
+    "certificate": "journals/abcjar/certificates/2016-9.pdf"
+  },
+  "journals/abcjar/2016/10/": {
+    "certificate": "journals/abcjar/certificates/2016-10.pdf"
+  },
+  "journals/abcjar/2016/11/": {
+    "certificate": "journals/abcjar/certificates/2016-11.pdf"
+  },
+  "journals/abcjar/2016/12/": {
+    "certificate": "journals/abcjar/certificates/2016-12.pdf"
+  },
+  "journals/abcjar/2016/13/": {
+    "certificate": "journals/abcjar/certificates/2016-13.pdf"
+  },
+  "journals/abcjar/2017/1/": {
+    "certificate": "journals/abcjar/certificates/2017-1.pdf"
+  },
+  "journals/abcjar/2017/2/": {
+    "certificate": "journals/abcjar/certificates/2017-2.pdf"
+  },
+  "journals/abcjar/2017/3/": {
+    "certificate": "journals/abcjar/certificates/2017-3.pdf"
+  },
+  "journals/abcjar/2017/4/": {
+    "certificate": "journals/abcjar/certificates/2017-4.pdf"
+  },
+  "journals/abcjar/2017/5/": {
+    "certificate": "journals/abcjar/certificates/2017-5.pdf"
+  },
+  "journals/abcjar/2017/6/": {
+    "certificate": "journals/abcjar/certificates/2017-6.pdf"
+  },
+  "journals/abcjar/2017/7/": {
+    "certificate": "journals/abcjar/certificates/2017-7.pdf"
+  },
+  "journals/abcjar/2017/8/": {
+    "certificate": "journals/abcjar/certificates/2017-8.pdf"
+  },
+  "journals/abcjar/2017/9/": {
+    "certificate": "journals/abcjar/certificates/2017-9.pdf"
+  },
+  "journals/abcjar/2017/10/": {
+    "certificate": "journals/abcjar/certificates/2017-10.pdf"
+  },
+  "journals/abcjar/2017/11/": {
+    "certificate": "journals/abcjar/certificates/2017-11.pdf"
+  },
+  "journals/abcjar/2017/12/": {
+    "certificate": "journals/abcjar/certificates/2017-12.pdf"
+  },
+  "journals/abcjar/2018/1/": {
+    "certificate": "journals/abcjar/certificates/2018-1.pdf"
+  },
+  "journals/abcjar/2018/2/": {
+    "certificate": "journals/abcjar/certificates/2018-2.pdf"
+  },
+  "journals/abcjar/2018/3/": {
+    "certificate": "journals/abcjar/certificates/2018-3.pdf"
+  },
+  "journals/abcjar/2018/4/": {
+    "certificate": "journals/abcjar/certificates/2018-4.pdf"
+  },
+  "journals/abcjar/2018/5/": {
+    "certificate": "journals/abcjar/certificates/2018-5.pdf"
+  },
+  "journals/abcjar/2018/6/": {
+    "certificate": "journals/abcjar/certificates/2018-6.pdf"
+  },
+  "journals/abcjar/2018/7/": {
+    "certificate": "journals/abcjar/certificates/2018-7.pdf"
+  },
+  "journals/abcjar/2018/8/": {
+    "certificate": "journals/abcjar/certificates/2018-8.pdf"
+  },
+  "journals/abcjar/2018/9/": {
+    "certificate": "journals/abcjar/certificates/2018-9.pdf"
+  },
+  "journals/abcjar/2018/10/": {
+    "certificate": "journals/abcjar/certificates/2018-10.pdf"
+  },
+  "journals/abcjar/2018/11/": {
+    "certificate": "journals/abcjar/certificates/2018-11.pdf"
+  },
+  "journals/abcjar/2018/12/": {
+    "certificate": "journals/abcjar/certificates/2018-12.pdf"
+  },
+  "journals/abcjar/2018/13/": {
+    "certificate": "journals/abcjar/certificates/2018-13.pdf"
+  },
+  "journals/abcjar/2018/14/": {
+    "certificate": "journals/abcjar/certificates/2018-14.pdf"
+  },
+  "journals/abcjar/2018/15/": {
+    "certificate": "journals/abcjar/certificates/2018-15.pdf"
+  },
+  "journals/abcjar/2019/1/": {
+    "certificate": "journals/abcjar/certificates/2019-1.pdf"
+  },
+  "journals/abcjar/2019/2/": {
+    "certificate": "journals/abcjar/certificates/2019-2.pdf"
+  },
+  "journals/abcjar/2019/3/": {
+    "certificate": "journals/abcjar/certificates/2019-3.pdf"
+  },
+  "journals/abcjar/2019/4/": {
+    "certificate": "journals/abcjar/certificates/2019-4.pdf"
+  },
+  "journals/abcjar/2019/5/": {
+    "certificate": "journals/abcjar/certificates/2019-5.pdf"
+  },
+  "journals/abcjar/2019/6/": {
+    "certificate": "journals/abcjar/certificates/2019-6.pdf"
+  },
+  "journals/abcjar/2019/7/": {
+    "certificate": "journals/abcjar/certificates/2019-7.pdf"
+  },
+  "journals/abcjar/2019/8/": {
+    "certificate": "journals/abcjar/certificates/2019-8.pdf"
+  },
+  "journals/abcjar/2019/9/": {
+    "certificate": "journals/abcjar/certificates/2019-9.pdf"
+  },
+  "journals/abcjar/2019/10/": {
+    "certificate": "journals/abcjar/certificates/2019-10.pdf"
+  },
+  "journals/abcjar/2019/11/": {
+    "certificate": "journals/abcjar/certificates/2019-11.pdf"
+  },
+  "journals/abcjar/2019/12/": {
+    "certificate": "journals/abcjar/certificates/2019-12.pdf"
+  },
+  "journals/abcjar/2019/13/": {
+    "certificate": "journals/abcjar/certificates/2019-13.pdf"
+  },
+  "journals/abcjar/2020/1/": {
+    "certificate": "journals/abcjar/certificates/2020-1.pdf"
+  },
+  "journals/abcjar/2020/2/": {
+    "certificate": "journals/abcjar/certificates/2020-2.pdf"
+  },
+  "journals/abcjar/2020/3/": {
+    "certificate": "journals/abcjar/certificates/2020-3.pdf"
+  },
+  "journals/abcjar/2020/4/": {
+    "certificate": "journals/abcjar/certificates/2020-4.pdf"
+  },
+  "journals/abcjar/2020/5/": {
+    "certificate": "journals/abcjar/certificates/2020-5.pdf"
+  },
+  "journals/abcjar/2020/6/": {
+    "certificate": "journals/abcjar/certificates/2020-6.pdf"
+  },
+  "journals/abcjar/2020/7/": {
+    "certificate": "journals/abcjar/certificates/2020-7.pdf"
+  },
+  "journals/abcjar/2020/8/": {
+    "certificate": "journals/abcjar/certificates/2020-8.pdf"
+  },
+  "journals/abcjar/2020/9/": {
+    "certificate": "journals/abcjar/certificates/2020-9.pdf"
+  },
+  "journals/abcjar/2020/10/": {
+    "certificate": "journals/abcjar/certificates/2020-10.pdf"
+  },
+  "journals/abcjar/2020/11/": {
+    "certificate": "journals/abcjar/certificates/2020-11.pdf"
+  },
+  "journals/abcjar/2020/12/": {
+    "certificate": "journals/abcjar/certificates/2020-12.pdf"
+  },
+  "journals/abcjar/2020/13/": {
+    "certificate": "journals/abcjar/certificates/2020-13.pdf"
+  },
+  "journals/abcjar/2020/14/": {
+    "certificate": "journals/abcjar/certificates/2020-14.pdf"
+  },
+  "journals/abcjar/2021/1/": {
+    "certificate": "journals/abcjar/certificates/2021-1.pdf"
+  },
+  "journals/abcjar/2021/2/": {
+    "certificate": "journals/abcjar/certificates/2021-2.pdf"
+  },
+  "journals/abcjar/2021/3/": {
+    "certificate": "journals/abcjar/certificates/2021-3.pdf"
+  },
+  "journals/abcjar/2021/4/": {
+    "certificate": "journals/abcjar/certificates/2021-4.pdf"
+  },
+  "journals/abcjar/2021/5/": {
+    "certificate": "journals/abcjar/certificates/2021-5.pdf"
+  },
+  "journals/abcjar/2021/6/": {
+    "certificate": "journals/abcjar/certificates/2021-6.pdf"
+  },
+  "journals/abcjar/2021/7/": {
+    "certificate": "journals/abcjar/certificates/2021-7.pdf"
+  },
+  "journals/abcjar/2021/8/": {
+    "certificate": "journals/abcjar/certificates/2021-8.pdf"
+  },
+  "journals/abcjar/2021/9/": {
+    "certificate": "journals/abcjar/certificates/2021-9.pdf"
+  },
+  "journals/abcjar/2021/10/": {
+    "certificate": "journals/abcjar/certificates/2021-10.pdf"
+  },
+  "journals/abcjar/2021/11/": {
+    "certificate": "journals/abcjar/certificates/2021-11.pdf"
+  },
+  "journals/abcjar/2021/12/": {
+    "certificate": "journals/abcjar/certificates/2021-12.pdf"
+  },
+  "journals/abcjar/2021/13/": {
+    "certificate": "journals/abcjar/certificates/2021-13.pdf"
+  },
+  "journals/abcjar/2021/14/": {
+    "certificate": "journals/abcjar/certificates/2021-14.pdf"
+  },
+  "journals/abcjar/2022/1/": {
+    "certificate": "journals/abcjar/certificates/2022-1.pdf"
+  },
+  "journals/abcjar/2022/2/": {
+    "certificate": "journals/abcjar/certificates/2022-2.pdf"
+  },
+  "journals/abcjar/2022/3/": {
+    "certificate": "journals/abcjar/certificates/2022-3.pdf"
+  },
+  "journals/abcjar/2022/4/": {
+    "certificate": "journals/abcjar/certificates/2022-4.pdf"
+  },
+  "journals/abcjar/2022/5/": {
+    "certificate": "journals/abcjar/certificates/2022-5.pdf"
+  },
+  "journals/abcjar/2022/6/": {
+    "certificate": "journals/abcjar/certificates/2022-6.pdf"
+  },
+  "journals/abcjar/2022/7/": {
+    "certificate": "journals/abcjar/certificates/2022-7.pdf"
+  },
+  "journals/abcjar/2022/8/": {
+    "certificate": "journals/abcjar/certificates/2022-8.pdf"
+  },
+  "journals/abcjar/2022/9/": {
+    "certificate": "journals/abcjar/certificates/2022-9.pdf"
+  },
+  "journals/abcjar/2022/10/": {
+    "certificate": "journals/abcjar/certificates/2022-10.pdf"
+  },
+  "journals/abcjar/2022/11/": {
+    "certificate": "journals/abcjar/certificates/2022-11.pdf"
+  },
+  "journals/abcjar/2023/1/": {
+    "certificate": "journals/abcjar/certificates/2023-1.pdf"
+  },
+  "journals/abcjar/2023/2/": {
+    "certificate": "journals/abcjar/certificates/2023-2.pdf"
+  },
+  "journals/abcjar/2023/3/": {
+    "certificate": "journals/abcjar/certificates/2023-3.pdf"
+  },
+  "journals/abcjar/2023/4/": {
+    "certificate": "journals/abcjar/certificates/2023-4.pdf"
+  },
+  "journals/abcjar/2023/5/": {
+    "certificate": "journals/abcjar/certificates/2023-5.pdf"
+  },
+  "journals/abcjar/2023/6/": {
+    "certificate": "journals/abcjar/certificates/2023-6.pdf"
+  },
+  "journals/abcjar/2024/1/": {
+    "certificate": "journals/abcjar/certificates/2024-1.pdf"
+  },
+  "journals/abcjar/2024/2/": {
+    "certificate": "journals/abcjar/certificates/2024-2.pdf"
+  },
+  "journals/abcjar/2024/3/": {
+    "certificate": "journals/abcjar/certificates/2024-3.pdf"
+  },
+  "journals/abcjar/2024/4/": {
+    "certificate": "journals/abcjar/certificates/2024-4.pdf"
+  },
+  "journals/abcjar/2024/5/": {
+    "certificate": "journals/abcjar/certificates/2024-5.pdf"
+  },
+  "journals/abcjar/2025/1/": {
+    "certificate": "journals/abcjar/certificates/2025-1.pdf"
+  },
+  "journals/abcjar/2025/2/": {
+    "certificate": "journals/abcjar/certificates/2025-2.pdf"
+  },
+  "journals/abcjar/2026/1/": {
+    "certificate": "journals/abcjar/certificates/2026-1.pdf"
+  },
+  "journals/abcjar/2026/2/": {
+    "certificate": "journals/abcjar/certificates/2026-2.pdf"
+  }
+}
