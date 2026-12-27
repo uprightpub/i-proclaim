@@ -227,3 +227,43 @@ if (!document.querySelector("[data-site-header]")) {
     if (location.hash === "#references") references.scrollIntoView();
   }
 }
+
+// Add article resources when the publisher has recorded their destinations.
+const pdfButton = document.querySelector(".article-reader a.reader-pdf");
+if (pdfButton && articleTitle) {
+  const siteRoot = new URL("../../", document.currentScript.src);
+  const articleUrl = new URL(location.href);
+  const articlePath = articleUrl.pathname.slice(siteRoot.pathname.length)
+    .replace(/index\.html$/, "").replace(/\/?$/, "/");
+  const resourcesUrl = new URL("article-resources.json", document.currentScript.src);
+
+  fetch(resourcesUrl).then((response) => {
+    if (!response.ok) return null;
+    return response.json();
+  }).then((resources) => {
+    const record = resources?.[articlePath];
+    if (!record) return;
+
+    if (doiRow && /^[1-9][0-9]*$/.test(record.zenodoRecord)) {
+      const zenodo = document.createElement("a");
+      zenodo.className = "scholar-search-link";
+      zenodo.href = "https://zenodo.org/records/" + record.zenodoRecord;
+      zenodo.target = "_blank";
+      zenodo.rel = "noopener noreferrer";
+      zenodo.textContent = "View on Zenodo";
+      doiRow.append(zenodo);
+    }
+
+    if (typeof record.certificate === "string" &&
+        /^journals\/(abcjar|ajhal|apjee|gdeb)\/certificates\/[A-Za-z0-9_-]+\.pdf$/.test(record.certificate)) {
+      const certificate = document.createElement("a");
+      certificate.className = "reader-pdf";
+      certificate.href = new URL(record.certificate, siteRoot).href;
+      certificate.download = "";
+      certificate.textContent = "Download Certificate";
+      pdfButton.after(" ", certificate);
+    }
+  }).catch(() => {
+    // The article and its existing links remain available without optional resources.
+  });
+}
