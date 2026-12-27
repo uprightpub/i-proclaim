@@ -31,7 +31,6 @@ jobs:
           import sys
           from collections import Counter
           from hashlib import file_digest, md5
-          from html import unescape
           from pathlib import Path
           from runpy import run_path
           from urllib.parse import urljoin
@@ -46,7 +45,7 @@ jobs:
           
           
           def plain(html):
-              return " ".join(unescape(re.sub(r"<[^>]*>", " ", html)).split())
+              return archive["normalize_html"](html)
           
           
           def record_checks(session, record_id, metadata, pdf):
