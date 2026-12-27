@@ -5,6 +5,9 @@ from html import escape
 from pathlib import Path
 from urllib.parse import quote
 
+from reportlab.graphics import renderPDF
+from reportlab.graphics.barcode.qr import QrCodeWidget
+from reportlab.graphics.shapes import Drawing
 from reportlab.lib.colors import HexColor
 from reportlab.lib.enums import TA_CENTER
 from reportlab.lib.pagesizes import A4, landscape
@@ -73,8 +76,21 @@ def make_certificate(article, destination):
         publication += "  ·  DOI " + doi
     paragraph(pdf, publication, "CertificateSans", 12, 112, 26, accent)
     article_url = "https://i-proclaim.com/" + quote(article["url"], safe="/")
-    paragraph(pdf, article_url, "CertificateSans", 11, 77, 21, muted)
-    pdf.linkURL(article_url, (85, 56, width - 85, 79), relative=0)
+    _, _, year, serial = article["url"].strip("/").split("/")
+    certificate_id = f'{article["journal"]}-{year}-{int(serial):03d}'
+    pdf.setFont("CertificateSans", 8.5)
+    pdf.setFillColor(muted)
+    pdf.drawString(55, 72, f"Certificate ID: {certificate_id}")
+    pdf.drawString(55, 56, "Generated from the journal archive; no manual signature implied.")
+    pdf.drawRightString(width - 130, 72, "Verify publication at")
+    pdf.drawRightString(width - 130, 56, article_url)
+    pdf.linkURL(article_url, (width - 420, 50, width - 130, 80), relative=0)
+    qr = QrCodeWidget(article_url)
+    qr.barWidth = qr.barHeight = 64
+    drawing = Drawing(64, 64)
+    drawing.add(qr)
+    renderPDF.draw(drawing, pdf, width - 121, 42)
+    pdf.linkURL(article_url, (width - 121, 42, width - 57, 106), relative=0)
     pdf.showPage()
     pdf.save()
 
