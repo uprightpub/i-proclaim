@@ -162,7 +162,8 @@ def preserve(session, metadata, pdf):
 
 
 def normalize_html(value):
-    return " ".join(unescape(re.sub(r"<[^>]+>", " ", value)).split())
+    plain = " ".join(unescape(re.sub(r"<[^>]+>", " ", value)).split())
+    return plain.translate(str.maketrans("‘’“”", "\u0027\u0027\u0022\u0022"))
 
 
 def verify_record(session, record_id, metadata, pdf):
