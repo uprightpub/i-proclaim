@@ -1,0 +1,159 @@
+name: Verify live Zenodo preservation
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/verify-zenodo.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: verify-zenodo
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: |
+          python3 -m pip install requests playwright
+          python3 -m playwright install --with-deps chromium
+      - name: Check original DOI, journal Abstract, PDF checksum and live link
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import re
+          import sys
+          from collections import Counter
+          from hashlib import file_digest, md5
+          from html import unescape
+          from pathlib import Path
+          from runpy import run_path
+          from urllib.parse import urljoin
+          
+          import requests
+          from playwright.sync_api import sync_playwright
+          
+          archive = run_path(".github/scripts/archive-on-zenodo.py")
+          SITE = archive["SITE"]
+          API = archive["API"]
+          MANIFEST = archive["MANIFEST"]
+          
+          
+          def plain(html):
+              return " ".join(unescape(re.sub(r"<[^>]*>", " ", html)).split())
+          
+          
+          def verify_record(session, record_id, metadata, pdf):
+              record = archive["api"](session, "GET", f"{API}/records/{record_id}")
+              saved = record.get("metadata", {})
+              if record.get("id") != record_id:
+                  raise ValueError("Zenodo returned a different record ID")
+              if (record.get("doi") or saved.get("doi") or "").casefold() != metadata["doi"]:
+                  raise ValueError("Original DOI differs in Zenodo")
+              abstract_html, separator, _ = metadata["description"].rpartition("<p>Published in ")
+              expected = plain(abstract_html) if separator else ""
+              if not expected:
+                  raise ValueError("Journal Abstract is missing")
+              if expected not in plain(saved.get("description") or ""):
+                  raise ValueError("Zenodo description is missing the journal Abstract")
+              with pdf.open("rb") as handle:
+                  checksum = "md5:" + file_digest(handle, lambda: md5(usedforsecurity=False)).hexdigest()
+              if saved.get("access_right") != "open":
+                  raise ValueError("Zenodo record is not publicly accessible")
+              if not any(
+                  file.get("key", "").lower().endswith(".pdf")
+                  and file.get("checksum", "").lower() == checksum
+                  and file.get("size") == pdf.stat().st_size
+                  for file in record.get("files", [])
+              ):
+                  raise ValueError("Zenodo PDF is missing or differs from the publisher PDF")
+          
+          
+          def verify_page(page, route, record_id, doi, abstract_html):
+              url = urljoin(SITE, route)
+              response = page.goto(url, wait_until="domcontentloaded", timeout=20000)
+              if response is None or not response.ok or page.url != url:
+                  raise ValueError("Live article URL is unavailable")
+              citation = page.locator('meta[name="citation_doi"]').get_attribute("content", timeout=5000)
+              if citation.strip().casefold() != doi:
+                  raise ValueError("Live article DOI differs")
+              if plain(archive["article_abstract"](response.text())) != plain(abstract_html):
+                  raise ValueError("Live and source journal Abstract differ")
+              link = page.get_by_role("link", name="View on Zenodo", exact=True)
+              if link.get_attribute("href", timeout=7000) != f"https://zenodo.org/records/{record_id}":
+                  raise ValueError("Live article links to a different Zenodo record")
+          
+          
+          def main():
+              token = os.environ.get("ZENODO_TOKEN")
+              if not token:
+                  raise RuntimeError("ZENODO_TOKEN is missing")
+              entries = json.loads(Path("journal-search-data.json").read_text(encoding="utf-8"))
+              local = json.loads(MANIFEST.read_text(encoding="utf-8"))
+              response = requests.get(urljoin(SITE, MANIFEST.as_posix()), timeout=30)
+              response.raise_for_status()
+              live = response.json()
+              counts = {journal: Counter() for journal in sorted(archive["JOURNALS"])}
+              exceptions = []
+              seen = set()
+              with requests.Session() as session, sync_playwright() as playwright:
+                  session.headers.update({
+                      "Authorization": "Bearer " + token,
+                      "User-Agent": "i-Proclaim Preservation Audit (+https://i-proclaim.com/; support@i-proclaim.com)",
+                  })
+                  browser = playwright.chromium.launch()
+                  page = browser.new_page()
+                  page.route("**/*", lambda route: (
+                      route.abort() if route.request.resource_type in {"image", "font", "media", "stylesheet"}
+                      or route.request.url.endswith(".pdf") else route.continue_()
+                  ))
+                  for entry in entries:
+                      journal, route = entry["journal"], entry["url"]
+                      if journal not in counts or entry["type"] == "Journal":
+                          continue
+                      count = counts[journal]
+                      if entry["type"] != "Research article":
+                          exceptions.append([journal, route, entry.get("doi"), entry["type"]])
+                          continue
+                      count["indexed"] += 1
+                      record_id = local.get(route, {}).get("zenodoRecord")
+                      live_id = live.get(route, {}).get("zenodoRecord")
+                      count["mapped"] += bool(record_id)
+                      count["live"] += bool(live_id)
+                      try:
+                          metadata, pdf = archive["publication"](entry)
+                          if metadata["doi"] in seen:
+                              raise ValueError("Duplicate DOI in article index")
+                          seen.add(metadata["doi"])
+                          count["eligible"] += 1
+                          if not record_id:
+                              count["missing"] += 1
+                              continue
+                          if type(record_id) is not int or record_id <= 0:
+                              raise ValueError("Invalid Zenodo record ID")
+                          if live_id != record_id:
+                              raise ValueError("Live manifest differs from the repository mapping")
+                          verify_record(session, record_id, metadata, pdf)
+                          abstract, _, _ = metadata["description"].rpartition("<p>Published in ")
+                          verify_page(page, route, record_id, metadata["doi"], abstract)
+                          count["verified"] += 1
+                          print(f"Verified {journal} {route} {metadata['doi']} {record_id}", flush=True)
+                      except Exception as exc:
+                          exceptions.append([journal, route, entry.get("doi"), str(exc).splitlines()[0]])
+              for journal, count in counts.items():
+                  print(journal, " ".join(f"{key}={count[key]}"
+                                         for key in ("indexed", "eligible", "mapped", "live", "verified", "missing")))
+              for journal, route, doi, reason in exceptions:
+                  print(f"Exception {journal} {route} {doi or '(no DOI)'}: {reason}")
+              return int(any(count["indexed"] != count["verified"] for count in counts.values()))
+          
+          
+          if __name__ == "__main__":
+              sys.exit(main())
+          PY
