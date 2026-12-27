@@ -4,7 +4,7 @@ import os
 import re
 import time
 from datetime import datetime
-from html import escape
+from html import escape, unescape
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -55,6 +55,15 @@ def api(session, method, url, **kwargs):
     raise RuntimeError("Zenodo rate limit or server error persisted after retries")
 
 
+def article_abstract(html):
+    section = re.search(r'<section\b[^>]*\bclass=["\x27][^"\x27]*\babstract\b[^"\x27]*["\x27][^>]*>(.*?)</section>', html, re.I | re.S)
+    if not section:
+        return ""
+    paragraphs = re.findall(r"<p\b[^>]*>(.*?)</p>", section[1], re.I | re.S)
+    return "".join(f"<p>{escape(' '.join(unescape(re.sub(r'<[^>]+>', ' ', paragraph)).split()))}</p>"
+                   for paragraph in paragraphs if paragraph.strip())
+
+
 def publication(entry):
     route = entry["url"]
     if not re.fullmatch(r"journals/(abcjar|ajhal|apjee|gdeb)/\d{4}/\d+/", route):
@@ -101,6 +110,9 @@ def publication(entry):
             metadata["journal_" + name] = field(name)
     if field("firstpage"):
         metadata["journal_pages"] = "-".join(filter(None, (field("firstpage"), field("lastpage"))))
+    abstract = article_abstract(html)
+    if abstract:
+        metadata["description"] = abstract + metadata["description"]
     return metadata, pdf
 
 
