@@ -261,7 +261,8 @@ if (pdfButton && articleTitle) {
       const certificateUrl = new URL(record.certificate, siteRoot);
       certificateUrl.searchParams.set("v", "doi-icon");
       certificate.href = certificateUrl.href;
-      certificate.download = "";
+      certificate.target = "_blank";
+      certificate.rel = "noopener";
       certificate.textContent = "Download Certificate";
       pdfButton.after(" ", certificate);
     }
