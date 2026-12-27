@@ -1,0 +1,57 @@
+name: Backfill journal abstracts on existing GDEB records
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/backfill-gdeb-abstracts.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: gdeb-abstract-backfill
+  cancel-in-progress: false
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install requests
+      - name: Update and verify the 21 existing Zenodo descriptions
+        env:
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import runpy
+          from pathlib import Path
+
+          import requests
+
+          archive = runpy.run_path(".github/scripts/archive-on-zenodo.py")
+          targets = {"journals/gdeb/2026/1/":25679437,"journals/gdeb/2026/2/":25679549,"journals/gdeb/2012/1/":25679558,"journals/gdeb/2012/2/":25679575,"journals/gdeb/2012/3/":25679580,"journals/gdeb/2012/4/":25679584,"journals/gdeb/2012/5/":25679592,"journals/gdeb/2012/6/":25679603,"journals/gdeb/2012/7/":25679607,"journals/gdeb/2012/8/":25679610,"journals/gdeb/2012/9/":25679612,"journals/gdeb/2012/10/":25679618,"journals/gdeb/2013/1/":25679622,"journals/gdeb/2013/2/":25679625,"journals/gdeb/2013/3/":25679630,"journals/gdeb/2013/4/":25679632,"journals/gdeb/2013/5/":25679637,"journals/gdeb/2013/6/":25679642,"journals/gdeb/2013/7/":25679644,"journals/gdeb/2013/8/":25679650,"journals/gdeb/2013/9/":25679656}
+          resources = json.loads(archive["MANIFEST"].read_text())
+          articles = {entry["url"]: entry for entry in json.loads(Path("journal-search-data.json").read_text())}
+          failures = 0
+          with requests.Session() as session:
+              session.headers.update({
+                  "Authorization": "Bearer " + os.environ["ZENODO_TOKEN"],
+                  "User-Agent": "i-Proclaim Preservation/1.0 (+https://i-proclaim.com/; support@i-proclaim.com)",
+              })
+              for route, record_id in targets.items():
+                  try:
+                      if resources.get(route, {}).get("zenodoRecord") != record_id:
+                          raise ValueError("The current mapping differs from the approved existing record")
+                      article = articles[route]
+                      if article["journal"] != "GDEB" or article["type"] != "Research article":
+                          raise ValueError("The mapped article is not a GDEB research article")
+                      metadata, pdf = archive["publication"](article)
+                      archive["verify_record"](session, record_id, metadata, pdf)
+                  except (KeyError, ValueError, OSError, RuntimeError, requests.RequestException) as exc:
+                      failures += 1
+                      print(f"Exception {route} {record_id}: {exc}", flush=True)
+                  else:
+                      print(f"Verified GDEB {route} {metadata['doi']} {record_id}", flush=True)
+          print(f"GDEB abstracts verified: {len(targets) - failures}/{len(targets)}")
+          raise SystemExit(bool(failures))
+          PY
