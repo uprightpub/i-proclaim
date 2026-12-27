@@ -228,21 +228,21 @@ def main():
                 skipped.append((route, str(exc)))
                 print(f"Skipped {route}: {exc}", flush=True)
                 continue
-            existing = resources.get(route, {}).get("zenodoRecord")
+            if resources.get(route, {}).get("zenodoRecord"):
+                continue
             try:
-                record_id = existing or preserve(session, metadata, pdf)
+                record_id = preserve(session, metadata, pdf)
                 verify_record(session, record_id, metadata, pdf)
             except (RuntimeError, requests.RequestException) as exc:
                 skipped.append((route, str(exc)))
                 print(f"Unverified {route} {metadata['doi']}: {exc}", flush=True)
                 continue
             print(f"Verified {entry['journal']} {route} {metadata['doi']} -> https://zenodo.org/records/{record_id}", flush=True)
-            if not existing:
-                resources.setdefault(route, {})["zenodoRecord"] = record_id
-                MANIFEST.write_text(json.dumps(resources, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-                processed += 1
-                if limit and processed >= limit:
-                    break
+            resources.setdefault(route, {})["zenodoRecord"] = record_id
+            MANIFEST.write_text(json.dumps(resources, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+            processed += 1
+            if limit and processed >= limit:
+                break
     print(f"Verified {processed} records in this run; skipped {len(skipped)}.")
 
 
