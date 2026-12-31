@@ -45,4 +45,5 @@ layout: null
     {% endif %}
   {% endif %}
 {% endfor %}
+  <url><loc>https://i-proclaim.com/journals/gdeb/2026/3/</loc><lastmod>2026-12-31</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
