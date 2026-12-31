@@ -271,3 +271,48 @@ if (pdfButton && articleTitle) {
     // The article and its existing links remain available without optional resources.
   });
 }
+
+
+// Automatic PDF download tracking via the Cloudflare Worker.
+{
+  const articleId = location.pathname.match(/\\/(\\d+)\\/?$/)?.[1];
+  const history = document.querySelector(".download-history");
+  const tracker = "https://abcra-download-statistics.abcreorg.workers.dev";
+  const formatMonth = (month) => month;
+  async function refreshDownloadHistory() {
+    if (!articleId || !history) return;
+    const response = await fetch(tracker + "/stats/" + encodeURIComponent(articleId), { cache: "no-store" });
+    if (!response.ok) return;
+    const data = await response.json();
+    const months = data.months || {};
+    const keys = Object.keys(months).sort();
+    if (!keys.length) keys.push(new Date().toISOString().slice(0, 7));
+    history.replaceChildren(...keys.map((month) => {
+      const item = document.createElement("li");
+      const time = document.createElement("time");
+      time.dateTime = month;
+      time.textContent = formatMonth(month);
+      const progress = document.createElement("progress");
+      progress.value = Number(months[month] || 0);
+      progress.max = Math.max(1, progress.value);
+      progress.setAttribute("aria-label", "Downloads in " + month);
+      const count = document.createElement("span");
+      count.textContent = String(Number(months[month] || 0));
+      item.append(time, progress, count);
+      return item;
+    }));
+  }
+  const pdf = document.querySelector('a.reader-pdf[href*="article.pdf"]');
+  if (pdf && articleId) {
+    pdf.addEventListener("click", () => {
+      fetch(tracker + "/event", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ id: articleId }),
+        keepalive: true
+      }).then(() => setTimeout(refreshDownloadHistory, 1500)).catch(() => {});
+    }, { capture: true });
+  }
+  refreshDownloadHistory().catch(() => {});
+  window.setInterval(() => refreshDownloadHistory().catch(() => {}), 300000);
+}
