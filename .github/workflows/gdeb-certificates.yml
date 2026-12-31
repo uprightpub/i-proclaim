@@ -1,0 +1,24 @@
+name: Generate and validate GDEB certificates
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'journals/gdeb/**/index.html'
+      - 'journals/gdeb/certificates/2026-1.pdf'
+      - 'tools/generate_gdeb_certificates.py'
+permissions:
+  contents: write
+jobs:
+  certificates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: sudo apt-get update && sudo apt-get install -y libmupdf-dev
+      - run: python -m pip install pymupdf reportlab qrcode[pil]
+      - run: python tools/generate_gdeb_certificates.py
+      - uses: stefanzweifel/git-auto-commit-action@v6
+        with:
+          commit_message: 'Generate validated GDEB publication certificates'
+          file_pattern: 'journals/gdeb/certificates/*.pdf'
