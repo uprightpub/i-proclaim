@@ -255,7 +255,8 @@ if (pdfButton && articleTitle) {
     }
 
     if (typeof record.certificate === "string" &&
-        /^journals\/(abcjar|ajhal|apjee|gdeb)\/certificates\/[A-Za-z0-9_-]+\.pdf$/.test(record.certificate)) {
+        /^journals\/(abcjar|ajhal|apjee|gdeb)\/certificates\/[A-Za-z0-9_-]+\.pdf$/.test(record.certificate) &&
+        !document.querySelector(".reader-certificate")) {
       const certificate = document.createElement("a");
       certificate.className = "reader-pdf reader-certificate";
       const certificateUrl = new URL(record.certificate, siteRoot);
