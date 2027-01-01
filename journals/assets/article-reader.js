@@ -251,7 +251,7 @@ if (pdfButton && articleTitle) {
       zenodo.target = "_blank";
       zenodo.rel = "noopener noreferrer";
       zenodo.textContent = "View on Zenodo";
-      doiRow.append(zenodo);
+      doiRow.insertBefore(zenodo, doiRow.querySelector(".reader-wayback"));
     }
 
     if (typeof record.certificate === "string" &&
