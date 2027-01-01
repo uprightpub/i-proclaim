@@ -4,6 +4,7 @@ import re
 import subprocess
 import time
 from pathlib import Path
+from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
@@ -55,7 +56,13 @@ def capture(url):
     job = api("/save/", urlencode({"url": url}).encode())["job_id"]
     for _ in range(36):
         time.sleep(10)
-        result = api("/save/status/" + job)
+        try:
+            result = api("/save/status/" + job)
+        except HTTPError:
+            raise
+        except (URLError, TimeoutError) as error:
+            print(f"Wayback status temporarily unreachable ({type(error).__name__}); polling the same job again.", flush=True)
+            continue
         if result["status"] == "pending":
             continue
         if result["status"] != "success":
