@@ -275,7 +275,7 @@ if (pdfButton && articleTitle) {
 
 // Automatic PDF download tracking via the Cloudflare Worker.
 {
-  const articleId = location.pathname.match(/\\/(\\d+)\\/?$/)?.[1];
+  const articleId = location.pathname.match(/\/(\d+)\/?$/)?.[1];
   const history = document.querySelector(".download-history");
   const tracker = "https://abcra-download-statistics.abcreorg.workers.dev";
   const formatMonth = (month) => month;
