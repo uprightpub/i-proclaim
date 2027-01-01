@@ -1,0 +1,32 @@
+name: Archive new journal articles on Wayback
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'journals/*/*/*/index.html'
+      - 'journals/*/*/*/article.pdf'
+  workflow_dispatch:
+    inputs:
+      article_path:
+        description: 'Article directory, for example journals/gdeb/2026/3/'
+        required: true
+        default: 'journals/gdeb/2026/3/'
+        type: string
+permissions:
+  contents: read
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Capture and verify article HTML and PDF
+        env:
+          ARTICLE_PATH: ${{ inputs.article_path }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          WAYBACK_ACCESS_KEY: ${{ secrets.WAYBACK_ACCESS_KEY }}
+          WAYBACK_SECRET_KEY: ${{ secrets.WAYBACK_SECRET_KEY }}
+        run: python3 .github/scripts/archive-on-wayback.py
