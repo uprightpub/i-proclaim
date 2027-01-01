@@ -2192,5 +2192,8 @@
   "journals/abcjar/2026/2/": {
     "certificate": "journals/abcjar/certificates/2026-2.pdf",
     "zenodoRecord": 25689514
+  },
+  "gdeb/2026/3/": {
+    "zenodoRecord": "25862315"
   }
 }
