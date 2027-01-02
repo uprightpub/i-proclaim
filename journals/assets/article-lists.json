@@ -2,6 +2,16 @@
   "abcjar": {
     "recent": [
       {
+        "title": "Determinants of Students’ Choice of Accounting and Information Systems as an Academic Major: Evidence from Public Universities",
+        "authors": "Md. Shahinoor Rahman",
+        "url": "/journals/abcjar/2026/3/",
+        "doi": "",
+        "date": "2026-12-30",
+        "pdf": "https://i-proclaim.com/journals/abcjar/2026/3/article.pdf",
+        "abstract": "This study examines the factors influencing students’ choice of Accounting and Information Systems (AIS) as an academic major in public universities in Bangladesh. A quantitative, cross-sectional research design was employed, using primary data collected from 209 students through a structured questionnaire. Descriptive statistics, the Mann-Whitney U test, the Kruskal-Wallis H test, and the Wilcoxon signed-rank test were used to analyze the data. The findings reveal that personal interest, perceived career opportunities, and the reputation and prestige of an accounting degree are the highest-rated individual factors. The Wilcoxon signed-rank test indicates that personal, academic and institutional, career and labor-market, and professional and social-status factors are rated significantly above the neutral midpoint, whereas social factors do not reach statistical significance. Significant differences in selected factor ratings are also observed across gender and prior academic achievement groups at the nominal significance level. The findings provide practical insights for higher education institutions, policymakers, and professional accounting bodies seeking to align accounting education with evolving labor-market requirements, strengthen career guidance, and attract motivated students. Future research may examine the role of technological transformation, institutional quality, and international educational opportunities in academic major selection.",
+        "references": true
+      },
+      {
         "title": "Next-Generation AI for Breast and Prostate Cancer Diagnosis in Bangladesh: An Implementation Framework and Validation Roadmap",
         "authors": "Kawsher Rahman",
         "url": "/journals/abcjar/2026/2/",
@@ -71,18 +81,6 @@
         "abstract": "This paper examines how automation in advanced fluid flow analysis has transformed engineering thermal management systems. The primary goal is to study how AI, ML, and HPC may improve fluid dynamics simulation accuracy, efficiency, and scalability to match the rising complexity of current thermal systems. A thorough literature review synthesizes AI-driven predictive modeling, real-time monitoring, design optimization, and multiscale analytical advances. AI can increase predictive skills, expedite design processes, and offer adaptive, real-time thermal system management. Automation also integrates multiphysics and multiscale issues, enabling energy-efficient aerospace, automotive, and data center solutions. Data availability, model interpretability, and automation integration with engineering processes remain issues. Standardized frameworks, more cooperation between academics, businesses, and regulators, and investments in accessible, sustainable technology may help foster wider adoption. By tackling these difficulties, fluid flow analysis automation may enhance thermal management, minimize energy consumption, and help build sustainable engineering solutions.",
         "references": true,
         "downloads": 315,
-        "downloadThrough": "2026-12"
-      },
-      {
-        "title": "Improving Traffic Management and Pedestrian Safety in Urban Bangladesh: Insights from Rangpur City Corporation",
-        "authors": "Samantha Tamrin",
-        "url": "/journals/abcjar/2024/4/",
-        "doi": "10.18034/abcjar.v13i1.790",
-        "date": "2024-06-30",
-        "pdf": "https://i-proclaim.com/journals/abcjar/2024/4/article.pdf",
-        "abstract": "Rapid urbanization has led to various problems in Bangladesh, especially in urban areas like Rangpur, where traffic management and pedestrian safety have become significant challenges. This study intends to explore the current stage of traffic management and pedestrian safety in Rangpur City and to bring out some suggestions for improvement. A mixed method approach was employed to gather data by integrating a quantitative survey with 200 pedestrians and a qualitative Key Informant Interview with 10 academicians, government officials, and urban planning experts. Descriptive analysis for the quantitative data and thematic analysis for the qualitative data were carried out to analyze the collected data. The results indicate significant deficiencies in pedestrian infrastructure, for example, bad sidewalk conditions, absence of pedestrian crossings, and very low presence of traffic police during peak hours. Furthermore, low public awareness of pedestrian safety was found to be a significant factor in worsening pedestrians' risks. The study suggests a wide range of infrastructural development, such as well-constructed roads, foot over bridges, and a higher number of traffic police on the streets, in addition to public awareness campaigns and stricter enforcement of traffic laws. Implementing the suggested measures could significantly improve pedestrians' safety and traffic management in Rangpur, leading to a safer urban environment per global safety standards.",
-        "references": true,
-        "downloads": 382,
         "downloadThrough": "2026-12"
       }
     ],
