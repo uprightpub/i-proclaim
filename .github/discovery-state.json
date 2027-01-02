@@ -554,6 +554,12 @@
   },
   "wayback": {
     "records": {
+      "https://i-proclaim.com/journals/abcjar/2025/1/": {
+        "retryAfter": 1798967593
+      },
+      "https://i-proclaim.com/journals/abcjar/2025/1/article.pdf": {
+        "retryAfter": 1798967593
+      },
       "https://i-proclaim.com/journals/abcjar/2025/2/": {
         "retryAfter": 1798942574
       },
@@ -583,8 +589,29 @@
         "snapshot": "https://web.archive.org/web/20270102004407/https://i-proclaim.com/journals/abcjar/2026/3/article.pdf",
         "source": "availability-api"
       },
+      "https://i-proclaim.com/journals/ajhal/2025/1/": {
+        "job": "spn2-663a8abab1dd5004b1fbb3ca9d757b876e1a791c"
+      },
+      "https://i-proclaim.com/journals/ajhal/2025/1/article.pdf": {
+        "job": "spn2-cdcefd829a9cd4382daa734833a6500adf7d8a34",
+        "retryAfter": 1798967593
+      },
+      "https://i-proclaim.com/journals/apjee/2025/1/": {
+        "retryAfter": 1798967593
+      },
+      "https://i-proclaim.com/journals/apjee/2025/1/article.pdf": {
+        "retryAfter": 1798967593
+      },
+      "https://i-proclaim.com/journals/gdeb/2024/6/": {
+        "snapshot": "https://web.archive.org/web/20261220080038/https://i-proclaim.com/journals/gdeb/2024/6/",
+        "source": "availability-api"
+      },
       "https://i-proclaim.com/journals/gdeb/2025/1/": {
         "retryAfter": 1798942574
+      },
+      "https://i-proclaim.com/journals/gdeb/2025/1/article.pdf": {
+        "job": "spn2-b3f35e4f3d203d5b4680c768b39b2ee0e59f4ce8",
+        "retryAfter": 1798967593
       },
       "https://i-proclaim.com/journals/gdeb/2026/1/": {
         "job": "spn2-3667f9d7a3b98b7295543de5f32247eb4799957f",
