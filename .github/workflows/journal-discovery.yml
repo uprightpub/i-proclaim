@@ -1,0 +1,38 @@
+name: Journal discovery and Wayback backlog
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: journal-discovery-backlog
+  cancel-in-progress: false
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Notify IndexNow about new and updated journal pages
+        continue-on-error: true
+        run: python3 .github/scripts/discovery.py indexnow
+      - name: Check or capture the next eight Wayback URLs
+        continue-on-error: true
+        env:
+          WAYBACK_ACCESS_KEY: ${{ secrets.WAYBACK_ACCESS_KEY }}
+          WAYBACK_SECRET_KEY: ${{ secrets.WAYBACK_SECRET_KEY }}
+        run: python3 .github/scripts/discovery.py wayback
+      - name: Save completed and pending deliveries
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          test -f .github/discovery-state.json || exit 0
+          git add .github/discovery-state.json
+          git diff --cached --quiet && exit 0
+          git commit -m 'Save journal discovery progress'
+          git pull --rebase
+          git push
