@@ -30,12 +30,18 @@ def save(state):
     STATE.write_text(json.dumps(state, indent=2, sort_keys=True) + "\n")
 
 
-def catalog():
+def article_blobs():
+    return dict(line.split("\t", 1)[::-1] for line in subprocess.check_output(
+        ["git", "ls-tree", "-r", "HEAD", "journals"], text=True
+    ).splitlines())
+
+
+def catalog(blobs):
     entries = json.loads(Path("journal-search-data.json").read_text())
     return sorted({entry["url"] for entry in entries
                    if entry["type"] == "Research article" and ARTICLE.fullmatch(entry["url"])
-                   and Path(entry["url"], "index.html").is_file()
-                   and Path(entry["url"], "article.pdf").is_file()},
+                   and entry["url"] + "index.html" in blobs
+                   and entry["url"] + "article.pdf" in blobs},
                   key=lambda path: (path.split("/")[2], int(path.split("/")[3]), path), reverse=True)
 
 
@@ -131,7 +137,7 @@ def wayback(paths, state):
     print("Capture confirmed:", sum(bool(r.get("snapshot")) for r in records.values()), "/", len(urls))
 
 
-def indexnow(paths, state):
+def indexnow(paths, state, blobs):
     key = PUBLIC_KEY.read_text().strip()
     if not re.fullmatch(r"[a-f0-9]{32}", key):
         raise ValueError("Invalid IndexNow ownership key file")
@@ -139,11 +145,8 @@ def indexnow(paths, state):
     with urlopen(key_url, timeout=20) as response:
         if response.read(200).decode().strip() != key:
             raise RuntimeError("IndexNow ownership key has not deployed")
-    entries = dict(line.split("\t", 1)[::-1] for line in subprocess.check_output(
-        ["git", "ls-tree", "-r", "HEAD", "journals"], text=True
-    ).splitlines())
-    signatures = {SITE + path: entries[path + "index.html"].split()[2] + ":" +
-                  entries[path + "article.pdf"].split()[2] for path in paths}
+    signatures = {SITE + path: blobs[path + "index.html"].split()[2] + ":" +
+                  blobs[path + "article.pdf"].split()[2] for path in paths}
     notified = state.setdefault("indexnow", {})
     changed = [url for url, signature in signatures.items() if notified.get(url) != signature]
     if not changed:
@@ -167,7 +170,12 @@ def main():
     parser.add_argument("service", choices=("wayback", "indexnow"))
     service = parser.parse_args().service
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
-    (wayback if service == "wayback" else indexnow)(catalog(), state)
+    blobs = article_blobs()
+    paths = catalog(blobs)
+    if service == "wayback":
+        wayback(paths, state)
+    else:
+        indexnow(paths, state, blobs)
 
 
 if __name__ == "__main__":

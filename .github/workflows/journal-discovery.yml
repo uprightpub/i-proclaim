@@ -16,6 +16,12 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+          sparse-checkout: |
+            .github/scripts/discovery.py
+            .github/discovery-state.json
+            journal-search-data.json
+            indexnow-key.txt
+          sparse-checkout-cone-mode: false
       - name: Notify IndexNow about new and updated journal pages
         continue-on-error: true
         run: python3 .github/scripts/discovery.py indexnow
