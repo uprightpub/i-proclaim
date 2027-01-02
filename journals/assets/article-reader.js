@@ -316,3 +316,104 @@ if (pdfButton && articleTitle) {
   refreshDownloadHistory().catch(() => {});
   window.setInterval(() => refreshDownloadHistory().catch(() => {}), 300000);
 }
+{
+  const citation = document.querySelector(".article-reader .citation");
+  const title = document.querySelector('meta[name="citation_title"]')?.content.trim();
+
+  if (citation && title) {
+    const articleUrl = new URL(
+      document.querySelector('link[rel="canonical"]')?.href ||
+        document.querySelector('meta[name="citation_abstract_html_url"]')?.content ||
+        location.pathname,
+      location.href
+    );
+    articleUrl.search = "";
+    articleUrl.hash = "";
+    const url = encodeURIComponent(articleUrl.href);
+    const subject = encodeURIComponent(title);
+    const message = encodeURIComponent(title + "\n" + articleUrl.href);
+
+    const menu = document.createElement("details");
+    menu.className = "article-share";
+    const summary = document.createElement("summary");
+    summary.textContent = "Share article";
+    const options = document.createElement("ul");
+    options.className = "article-share-options";
+
+    for (const [label, href] of [
+      ["WhatsApp", "https://wa.me/?text=" + message],
+      ["Facebook", "https://www.facebook.com/sharer/sharer.php?u=" + url],
+      ["X (Twitter)", "https://twitter.com/intent/tweet?url=" + url + "&text=" + subject],
+      ["LinkedIn", "https://www.linkedin.com/sharing/share-offsite/?url=" + url],
+      ["Telegram", "https://t.me/share/url?url=" + url + "&text=" + subject],
+      ["Email", "mailto:?subject=" + subject + "&body=" + message],
+    ]) {
+      const item = document.createElement("li");
+      const link = document.createElement("a");
+      link.textContent = label;
+      link.href = href;
+      if (link.protocol === "https:") {
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+      }
+      item.append(link);
+      options.append(item);
+    }
+
+    const copyItem = document.createElement("li");
+    const copy = document.createElement("button");
+    copy.type = "button";
+    copy.textContent = "Copy link";
+    const status = document.createElement("span");
+    status.setAttribute("role", "status");
+    const fallback = document.createElement("input");
+    fallback.type = "url";
+    fallback.readOnly = true;
+    fallback.value = articleUrl.href;
+    fallback.setAttribute("aria-label", "Article URL");
+    fallback.hidden = true;
+    copy.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(articleUrl.href);
+        fallback.hidden = true;
+        status.textContent = "Link copied.";
+      } catch {
+        fallback.hidden = false;
+        fallback.select();
+        status.textContent = "Copy the selected link.";
+      }
+    });
+    copyItem.append(copy);
+    options.append(copyItem);
+    menu.append(summary, options, fallback, status);
+    if (navigator.share) {
+      const nativeItem = document.createElement("li");
+      const native = document.createElement("button");
+      native.type = "button";
+      native.textContent = "More apps";
+      native.addEventListener("click", async () => {
+        try {
+          await navigator.share({ title, url: articleUrl.href });
+        } catch (error) {
+          if (error.name !== "AbortError") status.textContent = "Choose a sharing option above.";
+        }
+      });
+      nativeItem.append(native);
+      options.append(nativeItem);
+    }
+
+    menu.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && menu.open) {
+        menu.open = false;
+        summary.focus();
+      }
+    });
+    document.addEventListener("click", (event) => {
+      if (!menu.contains(event.target)) menu.open = false;
+    });
+
+    const copyCitation = citation.querySelector(".copy-citation");
+    if (copyCitation) copyCitation.after(" ", menu);
+    else citation.append(menu);
+  }
+}

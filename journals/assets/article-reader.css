@@ -495,3 +495,49 @@ html:has(meta[name="citation_title"]) body.article-reader.theme-ajhal .site-head
 }
 
 .reader-download-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;margin-block:1rem 1.25rem}.reader-download-actions .reader-pdf{margin:0}.reader-certificate{margin:0}
+.article-share {
+  display: inline-block;
+  position: relative;
+  margin-top: 1rem;
+  color: var(--reader-accent);
+}
+.article-share > summary,
+.article-share-options button {
+  border: 1px solid var(--reader-accent);
+  border-radius: .35rem;
+  background: white;
+  color: inherit;
+  padding: .55rem .75rem;
+  font: inherit;
+  cursor: pointer;
+}
+.article-share-options {
+  position: absolute;
+  z-index: 2;
+  inset-block-start: 100%;
+  inset-inline-start: 0;
+  min-width: 10rem;
+  padding: .4rem;
+  margin: .35rem 0 0;
+  list-style: none;
+  background: white;
+  border: 1px solid #dbe2e9;
+  border-radius: .35rem;
+  box-shadow: 0 4px 14px #0002;
+}
+.article-share-options a,
+.article-share-options button {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: .45rem .55rem;
+  color: inherit;
+  text-align: start;
+}
+.article-share-options button { border: 0; }
+.article-share [role="status"] { display: block; font-size: .85rem; }
+.article-share input:not([hidden]) { display: block; max-width: 100%; }
+.article-share:has(input:not([hidden])) .article-share-options { position: static; }
+@media (max-width: 420px) {
+  .article-share-options { position: static; }
+}
